@@ -124,16 +124,7 @@
       "accounts": {}
     },
     "2026-11-30": {
-      "accounts": {
-        "cerave": {
-          "handle": "@cerave",
-          "name": "cerave",
-          "hits": 1,
-          "best": 14167,
-          "total": 14167,
-          "best_url": "https://x.com/cerave/status/2125994329567313936"
-        }
-      }
+      "accounts": {}
     }
   }
 }
