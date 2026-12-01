@@ -1,1 +1,152 @@
-[{"data": [{"conversation_id": "2127516359118696955", "edit_history_tweet_ids": ["2127516359118696955"], "id": "2127516359118696955", "lang": "en", "public_metrics": {"bookmark_count": 2, "impression_count": 2039, "like_count": 77, "quote_count": 1, "reply_count": 1, "retweet_count": 3}, "referenced_tweets": [{"id": "2127498209857880383", "type": "quoted"}], "text": "damn a little hydration never hurt anybody https://t.co/YssdcuEi8a", "url": "https://x.com/i/status/2127516359118696955"}, {"conversation_id": "2127430989785731193", "edit_history_tweet_ids": ["2127431719297151417"], "id": "2127431719297151417", "lang": "en", "public_metrics": {"bookmark_count": 0, "impression_count": 281, "like_count": 2, "quote_count": 0, "reply_count": 0, "retweet_count": 1}, "referenced_tweets": [{"id": "2127430989785731193", "type": "replied_to"}], "text": "i love when the voice tells me to moisturize.. get tickets for dune part 3 in theaters, dec 18th #dune @dunemovie", "url": "https://x.com/i/status/2127431719297151417"}, {"conversation_id": "2127430989785731193", "edit_history_tweet_ids": ["2127430989785731193"], "id": "2127430989785731193", "lang": "en", "public_metrics": {"bookmark_count": 6, "impression_count": 6193, "like_count": 78, "quote_count": 2, "reply_count": 5, "retweet_count": 11}, "referenced_tweets": [{"id": "2127332371448168819", "type": "quoted"}], "text": "maybe this can hold you over in the meantime https://t.co/0TOvyI95OA https://t.co/FGYTg2pCJH", "url": "https://x.com/i/status/2127430989785731193"}, {"conversation_id": "2125994329567313936", "edit_history_tweet_ids": ["2125994329567313936"], "id": "2125994329567313936", "lang": "en", "public_metrics": {"bookmark_count": 2, "impression_count": 14231, "like_count": 51, "quote_count": 7, "reply_count": 8, "retweet_count": 6}, "text": "happy thanksgiving \u2026 hope your turkey isn\u2019t as dry as you \ud83d\ude48", "url": "https://x.com/cerave/status/2125994329567313936"}], "errors": [{"detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2127332371448168819].", "parameter": "referenced_tweets.id", "resource_id": "2127332371448168819", "resource_type": "tweet", "section": "includes", "title": "Authorization Error", "type": "https://api.x.com/2/problems/not-authorized-for-resource", "value": "2127332371448168819"}], "includes": {"tweets": [{"conversation_id": "2127498209857880383", "edit_history_tweet_ids": ["2127498209857880383"], "id": "2127498209857880383", "lang": "en", "note_tweet": {"entities": {"urls": [{"display_url": "variety.com/2026/film/colu\u2026", "end": 629, "expanded_url": "https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/", "start": 606, "url": "https://t.co/P8ITH29x3Z"}]}, "text": "The world premiere of \u201cDune: Part Three\u201d in Los Angeles is moving from Tuesday, Dec. 1 to Wednesday, Dec. 2 due to severe weather.\n\n\u201cDue to the forecast for severe weather in Los Angeles and in  consultation with city officials, we are postponing the \u2018Dune: Part  Three\u2019 world premiere one day to Wednesday, December 2. The safety of our guests, talent and those working on the event is our priority,\" reads a memo from Warner Bros. \"The premiere remains at the TCL Chinese Theatre in Hollywood at 7:00 PM. We  apologize for any inconvenience this may cause and look forward to  seeing you on Wednesday.\u201d\n\nhttps://t.co/P8ITH29x3Z"}, "public_metrics": {"bookmark_count": 47, "impression_count": 49754, "like_count": 674, "quote_count": 16, "reply_count": 15, "retweet_count": 86}, "text": "The world premiere of \u201cDune: Part Three\u201d in Los Angeles is moving from Tuesday, Dec. 1 to Wednesday, Dec. 2 due to severe weather.\n\n\u201cDue to the forecast for severe weather in Los Angeles and in  consultation with city officials, we are postponing the \u2018Dune: Part  Three\u2019 world https://t.co/nZKcXkoZui"}, {"conversation_id": "2127430989785731193", "edit_history_tweet_ids": ["2127430989785731193"], "id": "2127430989785731193", "lang": "en", "public_metrics": {"bookmark_count": 6, "impression_count": 6193, "like_count": 78, "quote_count": 2, "reply_count": 5, "retweet_count": 11}, "referenced_tweets": [{"id": "2127332371448168819", "type": "quoted"}], "text": "maybe this can hold you over in the meantime https://t.co/0TOvyI95OA https://t.co/FGYTg2pCJH"}]}, "meta": {"newest_id": "2127516359118696955", "oldest_id": "2125994329567313936", "result_count": 4}}]
+[
+ {
+  "data": [
+   {
+    "created_at": "2026-11-30T21:33:22.000Z",
+    "edit_history_tweet_ids": [
+     "2127516359118696955"
+    ],
+    "id": "2127516359118696955",
+    "public_metrics": {
+     "bookmark_count": 2,
+     "impression_count": 2052,
+     "like_count": 77,
+     "quote_count": 1,
+     "reply_count": 1,
+     "retweet_count": 3
+    },
+    "referenced_tweets": [
+     {
+      "id": "2127498209857880383",
+      "type": "quoted"
+     }
+    ],
+    "text": "damn a little hydration never hurt anybody https://t.co/YssdcuEi8a",
+    "url": "https://x.com/i/status/2127516359118696955"
+   },
+   {
+    "created_at": "2026-11-30T15:57:02.000Z",
+    "edit_history_tweet_ids": [
+     "2127431719297151417"
+    ],
+    "id": "2127431719297151417",
+    "in_reply_to_user_id": "44693072",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 284,
+     "like_count": 2,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 1
+    },
+    "referenced_tweets": [
+     {
+      "id": "2127430989785731193",
+      "type": "replied_to"
+     }
+    ],
+    "text": "i love when the voice tells me to moisturize.. get tickets for dune part 3 in theaters, dec 18th #dune @dunemovie",
+    "url": "https://x.com/i/status/2127431719297151417"
+   },
+   {
+    "created_at": "2026-11-30T15:54:08.000Z",
+    "edit_history_tweet_ids": [
+     "2127430989785731193"
+    ],
+    "id": "2127430989785731193",
+    "public_metrics": {
+     "bookmark_count": 6,
+     "impression_count": 6214,
+     "like_count": 78,
+     "quote_count": 2,
+     "reply_count": 5,
+     "retweet_count": 11
+    },
+    "referenced_tweets": [
+     {
+      "id": "2127332371448168819",
+      "type": "quoted"
+     }
+    ],
+    "text": "maybe this can hold you over in the meantime https://t.co/0TOvyI95OA https://t.co/FGYTg2pCJH",
+    "url": "https://x.com/i/status/2127430989785731193"
+   },
+   {
+    "created_at": "2026-11-26T16:45:21.000Z",
+    "edit_history_tweet_ids": [
+     "2125994329567313936"
+    ],
+    "id": "2125994329567313936",
+    "public_metrics": {
+     "bookmark_count": 2,
+     "impression_count": 14235,
+     "like_count": 51,
+     "quote_count": 7,
+     "reply_count": 8,
+     "retweet_count": 6
+    },
+    "text": "happy thanksgiving … hope your turkey isn’t as dry as you 🙈",
+    "url": "https://x.com/i/status/2125994329567313936"
+   }
+  ],
+  "errors": [
+   {
+    "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2127332371448168819].",
+    "parameter": "referenced_tweets.id",
+    "resource_id": "2127332371448168819",
+    "resource_type": "tweet",
+    "section": "includes",
+    "title": "Authorization Error",
+    "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+    "value": "2127332371448168819"
+   }
+  ],
+  "includes": {
+   "tweets": [
+    {
+     "created_at": "2026-11-30T20:21:14.000Z",
+     "edit_history_tweet_ids": [
+      "2127498209857880383"
+     ],
+     "id": "2127498209857880383",
+     "public_metrics": {
+      "bookmark_count": 47,
+      "impression_count": 50531,
+      "like_count": 687,
+      "quote_count": 16,
+      "reply_count": 15,
+      "retweet_count": 86
+     },
+     "text": "The world premiere of “Dune: Part Three” in Los Angeles is moving from Tuesday, Dec. 1 to Wednesday, Dec. 2 due to severe weather.\n\n“Due to the forecast for severe weather in Los Angeles and in  consultation with city officials, we are postponing the ‘Dune: Part  Three’ world https://t.co/nZKcXkoZui"
+    },
+    {
+     "created_at": "2026-11-30T15:54:08.000Z",
+     "edit_history_tweet_ids": [
+      "2127430989785731193"
+     ],
+     "id": "2127430989785731193",
+     "public_metrics": {
+      "bookmark_count": 6,
+      "impression_count": 6214,
+      "like_count": 78,
+      "quote_count": 2,
+      "reply_count": 5,
+      "retweet_count": 11
+     },
+     "referenced_tweets": [
+      {
+       "id": "2127332371448168819",
+       "type": "quoted"
+      }
+     ],
+     "text": "maybe this can hold you over in the meantime https://t.co/0TOvyI95OA https://t.co/FGYTg2pCJH"
+    }
+   ]
+  },
+  "meta": {
+   "newest_id": "2127516359118696955",
+   "oldest_id": "2125994329567313936",
+   "result_count": 4
+  }
+ }
+]
