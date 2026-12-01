@@ -1,15 +1,15 @@
 {
   "title": "Cat's Health and Beauty · daily X skincare digest - 2026-11-30",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "timezone": "America/Vancouver",
-  "updated": "2026-11-30T11:03:57-07:00",
+  "updated": "2026-12-01T09:46:11-07:00",
   "brand_title": "Cat's Health and Beauty · X Skincare Board",
   "brand_handle": "@CatsBeauty26",
   "virals_title": "Outsiders · last 48h",
   "hits": [
     {
       "handle": "cerave",
-      "views": 14173,
+      "views": 14231,
       "url": "https://x.com/cerave/status/2125994329567313936",
       "posted_at": "2026-11-26T16:45:21.000Z",
       "text": "happy thanksgiving … hope your turkey isn’t as dry as you 🙈",
@@ -28,8 +28,8 @@
     },
     {
       "handle": "DiscoverSelf",
-      "reason": "2 originals in the last 7 days; highest 25 views",
-      "max_views": 25
+      "reason": "2 originals in the last 7 days; highest 34 views",
+      "max_views": 34
     },
     {
       "handle": "LabMuffin",
@@ -63,12 +63,12 @@
   "virals_target": 0,
   "hits_count": 1,
   "outsiders_count": 0,
-  "watch_window": "2026-11-23T18Z to 2026-11-30T18:03Z",
+  "watch_window": "2026-11-24T16Z to 2026-12-01T16:46Z",
   "watchlist_posts_7d": [
     {
       "handle": "cerave",
       "name": "CeraVe",
-      "views": 14173,
+      "views": 14231,
       "url": "https://x.com/cerave/status/2125994329567313936",
       "posted_at": "2026-11-26T16:45:21.000Z",
       "text": "happy thanksgiving … hope your turkey isn’t as dry as you 🙈"
@@ -76,7 +76,7 @@
     {
       "handle": "DiscoverSelf",
       "name": "Celebrate Woman",
-      "views": 25,
+      "views": 34,
       "url": "https://x.com/DiscoverSelf/status/2127111349599903883",
       "posted_at": "2026-11-29T18:44:00.000Z",
       "text": "Stocking stuffer idea for the women you love: a gentle electric #toothbrush. Small daily comfort counts, especially in midlife. #MenopauseGifts #HolidayGiftIdeas #giftsforher #gift #holidayseason https://t.co/7GWrdVwTZP https://t.co/6SJZyV5UDc"
@@ -84,7 +84,7 @@
     {
       "handle": "DiscoverSelf",
       "name": "Celebrate Woman",
-      "views": 17,
+      "views": 26,
       "url": "https://x.com/DiscoverSelf/status/2127431710845366560",
       "posted_at": "2026-11-30T15:57:00.000Z",
       "text": "Small-batch shea butter soap made in Colorado, boxed and ready to give. A thoughtful #gift for the friend who has everything. #HolidayGiftIdeas #gifts #giftsforher #HoildaySeason https://t.co/ktZ09wiYDa https://t.co/H9fQy4jDwu"
@@ -92,40 +92,38 @@
   ],
   "drafts_today": [
     {
-      "topic": "Winter lips, overnight lip oil",
-      "keywords": [
-        "winter dryness",
-        "lips",
-        "fewer products"
-      ],
-      "text": "December starts tomorrow, and so does cracked-lip season.\n\nMy 3-step fix after 40:\n1. Line your lips if you wear tint\n2. Tint, then pat to set\n3. At bedtime, a generous layer of lip oil as a sleeping mask\n\nSave this for tonight.\n\nI use RIMAN Glow Up Lip Oil for step 3.",
+      "topic": "GLP-1 headlines, no hype",
       "platform": "X",
-      "chars": 269,
-      "intent_url": "https://x.com/intent/post?text=December%20starts%20tomorrow%2C%20and%20so%20does%20cracked-lip%20season.%0A%0AMy%203-step%20fix%20after%2040%3A%0A1.%20Line%20your%20lips%20if%20you%20wear%20tint%0A2.%20Tint%2C%20then%20pat%20to%20set%0A3.%20At%20bedtime%2C%20a%20generous%20layer%20of%20lip%20oil%20as%20a%20sleeping%20mask%0A%0ASave%20this%20for%20tonight.%0A%0AI%20use%20RIMAN%20Glow%20Up%20Lip%20Oil%20for%20step%203."
+      "keywords": [
+        "GLP-1",
+        "no hype"
+      ],
+      "text": "Big GLP-1 headlines again this week.\n\nHow I read them at my age:\n• One study is a starting point, not a promise\n• Ask your own doctor what it means for you\n• The basics still do the heavy lifting: protein, walking, sleep\n\nWhat's the first question you'd ask your doctor?",
+      "chars": 270,
+      "intent_url": "https://x.com/intent/post?text=Big%20GLP-1%20headlines%20again%20this%20week.%0A%0AHow%20I%20read%20them%20at%20my%20age%3A%0A%E2%80%A2%20One%20study%20is%20a%20starting%20point%2C%20not%20a%20promise%0A%E2%80%A2%20Ask%20your%20own%20doctor%20what%20it%20means%20for%20you%0A%E2%80%A2%20The%20basics%20still%20do%20the%20heavy%20lifting%3A%20protein%2C%20walking%2C%20sleep%0A%0AWhat's%20the%20first%20question%20you'd%20ask%20your%20doctor%3F"
     },
     {
-      "topic": "Winter hair myth-bust (shampoo on scalp, oil on ends)",
-      "keywords": [
-        "winter dryness",
-        "hair over 40",
-        "myth"
-      ],
-      "text": "Your shampoo isn't drying out your ends. Where you put it is.\n\n- Warm water, not hot\n- Shampoo on the scalp only\n- Let the rinse run through the ends\n- Conditioner after\n- 1-2 pumps of oil on mid-lengths and ends\n\nWhere does winter hit your hair first?",
+      "topic": "Small changes still count at 70+",
       "platform": "X",
-      "chars": 252,
-      "intent_url": "https://x.com/intent/post?text=Your%20shampoo%20isn't%20drying%20out%20your%20ends.%20Where%20you%20put%20it%20is.%0A%0A-%20Warm%20water%2C%20not%20hot%0A-%20Shampoo%20on%20the%20scalp%20only%0A-%20Let%20the%20rinse%20run%20through%20the%20ends%0A-%20Conditioner%20after%0A-%201-2%20pumps%20of%20oil%20on%20mid-lengths%20and%20ends%0A%0AWhere%20does%20winter%20hit%20your%20hair%20first%3F"
-    },
-    {
-      "topic": "3 spots winter hits first after 40",
       "keywords": [
-        "skin barrier",
-        "winter dryness",
-        "over 40"
+        "women in their 70s",
+        "weight management"
       ],
-      "text": "3 places winter hits first after 40:\n\n1. Lips\n2. The tops of your cheeks\n3. Any little dry patch the furnace finds\n\nI keep one balm stick in my purse for all three instead of buying three products.\n\nFewer products, not more. Mine is the RIMAN ICD Multi Stick Balm.",
-      "platform": "X",
+      "text": "An 85-year-old actor just shared that he lost 6 kg with diet and lifestyle changes. No magic.\n\nThat's the part worth sharing. Small, boring changes still work in your 70s and 80s.\n\nPick one this week: more protein at breakfast, a daily walk, or an earlier bedtime.",
       "chars": 264,
-      "intent_url": "https://x.com/intent/post?text=3%20places%20winter%20hits%20first%20after%2040%3A%0A%0A1.%20Lips%0A2.%20The%20tops%20of%20your%20cheeks%0A3.%20Any%20little%20dry%20patch%20the%20furnace%20finds%0A%0AI%20keep%20one%20balm%20stick%20in%20my%20purse%20for%20all%20three%20instead%20of%20buying%20three%20products.%0A%0AFewer%20products%2C%20not%20more.%20Mine%20is%20the%20RIMAN%20ICD%20Multi%20Stick%20Balm."
+      "intent_url": "https://x.com/intent/post?text=An%2085-year-old%20actor%20just%20shared%20that%20he%20lost%206%20kg%20with%20diet%20and%20lifestyle%20changes.%20No%20magic.%0A%0AThat's%20the%20part%20worth%20sharing.%20Small%2C%20boring%20changes%20still%20work%20in%20your%2070s%20and%2080s.%0A%0APick%20one%20this%20week%3A%20more%20protein%20at%20breakfast%2C%20a%20daily%20walk%2C%20or%20an%20earlier%20bedtime."
+    },
+    {
+      "topic": "Take photos: real results are gradual",
+      "platform": "LinkedIn",
+      "keywords": [
+        "real results",
+        "sensitive skin",
+        "K-beauty"
+      ],
+      "text": "The most useful skincare advice I give isn't about a product.\n\nIt's this: take a before photo.\n\nWhen someone tells me they don't see much difference, I understand. I didn't either. You look in the mirror every day, so gradual change is almost invisible. It wasn't until I compared photos ten days apart that I saw what had actually changed.\n\nThat's why I'm wary of hype, whether it's a cream, a supplement, or the latest weight-loss headline. Real results are usually slow and quiet. You notice them by keeping track, not by waiting for a dramatic reveal.\n\nSo here's what I suggest, especially for mature or sensitive skin:\n• Take a photo in the same light before you start\n• Keep the routine simple so you know what's working\n• Check again in 10 days, then 30\n\nThen decide based on what you see, not what you were promised.\n\nHave you ever been surprised by a before-and-after of your own?",
+      "chars": 889,
+      "intent_url": null
     }
   ],
   "trend_keywords": {
@@ -155,40 +153,38 @@
   "trend_radar": {
     "ideas": [
       {
-        "topic": "Winter lips, overnight lip oil",
-        "keywords": [
-          "winter dryness",
-          "lips",
-          "fewer products"
-        ],
-        "text": "December starts tomorrow, and so does cracked-lip season.\n\nMy 3-step fix after 40:\n1. Line your lips if you wear tint\n2. Tint, then pat to set\n3. At bedtime, a generous layer of lip oil as a sleeping mask\n\nSave this for tonight.\n\nI use RIMAN Glow Up Lip Oil for step 3.",
+        "topic": "GLP-1 headlines, no hype",
         "platform": "X",
-        "chars": 269,
-        "intent_url": "https://x.com/intent/post?text=December%20starts%20tomorrow%2C%20and%20so%20does%20cracked-lip%20season.%0A%0AMy%203-step%20fix%20after%2040%3A%0A1.%20Line%20your%20lips%20if%20you%20wear%20tint%0A2.%20Tint%2C%20then%20pat%20to%20set%0A3.%20At%20bedtime%2C%20a%20generous%20layer%20of%20lip%20oil%20as%20a%20sleeping%20mask%0A%0ASave%20this%20for%20tonight.%0A%0AI%20use%20RIMAN%20Glow%20Up%20Lip%20Oil%20for%20step%203."
+        "keywords": [
+          "GLP-1",
+          "no hype"
+        ],
+        "text": "Big GLP-1 headlines again this week.\n\nHow I read them at my age:\n• One study is a starting point, not a promise\n• Ask your own doctor what it means for you\n• The basics still do the heavy lifting: protein, walking, sleep\n\nWhat's the first question you'd ask your doctor?",
+        "chars": 270,
+        "intent_url": "https://x.com/intent/post?text=Big%20GLP-1%20headlines%20again%20this%20week.%0A%0AHow%20I%20read%20them%20at%20my%20age%3A%0A%E2%80%A2%20One%20study%20is%20a%20starting%20point%2C%20not%20a%20promise%0A%E2%80%A2%20Ask%20your%20own%20doctor%20what%20it%20means%20for%20you%0A%E2%80%A2%20The%20basics%20still%20do%20the%20heavy%20lifting%3A%20protein%2C%20walking%2C%20sleep%0A%0AWhat's%20the%20first%20question%20you'd%20ask%20your%20doctor%3F"
       },
       {
-        "topic": "Winter hair myth-bust (shampoo on scalp, oil on ends)",
-        "keywords": [
-          "winter dryness",
-          "hair over 40",
-          "myth"
-        ],
-        "text": "Your shampoo isn't drying out your ends. Where you put it is.\n\n- Warm water, not hot\n- Shampoo on the scalp only\n- Let the rinse run through the ends\n- Conditioner after\n- 1-2 pumps of oil on mid-lengths and ends\n\nWhere does winter hit your hair first?",
+        "topic": "Small changes still count at 70+",
         "platform": "X",
-        "chars": 252,
-        "intent_url": "https://x.com/intent/post?text=Your%20shampoo%20isn't%20drying%20out%20your%20ends.%20Where%20you%20put%20it%20is.%0A%0A-%20Warm%20water%2C%20not%20hot%0A-%20Shampoo%20on%20the%20scalp%20only%0A-%20Let%20the%20rinse%20run%20through%20the%20ends%0A-%20Conditioner%20after%0A-%201-2%20pumps%20of%20oil%20on%20mid-lengths%20and%20ends%0A%0AWhere%20does%20winter%20hit%20your%20hair%20first%3F"
-      },
-      {
-        "topic": "3 spots winter hits first after 40",
         "keywords": [
-          "skin barrier",
-          "winter dryness",
-          "over 40"
+          "women in their 70s",
+          "weight management"
         ],
-        "text": "3 places winter hits first after 40:\n\n1. Lips\n2. The tops of your cheeks\n3. Any little dry patch the furnace finds\n\nI keep one balm stick in my purse for all three instead of buying three products.\n\nFewer products, not more. Mine is the RIMAN ICD Multi Stick Balm.",
-        "platform": "X",
+        "text": "An 85-year-old actor just shared that he lost 6 kg with diet and lifestyle changes. No magic.\n\nThat's the part worth sharing. Small, boring changes still work in your 70s and 80s.\n\nPick one this week: more protein at breakfast, a daily walk, or an earlier bedtime.",
         "chars": 264,
-        "intent_url": "https://x.com/intent/post?text=3%20places%20winter%20hits%20first%20after%2040%3A%0A%0A1.%20Lips%0A2.%20The%20tops%20of%20your%20cheeks%0A3.%20Any%20little%20dry%20patch%20the%20furnace%20finds%0A%0AI%20keep%20one%20balm%20stick%20in%20my%20purse%20for%20all%20three%20instead%20of%20buying%20three%20products.%0A%0AFewer%20products%2C%20not%20more.%20Mine%20is%20the%20RIMAN%20ICD%20Multi%20Stick%20Balm."
+        "intent_url": "https://x.com/intent/post?text=An%2085-year-old%20actor%20just%20shared%20that%20he%20lost%206%20kg%20with%20diet%20and%20lifestyle%20changes.%20No%20magic.%0A%0AThat's%20the%20part%20worth%20sharing.%20Small%2C%20boring%20changes%20still%20work%20in%20your%2070s%20and%2080s.%0A%0APick%20one%20this%20week%3A%20more%20protein%20at%20breakfast%2C%20a%20daily%20walk%2C%20or%20an%20earlier%20bedtime."
+      },
+      {
+        "topic": "Take photos: real results are gradual",
+        "platform": "LinkedIn",
+        "keywords": [
+          "real results",
+          "sensitive skin",
+          "K-beauty"
+        ],
+        "text": "The most useful skincare advice I give isn't about a product.\n\nIt's this: take a before photo.\n\nWhen someone tells me they don't see much difference, I understand. I didn't either. You look in the mirror every day, so gradual change is almost invisible. It wasn't until I compared photos ten days apart that I saw what had actually changed.\n\nThat's why I'm wary of hype, whether it's a cream, a supplement, or the latest weight-loss headline. Real results are usually slow and quiet. You notice them by keeping track, not by waiting for a dramatic reveal.\n\nSo here's what I suggest, especially for mature or sensitive skin:\n• Take a photo in the same light before you start\n• Keep the routine simple so you know what's working\n• Check again in 10 days, then 30\n\nThen decide based on what you see, not what you were promised.\n\nHave you ever been surprised by a before-and-after of your own?",
+        "chars": 889,
+        "intent_url": null
       }
     ]
   },
@@ -211,15 +207,15 @@
     {
       "handle": "DiscoverSelf",
       "name": "Celebrate Woman",
-      "views": 25,
-      "total_views": 42,
+      "views": 34,
+      "total_views": 60,
       "hit": false
     },
     {
       "handle": "cerave",
       "name": "CeraVe",
-      "views": 14173,
-      "total_views": 14173,
+      "views": 14231,
+      "total_views": 14231,
       "hit": true
     },
     {
@@ -261,54 +257,25 @@
   "you_rank": null,
   "trend_input_only_posts": [],
   "leaderboards": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-01",
     "tracking_start": "2026-10-27",
     "days_included": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "month_days_included": [
-      "2026-11-01",
-      "2026-11-02",
-      "2026-11-03",
-      "2026-11-04",
-      "2026-11-05",
-      "2026-11-06",
-      "2026-11-07",
-      "2026-11-08",
-      "2026-11-09",
-      "2026-11-10",
-      "2026-11-11",
-      "2026-11-12",
-      "2026-11-13",
-      "2026-11-14",
-      "2026-11-15",
-      "2026-11-16",
-      "2026-11-17",
-      "2026-11-18",
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-21",
-      "2026-11-22",
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-11-26",
-      "2026-11-27",
-      "2026-11-28",
-      "2026-11-29",
-      "2026-11-30"
+      "2026-12-01"
     ],
     "week": {
-      "label": "Rolling week · Nov 24–Nov 30",
+      "label": "Rolling week · Nov 25–Dec 1",
       "range": [
-        "2026-11-24",
-        "2026-11-30"
+        "2026-11-25",
+        "2026-12-01"
       ],
       "entries": [
         {
@@ -323,22 +290,12 @@
       ]
     },
     "month": {
-      "label": "November 2026 · from Nov 1",
+      "label": "December 2026 · from Dec 1",
       "range": [
-        "2026-11-01",
-        "2026-11-30"
+        "2026-12-01",
+        "2026-12-01"
       ],
-      "entries": [
-        {
-          "handle": "@cerave",
-          "name": "cerave",
-          "hits": 2,
-          "days": 2,
-          "views": 27573,
-          "best": 13931,
-          "best_url": "https://x.com/cerave/status/2125994329567313936"
-        }
-      ]
+      "entries": []
     }
   }
 }
