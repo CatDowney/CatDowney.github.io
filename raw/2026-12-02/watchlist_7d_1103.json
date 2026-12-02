@@ -1,0 +1,426 @@
+{
+ "PaulasChoice": {
+  "pages": [
+   {
+    "meta": {
+     "result_count": 0
+    }
+   }
+  ],
+  "name": "PaulasChoice",
+  "all": []
+ },
+ "GlowRecipe": {
+  "pages": [
+   {
+    "meta": {
+     "result_count": 0
+    }
+   }
+  ],
+  "name": "GlowRecipe",
+  "all": []
+ },
+ "drdrayzday": {
+  "pages": [
+   {
+    "meta": {
+     "result_count": 0
+    }
+   }
+  ],
+  "name": "drdrayzday",
+  "all": []
+ },
+ "LabMuffin": {
+  "pages": [
+   {
+    "meta": {
+     "result_count": 0
+    }
+   }
+  ],
+  "name": "LabMuffin",
+  "all": []
+ },
+ "sokoglam": {
+  "pages": [
+   {
+    "meta": {
+     "result_count": 0
+    }
+   }
+  ],
+  "name": "sokoglam",
+  "all": []
+ },
+ "cerave": {
+  "pages": [
+   {
+    "data": [
+     {
+      "author_id": "44693072",
+      "created_at": "2026-11-30T21:33:22.000Z",
+      "edit_history_tweet_ids": [
+       "2127516359118696955"
+      ],
+      "id": "2127516359118696955",
+      "public_metrics": {
+       "bookmark_count": 2,
+       "impression_count": 2173,
+       "like_count": 78,
+       "quote_count": 1,
+       "reply_count": 1,
+       "retweet_count": 3
+      },
+      "referenced_tweets": [
+       {
+        "id": "2127498209857880383",
+        "type": "quoted"
+       }
+      ],
+      "text": "damn a little hydration never hurt anybody https://t.co/YssdcuEi8a",
+      "url": "https://x.com/cerave/status/2127516359118696955"
+     },
+     {
+      "author_id": "44693072",
+      "created_at": "2026-11-30T15:57:02.000Z",
+      "edit_history_tweet_ids": [
+       "2127431719297151417"
+      ],
+      "id": "2127431719297151417",
+      "in_reply_to_user_id": "44693072",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 324,
+       "like_count": 2,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 1
+      },
+      "referenced_tweets": [
+       {
+        "id": "2127430989785731193",
+        "type": "replied_to"
+       }
+      ],
+      "text": "i love when the voice tells me to moisturize.. get tickets for dune part 3 in theaters, dec 18th #dune @dunemovie",
+      "url": "https://x.com/cerave/status/2127431719297151417"
+     },
+     {
+      "author_id": "44693072",
+      "created_at": "2026-11-30T15:54:08.000Z",
+      "edit_history_tweet_ids": [
+       "2127430989785731193"
+      ],
+      "id": "2127430989785731193",
+      "public_metrics": {
+       "bookmark_count": 6,
+       "impression_count": 6459,
+       "like_count": 80,
+       "quote_count": 2,
+       "reply_count": 3,
+       "retweet_count": 11
+      },
+      "referenced_tweets": [
+       {
+        "id": "2127332371448168819",
+        "type": "quoted"
+       }
+      ],
+      "text": "maybe this can hold you over in the meantime https://t.co/0TOvyI95OA https://t.co/FGYTg2pCJH",
+      "url": "https://x.com/cerave/status/2127430989785731193"
+     },
+     {
+      "author_id": "44693072",
+      "created_at": "2026-11-26T16:45:21.000Z",
+      "edit_history_tweet_ids": [
+       "2125994329567313936"
+      ],
+      "id": "2125994329567313936",
+      "public_metrics": {
+       "bookmark_count": 2,
+       "impression_count": 14289,
+       "like_count": 51,
+       "quote_count": 7,
+       "reply_count": 8,
+       "retweet_count": 6
+      },
+      "text": "happy thanksgiving … hope your turkey isn’t as dry as you 🙈",
+      "url": "https://x.com/cerave/status/2125994329567313936"
+     }
+    ],
+    "errors": [
+     {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2127332371448168819].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2127332371448168819",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2127332371448168819"
+     }
+    ],
+    "includes": {
+     "tweets": [
+      {
+       "author_id": "17525171",
+       "created_at": "2026-11-30T20:21:14.000Z",
+       "edit_history_tweet_ids": [
+        "2127498209857880383"
+       ],
+       "id": "2127498209857880383",
+       "public_metrics": {
+        "bookmark_count": 45,
+        "impression_count": 52850,
+        "like_count": 694,
+        "quote_count": 17,
+        "reply_count": 16,
+        "retweet_count": 86
+       },
+       "text": "The world premiere of “Dune: Part Three” in Los Angeles is moving from Tuesday, Dec. 1 to Wednesday, Dec. 2 due to severe weather.\n\n“Due to the forecast for severe weather in Los Angeles and in  consultation with city officials, we are postponing the ‘Dune: Part  Three’ world https://t.co/nZKcXkoZui"
+      },
+      {
+       "author_id": "44693072",
+       "created_at": "2026-11-30T15:54:08.000Z",
+       "edit_history_tweet_ids": [
+        "2127430989785731193"
+       ],
+       "id": "2127430989785731193",
+       "public_metrics": {
+        "bookmark_count": 6,
+        "impression_count": 6459,
+        "like_count": 80,
+        "quote_count": 2,
+        "reply_count": 3,
+        "retweet_count": 11
+       },
+       "referenced_tweets": [
+        {
+         "id": "2127332371448168819",
+         "type": "quoted"
+        }
+       ],
+       "text": "maybe this can hold you over in the meantime https://t.co/0TOvyI95OA https://t.co/FGYTg2pCJH"
+      }
+     ],
+     "users": [
+      {
+       "id": "44693072",
+       "name": "CeraVe",
+       "username": "cerave"
+      }
+     ]
+    },
+    "meta": {
+     "newest_id": "2127516359118696955",
+     "oldest_id": "2125994329567313936",
+     "result_count": 4
+    }
+   }
+  ],
+  "name": "CeraVe",
+  "all": [
+   {
+    "author_id": "44693072",
+    "created_at": "2026-11-30T21:33:22.000Z",
+    "edit_history_tweet_ids": [
+     "2127516359118696955"
+    ],
+    "id": "2127516359118696955",
+    "public_metrics": {
+     "bookmark_count": 2,
+     "impression_count": 2173,
+     "like_count": 78,
+     "quote_count": 1,
+     "reply_count": 1,
+     "retweet_count": 3
+    },
+    "referenced_tweets": [
+     {
+      "id": "2127498209857880383",
+      "type": "quoted"
+     }
+    ],
+    "text": "damn a little hydration never hurt anybody https://t.co/YssdcuEi8a",
+    "url": "https://x.com/cerave/status/2127516359118696955"
+   },
+   {
+    "author_id": "44693072",
+    "created_at": "2026-11-30T15:57:02.000Z",
+    "edit_history_tweet_ids": [
+     "2127431719297151417"
+    ],
+    "id": "2127431719297151417",
+    "in_reply_to_user_id": "44693072",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 324,
+     "like_count": 2,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 1
+    },
+    "referenced_tweets": [
+     {
+      "id": "2127430989785731193",
+      "type": "replied_to"
+     }
+    ],
+    "text": "i love when the voice tells me to moisturize.. get tickets for dune part 3 in theaters, dec 18th #dune @dunemovie",
+    "url": "https://x.com/cerave/status/2127431719297151417"
+   },
+   {
+    "author_id": "44693072",
+    "created_at": "2026-11-30T15:54:08.000Z",
+    "edit_history_tweet_ids": [
+     "2127430989785731193"
+    ],
+    "id": "2127430989785731193",
+    "public_metrics": {
+     "bookmark_count": 6,
+     "impression_count": 6459,
+     "like_count": 80,
+     "quote_count": 2,
+     "reply_count": 3,
+     "retweet_count": 11
+    },
+    "referenced_tweets": [
+     {
+      "id": "2127332371448168819",
+      "type": "quoted"
+     }
+    ],
+    "text": "maybe this can hold you over in the meantime https://t.co/0TOvyI95OA https://t.co/FGYTg2pCJH",
+    "url": "https://x.com/cerave/status/2127430989785731193"
+   },
+   {
+    "author_id": "44693072",
+    "created_at": "2026-11-26T16:45:21.000Z",
+    "edit_history_tweet_ids": [
+     "2125994329567313936"
+    ],
+    "id": "2125994329567313936",
+    "public_metrics": {
+     "bookmark_count": 2,
+     "impression_count": 14289,
+     "like_count": 51,
+     "quote_count": 7,
+     "reply_count": 8,
+     "retweet_count": 6
+    },
+    "text": "happy thanksgiving … hope your turkey isn’t as dry as you 🙈",
+    "url": "https://x.com/cerave/status/2125994329567313936"
+   }
+  ]
+ },
+ "DiscoverSelf": {
+  "pages": [
+   {
+    "data": [
+     {
+      "author_id": "24968293",
+      "created_at": "2026-11-30T15:57:00.000Z",
+      "edit_history_tweet_ids": [
+       "2127431710845366560"
+      ],
+      "id": "2127431710845366560",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 33,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "Small-batch shea butter soap made in Colorado, boxed and ready to give. A thoughtful #gift for the friend who has everything. #HolidayGiftIdeas #gifts #giftsforher #HoildaySeason https://t.co/ktZ09wiYDa https://t.co/H9fQy4jDwu",
+      "url": "https://x.com/DiscoverSelf/status/2127431710845366560"
+     },
+     {
+      "author_id": "24968293",
+      "created_at": "2026-11-29T18:44:00.000Z",
+      "edit_history_tweet_ids": [
+       "2127111349599903883"
+      ],
+      "id": "2127111349599903883",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 38,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "Stocking stuffer idea for the women you love: a gentle electric #toothbrush. Small daily comfort counts, especially in midlife. #MenopauseGifts #HolidayGiftIdeas #giftsforher #gift #holidayseason https://t.co/7GWrdVwTZP https://t.co/6SJZyV5UDc",
+      "url": "https://x.com/DiscoverSelf/status/2127111349599903883"
+     }
+    ],
+    "includes": {
+     "users": [
+      {
+       "id": "24968293",
+       "name": "Celebrate Woman",
+       "username": "DiscoverSelf"
+      }
+     ]
+    },
+    "meta": {
+     "newest_id": "2127431710845366560",
+     "oldest_id": "2127111349599903883",
+     "result_count": 2
+    }
+   }
+  ],
+  "name": "Celebrate Woman",
+  "all": [
+   {
+    "author_id": "24968293",
+    "created_at": "2026-11-30T15:57:00.000Z",
+    "edit_history_tweet_ids": [
+     "2127431710845366560"
+    ],
+    "id": "2127431710845366560",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 33,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "text": "Small-batch shea butter soap made in Colorado, boxed and ready to give. A thoughtful #gift for the friend who has everything. #HolidayGiftIdeas #gifts #giftsforher #HoildaySeason https://t.co/ktZ09wiYDa https://t.co/H9fQy4jDwu",
+    "url": "https://x.com/DiscoverSelf/status/2127431710845366560"
+   },
+   {
+    "author_id": "24968293",
+    "created_at": "2026-11-29T18:44:00.000Z",
+    "edit_history_tweet_ids": [
+     "2127111349599903883"
+    ],
+    "id": "2127111349599903883",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 38,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "text": "Stocking stuffer idea for the women you love: a gentle electric #toothbrush. Small daily comfort counts, especially in midlife. #MenopauseGifts #HolidayGiftIdeas #giftsforher #gift #holidayseason https://t.co/7GWrdVwTZP https://t.co/6SJZyV5UDc",
+    "url": "https://x.com/DiscoverSelf/status/2127111349599903883"
+   }
+  ]
+ },
+ "skincarebyhyram": {
+  "pages": [
+   {
+    "meta": {
+     "result_count": 0
+    }
+   }
+  ],
+  "name": "skincarebyhyram",
+  "all": []
+ }
+}

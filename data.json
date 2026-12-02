@@ -2,14 +2,15 @@
   "title": "Cat's Health and Beauty · daily X skincare digest - 2026-11-30",
   "date": "2026-12-02",
   "timezone": "America/Vancouver",
-  "updated": "2026-12-02T09:45:24-07:00",
+  "updated": "2026-12-02T11:06:28-07:00",
   "brand_title": "Cat's Health and Beauty · X Skincare Board",
   "brand_handle": "@CatsBeauty26",
   "virals_title": "Outsiders · last 48h",
   "hits": [
     {
       "handle": "cerave",
-      "views": 14286,
+      "name": "CeraVe",
+      "views": 14289,
       "url": "https://x.com/cerave/status/2125994329567313936",
       "posted_at": "2026-11-26T16:45:21.000Z",
       "text": "happy thanksgiving … hope your turkey isn’t as dry as you 🙈",
@@ -63,12 +64,12 @@
   "virals_target": 0,
   "hits_count": 1,
   "outsiders_count": 0,
-  "watch_window": "2026-11-25T16Z to 2026-12-02T16:45Z",
+  "watch_window": "2026-11-25T18Z to 2026-12-02T18:06Z",
   "watchlist_posts_7d": [
     {
       "handle": "cerave",
       "name": "CeraVe",
-      "views": 14286,
+      "views": 14289,
       "url": "https://x.com/cerave/status/2125994329567313936",
       "posted_at": "2026-11-26T16:45:21.000Z",
       "text": "happy thanksgiving … hope your turkey isn’t as dry as you 🙈"
@@ -92,37 +93,40 @@
   ],
   "drafts_today": [
     {
-      "topic": "GLP-1: plan for after",
-      "platform": "X",
+      "topic": "Winter hair: it's where the shampoo goes",
       "keywords": [
-        "GLP-1",
-        "no hype"
+        "winter hair",
+        "over 40",
+        "botalab"
       ],
-      "text": "Before anyone starts a GLP-1, ask one question: what's the plan for after?\n\nNew modelling suggests about half the weight comes back within 7.5 months of stopping.\n\nThat's not a reason to panic. It's a reason to build the habits now: protein, strength, sleep.",
-      "chars": 258,
-      "intent_url": "https://x.com/intent/post?text=Before%20anyone%20starts%20a%20GLP-1%2C%20ask%20one%20question%3A%20what%27s%20the%20plan%20for%20after%3F%0A%0ANew%20modelling%20suggests%20about%20half%20the%20weight%20comes%20back%20within%207.5%20months%20of%20stopping.%0A%0AThat%27s%20not%20a%20reason%20to%20panic.%20It%27s%20a%20reason%20to%20build%20the%20habits%20now%3A%20protein%2C%20strength%2C%20sleep."
+      "text": "Winter hair after 40? Your shampoo isn't the problem. Where you put it is.\n\n1. Warm water, not hot\n2. Shampoo the scalp only, not the ends\n3. Conditioner after, rinse well\n4. 1–2 pumps of hair oil on mid-lengths and ends\n\nSave this for your next wash day.",
+      "platform": "X",
+      "chars": 255,
+      "intent_url": "https://x.com/intent/post?text=Winter%20hair%20after%2040%3F%20Your%20shampoo%20isn%27t%20the%20problem.%20Where%20you%20put%20it%20is.%0A%0A1.%20Warm%20water%2C%20not%20hot%0A2.%20Shampoo%20the%20scalp%20only%2C%20not%20the%20ends%0A3.%20Conditioner%20after%2C%20rinse%20well%0A4.%201%E2%80%932%20pumps%20of%20hair%20oil%20on%20mid-lengths%20and%20ends%0A%0ASave%20this%20for%20your%20next%20wash%20day."
     },
     {
-      "topic": "GLP-1: the habits are what you keep",
-      "platform": "X",
+      "topic": "A good cleanse starts on a dry face",
       "keywords": [
-        "GLP-1",
-        "women in their 70s",
-        "weight management"
+        "double cleanse",
+        "dry skin",
+        "over 40"
       ],
-      "text": "The quiet part of every GLP-1 headline: the habits are what you keep.\n\nAt my age I want things that still work in a year:\n• Protein at every meal\n• A daily walk\n• Light weights twice a week\n\nWhat's one habit you'd keep no matter what?",
-      "chars": 234,
-      "intent_url": "https://x.com/intent/post?text=The%20quiet%20part%20of%20every%20GLP-1%20headline%3A%20the%20habits%20are%20what%20you%20keep.%0A%0AAt%20my%20age%20I%20want%20things%20that%20still%20work%20in%20a%20year%3A%0A%E2%80%A2%20Protein%20at%20every%20meal%0A%E2%80%A2%20A%20daily%20walk%0A%E2%80%A2%20Light%20weights%20twice%20a%20week%0A%0AWhat%27s%20one%20habit%20you%27d%20keep%20no%20matter%20what%3F"
+      "text": "I wish more women over 40 knew this: a good cleanse starts on a dry face.\n\n• Cleansing oil on dry hands, dry skin\n• Add warm water until it turns milky\n• Second cleanse, warm rinse\n• Pat dry, then start your Booster\n\nHot water feels nice in December. Your cheeks disagree.",
+      "platform": "X",
+      "chars": 272,
+      "intent_url": "https://x.com/intent/post?text=I%20wish%20more%20women%20over%2040%20knew%20this%3A%20a%20good%20cleanse%20starts%20on%20a%20dry%20face.%0A%0A%E2%80%A2%20Cleansing%20oil%20on%20dry%20hands%2C%20dry%20skin%0A%E2%80%A2%20Add%20warm%20water%20until%20it%20turns%20milky%0A%E2%80%A2%20Second%20cleanse%2C%20warm%20rinse%0A%E2%80%A2%20Pat%20dry%2C%20then%20start%20your%20Booster%0A%0AHot%20water%20feels%20nice%20in%20December.%20Your%20cheeks%20disagree."
     },
     {
-      "topic": "GLP-1: what happens when you stop",
-      "platform": "LinkedIn",
+      "topic": "Winter skin group chat",
       "keywords": [
-        "GLP-1",
-        "women in their 70s"
+        "winter skin",
+        "skin barrier",
+        "less is more"
       ],
-      "text": "Everyone is talking about GLP-1s. Fewer people are talking about what happens when you stop.\n\nThis week a model based on clinical trial data was shared widely on X: about half of the weight lost is projected to come back within 7.5 months of stopping. Another trial found most people regained at least a quarter of what they'd lost within a year.\n\nI'm not sharing that to scare anyone. Whatever you decide with your doctor, I think it's the most practical question to ask up front: what's my plan for after?\n\nFor me, in my 70s, the answer is always the boring stuff:\n• Protein first at every meal\n• Moving every day, even if it's just a walk by the water\n• Some strength work to hold on to muscle\n• Sleep and gut health, because everything runs better when those are steady\n\nNo quick fix lasts on its own. The habits you build alongside it are what you keep.\n\nIf you've used a GLP-1, or decided not to, what helped you most?",
-      "chars": 924
+      "text": "If winter skin had a group chat, these would be the regulars:\n\n🔥 The furnace\n🚿 The extra-hot shower\n🏃‍♀️ Rushing your layers before bed\n\nKick them out: warm water, let each layer dry, body cream fresh out of the shower.\n\nWho's the loudest one at your house?",
+      "platform": "X",
+      "chars": 257,
+      "intent_url": "https://x.com/intent/post?text=If%20winter%20skin%20had%20a%20group%20chat%2C%20these%20would%20be%20the%20regulars%3A%0A%0A%F0%9F%94%A5%20The%20furnace%0A%F0%9F%9A%BF%20The%20extra-hot%20shower%0A%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%20Rushing%20your%20layers%20before%20bed%0A%0AKick%20them%20out%3A%20warm%20water%2C%20let%20each%20layer%20dry%2C%20body%20cream%20fresh%20out%20of%20the%20shower.%0A%0AWho%27s%20the%20loudest%20one%20at%20your%20house%3F"
     }
   ],
   "trend_keywords": {
@@ -152,37 +156,40 @@
   "trend_radar": {
     "ideas": [
       {
-        "topic": "GLP-1: plan for after",
-        "platform": "X",
+        "topic": "Winter hair: it's where the shampoo goes",
         "keywords": [
-          "GLP-1",
-          "no hype"
+          "winter hair",
+          "over 40",
+          "botalab"
         ],
-        "text": "Before anyone starts a GLP-1, ask one question: what's the plan for after?\n\nNew modelling suggests about half the weight comes back within 7.5 months of stopping.\n\nThat's not a reason to panic. It's a reason to build the habits now: protein, strength, sleep.",
-        "chars": 258,
-        "intent_url": "https://x.com/intent/post?text=Before%20anyone%20starts%20a%20GLP-1%2C%20ask%20one%20question%3A%20what%27s%20the%20plan%20for%20after%3F%0A%0ANew%20modelling%20suggests%20about%20half%20the%20weight%20comes%20back%20within%207.5%20months%20of%20stopping.%0A%0AThat%27s%20not%20a%20reason%20to%20panic.%20It%27s%20a%20reason%20to%20build%20the%20habits%20now%3A%20protein%2C%20strength%2C%20sleep."
+        "text": "Winter hair after 40? Your shampoo isn't the problem. Where you put it is.\n\n1. Warm water, not hot\n2. Shampoo the scalp only, not the ends\n3. Conditioner after, rinse well\n4. 1–2 pumps of hair oil on mid-lengths and ends\n\nSave this for your next wash day.",
+        "platform": "X",
+        "chars": 255,
+        "intent_url": "https://x.com/intent/post?text=Winter%20hair%20after%2040%3F%20Your%20shampoo%20isn%27t%20the%20problem.%20Where%20you%20put%20it%20is.%0A%0A1.%20Warm%20water%2C%20not%20hot%0A2.%20Shampoo%20the%20scalp%20only%2C%20not%20the%20ends%0A3.%20Conditioner%20after%2C%20rinse%20well%0A4.%201%E2%80%932%20pumps%20of%20hair%20oil%20on%20mid-lengths%20and%20ends%0A%0ASave%20this%20for%20your%20next%20wash%20day."
       },
       {
-        "topic": "GLP-1: the habits are what you keep",
-        "platform": "X",
+        "topic": "A good cleanse starts on a dry face",
         "keywords": [
-          "GLP-1",
-          "women in their 70s",
-          "weight management"
+          "double cleanse",
+          "dry skin",
+          "over 40"
         ],
-        "text": "The quiet part of every GLP-1 headline: the habits are what you keep.\n\nAt my age I want things that still work in a year:\n• Protein at every meal\n• A daily walk\n• Light weights twice a week\n\nWhat's one habit you'd keep no matter what?",
-        "chars": 234,
-        "intent_url": "https://x.com/intent/post?text=The%20quiet%20part%20of%20every%20GLP-1%20headline%3A%20the%20habits%20are%20what%20you%20keep.%0A%0AAt%20my%20age%20I%20want%20things%20that%20still%20work%20in%20a%20year%3A%0A%E2%80%A2%20Protein%20at%20every%20meal%0A%E2%80%A2%20A%20daily%20walk%0A%E2%80%A2%20Light%20weights%20twice%20a%20week%0A%0AWhat%27s%20one%20habit%20you%27d%20keep%20no%20matter%20what%3F"
+        "text": "I wish more women over 40 knew this: a good cleanse starts on a dry face.\n\n• Cleansing oil on dry hands, dry skin\n• Add warm water until it turns milky\n• Second cleanse, warm rinse\n• Pat dry, then start your Booster\n\nHot water feels nice in December. Your cheeks disagree.",
+        "platform": "X",
+        "chars": 272,
+        "intent_url": "https://x.com/intent/post?text=I%20wish%20more%20women%20over%2040%20knew%20this%3A%20a%20good%20cleanse%20starts%20on%20a%20dry%20face.%0A%0A%E2%80%A2%20Cleansing%20oil%20on%20dry%20hands%2C%20dry%20skin%0A%E2%80%A2%20Add%20warm%20water%20until%20it%20turns%20milky%0A%E2%80%A2%20Second%20cleanse%2C%20warm%20rinse%0A%E2%80%A2%20Pat%20dry%2C%20then%20start%20your%20Booster%0A%0AHot%20water%20feels%20nice%20in%20December.%20Your%20cheeks%20disagree."
       },
       {
-        "topic": "GLP-1: what happens when you stop",
-        "platform": "LinkedIn",
+        "topic": "Winter skin group chat",
         "keywords": [
-          "GLP-1",
-          "women in their 70s"
+          "winter skin",
+          "skin barrier",
+          "less is more"
         ],
-        "text": "Everyone is talking about GLP-1s. Fewer people are talking about what happens when you stop.\n\nThis week a model based on clinical trial data was shared widely on X: about half of the weight lost is projected to come back within 7.5 months of stopping. Another trial found most people regained at least a quarter of what they'd lost within a year.\n\nI'm not sharing that to scare anyone. Whatever you decide with your doctor, I think it's the most practical question to ask up front: what's my plan for after?\n\nFor me, in my 70s, the answer is always the boring stuff:\n• Protein first at every meal\n• Moving every day, even if it's just a walk by the water\n• Some strength work to hold on to muscle\n• Sleep and gut health, because everything runs better when those are steady\n\nNo quick fix lasts on its own. The habits you build alongside it are what you keep.\n\nIf you've used a GLP-1, or decided not to, what helped you most?",
-        "chars": 924
+        "text": "If winter skin had a group chat, these would be the regulars:\n\n🔥 The furnace\n🚿 The extra-hot shower\n🏃‍♀️ Rushing your layers before bed\n\nKick them out: warm water, let each layer dry, body cream fresh out of the shower.\n\nWho's the loudest one at your house?",
+        "platform": "X",
+        "chars": 257,
+        "intent_url": "https://x.com/intent/post?text=If%20winter%20skin%20had%20a%20group%20chat%2C%20these%20would%20be%20the%20regulars%3A%0A%0A%F0%9F%94%A5%20The%20furnace%0A%F0%9F%9A%BF%20The%20extra-hot%20shower%0A%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%20Rushing%20your%20layers%20before%20bed%0A%0AKick%20them%20out%3A%20warm%20water%2C%20let%20each%20layer%20dry%2C%20body%20cream%20fresh%20out%20of%20the%20shower.%0A%0AWho%27s%20the%20loudest%20one%20at%20your%20house%3F"
       }
     ]
   },
@@ -212,8 +219,8 @@
     {
       "handle": "cerave",
       "name": "CeraVe",
-      "views": 14286,
-      "total_views": 14286,
+      "views": 14289,
+      "total_views": 14289,
       "hit": true
     },
     {
