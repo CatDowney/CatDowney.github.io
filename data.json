@@ -1,21 +1,29 @@
 {
-  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-11-30",
-  "date": "2026-12-02",
+  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-03",
+  "date": "2026-12-03",
   "timezone": "America/Vancouver",
-  "updated": "2026-12-02T11:06:28-07:00",
+  "updated": "2026-12-03T09:37:20-07:00",
   "brand_title": "Cat's Health and Beauty · X Skincare Board",
   "brand_handle": "@CatsBeauty26",
   "virals_title": "Outsiders · last 48h",
   "hits": [
     {
       "handle": "cerave",
-      "name": "CeraVe",
-      "views": 14289,
+      "views": 14336,
       "url": "https://x.com/cerave/status/2125994329567313936",
-      "posted_at": "2026-11-26T16:45:21.000Z",
       "text": "happy thanksgiving … hope your turkey isn’t as dry as you 🙈",
+      "name": "CeraVe",
       "highlight": true,
       "hook": "happy thanksgiving … hope your turkey isn’t as dry as you 🙈"
+    },
+    {
+      "handle": "cerave",
+      "views": 12441,
+      "url": "https://x.com/cerave/status/2128296423342977250",
+      "text": "you spent 100,000 minutes listening to drake and couldn’t find 5 minutes moisture after taking a shower 🤨",
+      "name": "CeraVe",
+      "highlight": true,
+      "hook": "you spent 100,000 minutes listening to drake and couldn’t find 5 minutes moisture after taking a shower 🤨"
     }
   ],
   "virals": [],
@@ -29,8 +37,8 @@
     },
     {
       "handle": "DiscoverSelf",
-      "reason": "2 originals in the last 7 days; highest 38 views",
-      "max_views": 38
+      "reason": "2 originals in the last 7 days; highest 40 views",
+      "max_views": 40
     },
     {
       "handle": "LabMuffin",
@@ -62,71 +70,61 @@
   "narrative_synthesis": "",
   "virals_window": "last ~48h",
   "virals_target": 0,
-  "hits_count": 1,
+  "hits_count": 2,
   "outsiders_count": 0,
   "watch_window": "2026-11-25T18Z to 2026-12-02T18:06Z",
   "watchlist_posts_7d": [
     {
       "handle": "cerave",
-      "name": "CeraVe",
-      "views": 14289,
+      "views": 14336,
       "url": "https://x.com/cerave/status/2125994329567313936",
-      "posted_at": "2026-11-26T16:45:21.000Z",
-      "text": "happy thanksgiving … hope your turkey isn’t as dry as you 🙈"
+      "text": "happy thanksgiving … hope your turkey isn’t as dry as you 🙈",
+      "name": "CeraVe"
+    },
+    {
+      "handle": "cerave",
+      "views": 12441,
+      "url": "https://x.com/cerave/status/2128296423342977250",
+      "text": "you spent 100,000 minutes listening to drake and couldn’t find 5 minutes moisture after taking a shower 🤨",
+      "name": "CeraVe"
     },
     {
       "handle": "DiscoverSelf",
-      "name": "Celebrate Woman",
-      "views": 38,
+      "views": 40,
       "url": "https://x.com/DiscoverSelf/status/2127111349599903883",
       "posted_at": "2026-11-29T18:44:00.000Z",
-      "text": "Stocking stuffer idea for the women you love: a gentle electric #toothbrush. Small daily comfort counts, especially in midlife. #MenopauseGifts #HolidayGiftIdeas #giftsforher #gift #holidayseason https://t.co/7GWrdVwTZP https://t.co/6SJZyV5UDc"
+      "text": "Stocking stuffer idea for the women you love: a gentle electric #toothbrush. Small daily comfort counts, especially in midlife. #MenopauseGifts #HolidayGiftIdeas #giftsforher #gift #holidayseason https://t.co/7GWrdVwTZP https://t.co/6SJZyV5UDc",
+      "name": "Celebrate Woman"
     },
     {
       "handle": "DiscoverSelf",
-      "name": "Celebrate Woman",
-      "views": 33,
+      "views": 37,
       "url": "https://x.com/DiscoverSelf/status/2127431710845366560",
       "posted_at": "2026-11-30T15:57:00.000Z",
-      "text": "Small-batch shea butter soap made in Colorado, boxed and ready to give. A thoughtful #gift for the friend who has everything. #HolidayGiftIdeas #gifts #giftsforher #HoildaySeason https://t.co/ktZ09wiYDa https://t.co/H9fQy4jDwu"
+      "text": "Small-batch shea butter soap made in Colorado, boxed and ready to give. A thoughtful #gift for the friend who has everything. #HolidayGiftIdeas #gifts #giftsforher #HoildaySeason https://t.co/ktZ09wiYDa https://t.co/H9fQy4jDwu",
+      "name": "Celebrate Woman"
     }
   ],
   "drafts_today": [
     {
-      "topic": "Winter hair: it's where the shampoo goes",
-      "keywords": [
-        "winter hair",
-        "over 40",
-        "botalab"
-      ],
-      "text": "Winter hair after 40? Your shampoo isn't the problem. Where you put it is.\n\n1. Warm water, not hot\n2. Shampoo the scalp only, not the ends\n3. Conditioner after, rinse well\n4. 1–2 pumps of hair oil on mid-lengths and ends\n\nSave this for your next wash day.",
       "platform": "X",
-      "chars": 255,
-      "intent_url": "https://x.com/intent/post?text=Winter%20hair%20after%2040%3F%20Your%20shampoo%20isn%27t%20the%20problem.%20Where%20you%20put%20it%20is.%0A%0A1.%20Warm%20water%2C%20not%20hot%0A2.%20Shampoo%20the%20scalp%20only%2C%20not%20the%20ends%0A3.%20Conditioner%20after%2C%20rinse%20well%0A4.%201%E2%80%932%20pumps%20of%20hair%20oil%20on%20mid-lengths%20and%20ends%0A%0ASave%20this%20for%20your%20next%20wash%20day."
+      "title": "5 minutes (Wrapped season)",
+      "text": "Wrapped season. If you found hours for music this year, you can find five minutes for your skin.\n\nMy December routine, in my 70s on the Sunshine Coast: gentle cleanser, calming gel, serum, moisturizer.\n\nDone before the kettle boils."
     },
     {
-      "topic": "A good cleanse starts on a dry face",
-      "keywords": [
-        "double cleanse",
-        "dry skin",
-        "over 40"
-      ],
-      "text": "I wish more women over 40 knew this: a good cleanse starts on a dry face.\n\n• Cleansing oil on dry hands, dry skin\n• Add warm water until it turns milky\n• Second cleanse, warm rinse\n• Pat dry, then start your Booster\n\nHot water feels nice in December. Your cheeks disagree.",
       "platform": "X",
-      "chars": 272,
-      "intent_url": "https://x.com/intent/post?text=I%20wish%20more%20women%20over%2040%20knew%20this%3A%20a%20good%20cleanse%20starts%20on%20a%20dry%20face.%0A%0A%E2%80%A2%20Cleansing%20oil%20on%20dry%20hands%2C%20dry%20skin%0A%E2%80%A2%20Add%20warm%20water%20until%20it%20turns%20milky%0A%E2%80%A2%20Second%20cleanse%2C%20warm%20rinse%0A%E2%80%A2%20Pat%20dry%2C%20then%20start%20your%20Booster%0A%0AHot%20water%20feels%20nice%20in%20December.%20Your%20cheeks%20disagree."
+      "title": "Start on the inside",
+      "text": "Some of the best skin advice I've had has nothing to do with skin.\n\nLook after your gut. Drink your water. Sleep.\n\nThen keep what goes on your face simple and gentle. At my age, fewer products and more consistency beats any miracle jar."
     },
     {
-      "topic": "Winter skin group chat",
-      "keywords": [
-        "winter skin",
-        "skin barrier",
-        "less is more"
-      ],
-      "text": "If winter skin had a group chat, these would be the regulars:\n\n🔥 The furnace\n🚿 The extra-hot shower\n🏃‍♀️ Rushing your layers before bed\n\nKick them out: warm water, let each layer dry, body cream fresh out of the shower.\n\nWho's the loudest one at your house?",
       "platform": "X",
-      "chars": 257,
-      "intent_url": "https://x.com/intent/post?text=If%20winter%20skin%20had%20a%20group%20chat%2C%20these%20would%20be%20the%20regulars%3A%0A%0A%F0%9F%94%A5%20The%20furnace%0A%F0%9F%9A%BF%20The%20extra-hot%20shower%0A%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%20Rushing%20your%20layers%20before%20bed%0A%0AKick%20them%20out%3A%20warm%20water%2C%20let%20each%20layer%20dry%2C%20body%20cream%20fresh%20out%20of%20the%20shower.%0A%0AWho%27s%20the%20loudest%20one%20at%20your%20house%3F"
+      "title": "What's backed, what isn't",
+      "text": "I like health posts that separate what's proven from what's hoped.\n\nSome GLP-1 benefits now have strong trial data. Others, like Alzheimer's, didn't hold up.\n\nThat's how I want to talk about health: what's backed, what isn't, and what I'm doing either way."
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Skin starts on the inside",
+      "text": "Skin advice I wish I'd heard earlier: start on the inside.\n\nA post doing the rounds on X this week put it simply: years of skincare taught one person that gut health changes everything. I agree, and at my age I feel it.\n\nIn my 70s, living on the Sunshine Coast, my skin is more sensitive than it used to be. Winter here means damp air outside and dry heat inside, and my skin notices both.\n\nWhat's helped me most isn't a stronger product. It's a simpler approach:\n• Look after my gut first: real food, fermented foods, plenty of water\n• Keep my routine gentle: cleanser, calming gel, serum, moisturizer\n• Do it every day, even when it's only five minutes\n\nNo miracle jar. Just consistency, from the inside out.\n\nWhat's one small habit that's made the biggest difference to your skin?"
     }
   ],
   "trend_keywords": {
@@ -156,40 +154,24 @@
   "trend_radar": {
     "ideas": [
       {
-        "topic": "Winter hair: it's where the shampoo goes",
-        "keywords": [
-          "winter hair",
-          "over 40",
-          "botalab"
-        ],
-        "text": "Winter hair after 40? Your shampoo isn't the problem. Where you put it is.\n\n1. Warm water, not hot\n2. Shampoo the scalp only, not the ends\n3. Conditioner after, rinse well\n4. 1–2 pumps of hair oil on mid-lengths and ends\n\nSave this for your next wash day.",
         "platform": "X",
-        "chars": 255,
-        "intent_url": "https://x.com/intent/post?text=Winter%20hair%20after%2040%3F%20Your%20shampoo%20isn%27t%20the%20problem.%20Where%20you%20put%20it%20is.%0A%0A1.%20Warm%20water%2C%20not%20hot%0A2.%20Shampoo%20the%20scalp%20only%2C%20not%20the%20ends%0A3.%20Conditioner%20after%2C%20rinse%20well%0A4.%201%E2%80%932%20pumps%20of%20hair%20oil%20on%20mid-lengths%20and%20ends%0A%0ASave%20this%20for%20your%20next%20wash%20day."
+        "title": "5 minutes (Wrapped season)",
+        "text": "Wrapped season. If you found hours for music this year, you can find five minutes for your skin.\n\nMy December routine, in my 70s on the Sunshine Coast: gentle cleanser, calming gel, serum, moisturizer.\n\nDone before the kettle boils."
       },
       {
-        "topic": "A good cleanse starts on a dry face",
-        "keywords": [
-          "double cleanse",
-          "dry skin",
-          "over 40"
-        ],
-        "text": "I wish more women over 40 knew this: a good cleanse starts on a dry face.\n\n• Cleansing oil on dry hands, dry skin\n• Add warm water until it turns milky\n• Second cleanse, warm rinse\n• Pat dry, then start your Booster\n\nHot water feels nice in December. Your cheeks disagree.",
         "platform": "X",
-        "chars": 272,
-        "intent_url": "https://x.com/intent/post?text=I%20wish%20more%20women%20over%2040%20knew%20this%3A%20a%20good%20cleanse%20starts%20on%20a%20dry%20face.%0A%0A%E2%80%A2%20Cleansing%20oil%20on%20dry%20hands%2C%20dry%20skin%0A%E2%80%A2%20Add%20warm%20water%20until%20it%20turns%20milky%0A%E2%80%A2%20Second%20cleanse%2C%20warm%20rinse%0A%E2%80%A2%20Pat%20dry%2C%20then%20start%20your%20Booster%0A%0AHot%20water%20feels%20nice%20in%20December.%20Your%20cheeks%20disagree."
+        "title": "Start on the inside",
+        "text": "Some of the best skin advice I've had has nothing to do with skin.\n\nLook after your gut. Drink your water. Sleep.\n\nThen keep what goes on your face simple and gentle. At my age, fewer products and more consistency beats any miracle jar."
       },
       {
-        "topic": "Winter skin group chat",
-        "keywords": [
-          "winter skin",
-          "skin barrier",
-          "less is more"
-        ],
-        "text": "If winter skin had a group chat, these would be the regulars:\n\n🔥 The furnace\n🚿 The extra-hot shower\n🏃‍♀️ Rushing your layers before bed\n\nKick them out: warm water, let each layer dry, body cream fresh out of the shower.\n\nWho's the loudest one at your house?",
         "platform": "X",
-        "chars": 257,
-        "intent_url": "https://x.com/intent/post?text=If%20winter%20skin%20had%20a%20group%20chat%2C%20these%20would%20be%20the%20regulars%3A%0A%0A%F0%9F%94%A5%20The%20furnace%0A%F0%9F%9A%BF%20The%20extra-hot%20shower%0A%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%20Rushing%20your%20layers%20before%20bed%0A%0AKick%20them%20out%3A%20warm%20water%2C%20let%20each%20layer%20dry%2C%20body%20cream%20fresh%20out%20of%20the%20shower.%0A%0AWho%27s%20the%20loudest%20one%20at%20your%20house%3F"
+        "title": "What's backed, what isn't",
+        "text": "I like health posts that separate what's proven from what's hoped.\n\nSome GLP-1 benefits now have strong trial data. Others, like Alzheimer's, didn't hold up.\n\nThat's how I want to talk about health: what's backed, what isn't, and what I'm doing either way."
+      },
+      {
+        "platform": "LinkedIn",
+        "title": "Skin starts on the inside",
+        "text": "Skin advice I wish I'd heard earlier: start on the inside.\n\nA post doing the rounds on X this week put it simply: years of skincare taught one person that gut health changes everything. I agree, and at my age I feel it.\n\nIn my 70s, living on the Sunshine Coast, my skin is more sensitive than it used to be. Winter here means damp air outside and dry heat inside, and my skin notices both.\n\nWhat's helped me most isn't a stronger product. It's a simpler approach:\n• Look after my gut first: real food, fermented foods, plenty of water\n• Keep my routine gentle: cleanser, calming gel, serum, moisturizer\n• Do it every day, even when it's only five minutes\n\nNo miracle jar. Just consistency, from the inside out.\n\nWhat's one small habit that's made the biggest difference to your skin?"
       }
     ]
   },
@@ -212,15 +194,15 @@
     {
       "handle": "DiscoverSelf",
       "name": "Celebrate Woman",
-      "views": 38,
-      "total_views": 71,
+      "views": 40,
+      "total_views": 77,
       "hit": false
     },
     {
       "handle": "cerave",
       "name": "CeraVe",
-      "views": 14289,
-      "total_views": 14289,
+      "views": 14336,
+      "total_views": 26777,
       "hit": true
     },
     {
@@ -262,35 +244,36 @@
   "you_rank": null,
   "trend_input_only_posts": [],
   "leaderboards": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "tracking_start": "2026-10-27",
     "days_included": [
-      "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "month_days_included": [
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "week": {
-      "label": "Rolling week · Nov 26–Dec 2",
+      "label": "Rolling week · Nov 27–Dec 3",
       "range": [
-        "2026-11-26",
-        "2026-12-02"
+        "2026-11-27",
+        "2026-12-03"
       ],
       "entries": [
         {
           "handle": "@cerave",
-          "name": "cerave",
-          "hits": 2,
-          "days": 2,
-          "views": 27573,
-          "best": 13931,
+          "name": "CeraVe",
+          "hits": 4,
+          "days": 3,
+          "views": 54350,
+          "best": 14336,
           "best_url": "https://x.com/cerave/status/2125994329567313936"
         }
       ]
@@ -299,9 +282,19 @@
       "label": "December 2026 · from Dec 1",
       "range": [
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-03"
       ],
-      "entries": []
+      "entries": [
+        {
+          "handle": "@cerave",
+          "name": "CeraVe",
+          "hits": 2,
+          "days": 1,
+          "views": 26777,
+          "best": 14336,
+          "best_url": "https://x.com/cerave/status/2125994329567313936"
+        }
+      ]
     }
   }
 }
