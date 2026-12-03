@@ -1,0 +1,138 @@
+[
+ {
+  "data": [
+   {
+    "conversation_id": "2119876070786658774",
+    "created_at": "2026-11-09T19:33:35.000Z",
+    "edit_history_tweet_ids": [
+     "2119876070786658774"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/Bp3Q6zp84G",
+       "end": 86,
+       "expanded_url": "https://x.com/CatsBeauty26/status/2119876070786658774/photo/1",
+       "media_key": "3_2119876064490950657",
+       "start": 63,
+       "url": "https://t.co/Bp3Q6zp84G"
+      }
+     ]
+    },
+    "id": "2119876070786658774",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 1,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "text": "Your skin, by the decade ends by asking \"Which decade are you? https://t.co/Bp3Q6zp84G",
+    "url": "https://x.com/i/status/2119876070786658774"
+   },
+   {
+    "conversation_id": "2119502162158039487",
+    "created_at": "2026-11-08T18:47:48.000Z",
+    "edit_history_tweet_ids": [
+     "2119502162158039487"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/tsMM2f70Vx",
+       "end": 153,
+       "expanded_url": "https://x.com/CatsBeauty26/status/2119502162158039487/photo/1",
+       "media_key": "3_2119502155535323136",
+       "start": 130,
+       "url": "https://t.co/tsMM2f70Vx"
+      }
+     ]
+    },
+    "id": "2119502162158039487",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 2,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "text": "Tip from dermatologists: for mature skin, swap bar soap for a mild cleanser. Mine is the award-winning RIMAN Incellderm Balancing https://t.co/tsMM2f70Vx",
+    "url": "https://x.com/i/status/2119502162158039487"
+   },
+   {
+    "conversation_id": "2119244890018382192",
+    "created_at": "2026-11-08T01:45:30.000Z",
+    "edit_history_tweet_ids": [
+     "2119244890018382192"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/Q87Eh84pRL",
+       "end": 102,
+       "expanded_url": "https://x.com/CatsBeauty26/status/2119244890018382192/photo/1",
+       "media_key": "3_2119244884318298112",
+       "start": 79,
+       "url": "https://t.co/Q87Eh84pRL"
+      }
+     ]
+    },
+    "id": "2119244890018382192",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 2,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "text": "How does your skin feel after cleansing\u2014comfortable, tight, or a little itchy? https://t.co/Q87Eh84pRL",
+    "url": "https://x.com/i/status/2119244890018382192"
+   },
+   {
+    "conversation_id": "2116958512928739609",
+    "created_at": "2026-11-01T18:20:15.000Z",
+    "edit_history_tweet_ids": [
+     "2116958512928739609"
+    ],
+    "entities": {
+     "hashtags": [
+      {
+       "end": 209,
+       "start": 201,
+       "tag": "DrySkin"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/MaU2JaoCLY",
+       "end": 234,
+       "expanded_url": "https://x.com/CatsBeauty26/status/2116958512928739609/video/1",
+       "media_key": "13_2116958480917766144",
+       "start": 211,
+       "url": "https://t.co/MaU2JaoCLY"
+      }
+     ]
+    },
+    "id": "2116958512928739609",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 14,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "text": "\"First week of November and your skin feels tight by noon? It's not your age, it's the air. Swap a foaming cleanser for a gentle one, hydrate on damp skin, and seal it in with a richer cream at night. #DrySkin\" https://t.co/MaU2JaoCLY",
+    "url": "https://x.com/i/status/2116958512928739609"
+   }
+  ],
+  "meta": {
+   "newest_id": "2119876070786658774",
+   "oldest_id": "2116958512928739609",
+   "result_count": 4
+  }
+ }
+]
