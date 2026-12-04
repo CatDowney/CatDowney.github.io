@@ -143,6 +143,18 @@
           "best_url": "https://x.com/i/status/2128296423342977250"
         }
       }
+    },
+    "2026-12-04": {
+      "accounts": {
+        "cerave": {
+          "handle": "@cerave",
+          "name": "CeraVe",
+          "hits": 1,
+          "best": 41673,
+          "total": 41673,
+          "best_url": "https://x.com/i/status/2128296423342977250"
+        }
+      }
     }
   }
 }

@@ -1,20 +1,20 @@
 {
-  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-03",
-  "date": "2026-12-03",
+  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-04",
+  "date": "2026-12-04",
   "timezone": "America/Vancouver",
-  "updated": "2026-12-03T10:58:54-07:00",
+  "updated": "2026-12-04T09:43:25-07:00",
   "brand_title": "Cat's Health and Beauty · X Skincare Board",
   "brand_handle": "@CatsBeauty26",
   "virals_title": "Outsiders · last 48h",
   "hits": [
     {
       "handle": "cerave",
-      "views": 15604,
+      "views": 41673,
       "url": "https://x.com/i/status/2128296423342977250",
       "text": "you spent 100,000 minutes listening to drake and couldn’t find 5 minutes moisture after taking a shower 🤨",
-      "name": "CeraVe",
       "highlight": true,
-      "hook": "you spent 100,000 minutes listening to drake and couldn’t find 5 minutes moisture after taking a shower 🤨"
+      "hook": "you spent 100,000 minutes listening to drake and couldn’t find 5 minutes moisture after taking a shower 🤨",
+      "name": "CeraVe"
     }
   ],
   "virals": [],
@@ -28,8 +28,8 @@
     },
     {
       "handle": "DiscoverSelf",
-      "reason": "2 originals in the last 7 days; highest 40 views",
-      "max_views": 40
+      "reason": "2 originals in the last 7 days; highest 43 views",
+      "max_views": 43
     },
     {
       "handle": "LabMuffin",
@@ -63,74 +63,59 @@
   "virals_target": 0,
   "hits_count": 1,
   "outsiders_count": 0,
-  "watch_window": "2026-11-26T17:00:00Z to 2026-12-03T17:57Z",
+  "watch_window": "2026-11-27T16:00:00Z to 2026-12-04T16:42Z",
   "watchlist_posts_7d": [
     {
       "handle": "cerave",
       "name": "CeraVe",
-      "views": 15604,
-      "url": "https://x.com/i/status/2128296423342977250",
+      "views": 41673,
+      "url": "https://x.com/cerave/status/2128296423342977250",
       "posted_at": "2026-12-03T01:13:03.000Z",
       "text": "you spent 100,000 minutes listening to drake and couldn’t find 5 minutes moisture after taking a shower 🤨"
     },
     {
       "handle": "DiscoverSelf",
       "name": "Celebrate Woman",
-      "views": 40,
-      "url": "https://x.com/i/status/2127111349599903883",
-      "posted_at": "2026-11-29T18:44:00.000Z",
-      "text": "Stocking stuffer idea for the women you love: a gentle electric #toothbrush. Small daily comfort counts, especially in midlife. #MenopauseGifts #HolidayGiftIdeas #giftsforher #gift #holidayseason https://t.co/7GWrdVwTZP https://t.co/6SJZyV5UDc"
+      "views": 43,
+      "url": "https://x.com/DiscoverSelf/status/2127431710845366560",
+      "posted_at": "2026-11-30T15:57:00.000Z",
+      "text": "Small-batch shea butter soap made in Colorado, boxed and ready to give. A thoughtful #gift for the friend who has everything. #HolidayGiftIdeas #gifts #giftsforher #HoildaySeason https://t.co/ktZ09wiYDa https://t.co/H9fQy4jDwu"
     },
     {
       "handle": "DiscoverSelf",
       "name": "Celebrate Woman",
-      "views": 37,
-      "url": "https://x.com/i/status/2127431710845366560",
-      "posted_at": "2026-11-30T15:57:00.000Z",
-      "text": "Small-batch shea butter soap made in Colorado, boxed and ready to give. A thoughtful #gift for the friend who has everything. #HolidayGiftIdeas #gifts #giftsforher #HoildaySeason https://t.co/ktZ09wiYDa https://t.co/H9fQy4jDwu"
+      "views": 43,
+      "url": "https://x.com/DiscoverSelf/status/2127111349599903883",
+      "posted_at": "2026-11-29T18:44:00.000Z",
+      "text": "Stocking stuffer idea for the women you love: a gentle electric #toothbrush. Small daily comfort counts, especially in midlife. #MenopauseGifts #HolidayGiftIdeas #giftsforher #gift #holidayseason https://t.co/7GWrdVwTZP https://t.co/6SJZyV5UDc"
     }
   ],
   "drafts_today": [
     {
       "platform": "X",
-      "title": "2026 Skin Wrapped",
-      "text": "My 2026 Skin Wrapped 🎧\n\nTop habit: rushing my layers\nMost-skipped step: waiting\n\nThis December my face gets 10 slow minutes:\n1. Booster, spray and wait\n2. Serum, massage in\n3. Booster again once it's absorbed\n4. Cream, massaged in\n\nSave this for tonight.",
-      "len": 254,
-      "intent": "https://x.com/intent/post?text=My%202026%20Skin%20Wrapped%20%F0%9F%8E%A7%0A%0ATop%20habit%3A%20rushing%20my%20layers%0AMost-skipped%20step%3A%20waiting%0A%0AThis%20December%20my%20face%20gets%2010%20slow%20minutes%3A%0A1.%20Booster%2C%20spray%20and%20wait%0A2.%20Serum%2C%20massage%20in%0A3.%20Booster%20again%20once%20it's%20absorbed%0A4.%20Cream%2C%20massaged%20in%0A%0ASave%20this%20for%20tonight."
+      "title": "Sold-out list vs. my list",
+      "text": "Everyone's sharing lists of the Korean skincare that's always sold out.\n\nIn my 70s with sensitive skin, my list is short: a gentle cleanser, a calming gel, a serum.\n\nThe best product is the one your skin can handle every single day.",
+      "len": 232,
+      "intent": "https://x.com/intent/post?text=Everyone's%20sharing%20lists%20of%20the%20Korean%20skincare%20that's%20always%20sold%20out.%0A%0AIn%20my%2070s%20with%20sensitive%20skin%2C%20my%20list%20is%20short%3A%20a%20gentle%20cleanser%2C%20a%20calming%20gel%2C%20a%20serum.%0A%0AThe%20best%20product%20is%20the%20one%20your%20skin%20can%20handle%20every%20single%20day."
     },
     {
       "platform": "X",
-      "title": "Overnight lip trick",
-      "text": "Lips cracking by December? Try this before bed:\n\nA generous layer of lip oil as an overnight lip mask.\n\nMorning lips: soft, not flaky.\n\nI use RIMAN Glow Up Lip Oil. A light cooling feel is normal (it has menthol).\n\nWhere does winter hit you first?",
-      "len": 247,
-      "intent": "https://x.com/intent/post?text=Lips%20cracking%20by%20December%3F%20Try%20this%20before%20bed%3A%0A%0AA%20generous%20layer%20of%20lip%20oil%20as%20an%20overnight%20lip%20mask.%0A%0AMorning%20lips%3A%20soft%2C%20not%20flaky.%0A%0AI%20use%20RIMAN%20Glow%20Up%20Lip%20Oil.%20A%20light%20cooling%20feel%20is%20normal%20(it%20has%20menthol).%0A%0AWhere%20does%20winter%20hit%20you%20first%3F"
+      "title": "Start with three",
+      "text": "New to K-beauty? Don't start with ten steps.\n\nStart with three: cleanse gently, calm, moisturize.\n\nDo that every day for a month before you add anything. Your skin will tell you what it actually needs.",
+      "len": 201,
+      "intent": "https://x.com/intent/post?text=New%20to%20K-beauty%3F%20Don't%20start%20with%20ten%20steps.%0A%0AStart%20with%20three%3A%20cleanse%20gently%2C%20calm%2C%20moisturize.%0A%0ADo%20that%20every%20day%20for%20a%20month%20before%20you%20add%20anything.%20Your%20skin%20will%20tell%20you%20what%20it%20actually%20needs."
     },
     {
       "platform": "X",
-      "title": "The habit I kept",
-      "text": "The easiest beauty habit I kept in 2026 doesn't go on my face.\n\nOne RIMAN Beauty Collagen ampoule a day, on its own or in about 6 oz of water. I stack it with the morning kettle.\n\n(Heads up: it contains fish and wheat.)\n\nWhat habit did you actually stick with this year?",
-      "len": 270,
-      "intent": "https://x.com/intent/post?text=The%20easiest%20beauty%20habit%20I%20kept%20in%202026%20doesn't%20go%20on%20my%20face.%0A%0AOne%20RIMAN%20Beauty%20Collagen%20ampoule%20a%20day%2C%20on%20its%20own%20or%20in%20about%206%20oz%20of%20water.%20I%20stack%20it%20with%20the%20morning%20kettle.%0A%0A(Heads%20up%3A%20it%20contains%20fish%20and%20wheat.)%0A%0AWhat%20habit%20did%20you%20actually%20stick%20with%20this%20year%3F"
+      "title": "Not the whole plan",
+      "text": "A shot, a drink, a new diet: whatever you use for weight, it isn't the whole plan.\n\nAt my age, the thing I protect most is muscle.\n\nProtein at every meal. A daily walk. Lift something, even light.\n\nSmaller isn't the goal. Stronger is.",
+      "len": 234,
+      "intent": "https://x.com/intent/post?text=A%20shot%2C%20a%20drink%2C%20a%20new%20diet%3A%20whatever%20you%20use%20for%20weight%2C%20it%20isn't%20the%20whole%20plan.%0A%0AAt%20my%20age%2C%20the%20thing%20I%20protect%20most%20is%20muscle.%0A%0AProtein%20at%20every%20meal.%20A%20daily%20walk.%20Lift%20something%2C%20even%20light.%0A%0ASmaller%20isn't%20the%20goal.%20Stronger%20is."
     },
     {
-      "platform": "Instagram",
-      "title": "Reel: My 2026 Skin Wrapped (over 40)",
-      "text": "On-screen hook (first 3 sec): \"My 2026 Skin Wrapped (over 40 edition)\"\nShots 9:16, ~20 sec: Booster spray \"Top product\" → Serum massage \"Most-repeated step: Boo-Se-Boo\" → waiting with a tea \"Biggest lesson: let each layer dry\" → Cream with spatula \"Minutes a night: 10\".\nCaption: My skin's year in review 🎧 The biggest change after 40 wasn't a new product. It was slowing down: Booster, Serum, Booster, Cream, each layer left to dry. Save this for tonight, and send it to the friend who rushes her routine. Products linked in bio.\n#skincareover40 #winterskin #over40beauty #RIMAN #matureskin"
-    },
-    {
-      "platform": "Instagram",
-      "title": "Carousel: Winter lips after 40",
-      "text": "6 slides, 4:5: 1 \"Winter lips after 40: what actually helps\" → 2 \"Lip oil as an overnight mask\" → 3 \"Liner first, then tint, pat to set\" → 4 \"Lip oil over tint for gloss\" → 5 \"Multi Stick Balm in your coat pocket\" → 6 \"Save this before your next holiday party.\"\nCaption: Cracked lips by December? Here's my winter lip routine. Save this, and send it to a friend with holiday parties coming up. Shop link in bio.\n#skincareover40 #winterskin #over40beauty #RIMAN #lipcare"
-    },
-    {
-      "platform": "Facebook",
-      "title": "The habit you kept",
-      "text": "Can I ask my 40+ friends something? What's one beauty habit you actually stuck with this year?\n\nMine is boring: one Beauty Collagen ampoule every morning while the kettle boils. (It has fish and wheat in it, so not for everyone.)\n\nTell me yours below 👇"
-    },
-    {
-      "platform": "Facebook",
-      "title": "Tonight's Zoom",
-      "text": "People keep asking how I got into RIMAN here on the Sunshine Coast.\n\nI'm on a relaxed RIMAN Zoom tonight at 5 PM Pacific. No pressure, just come listen.\n\nMessage me and I'll send you the link 💛"
+      "platform": "LinkedIn",
+      "title": "Lighter isn't the goal",
+      "text": "The weight-loss conversation is missing something, and at my age I notice it.\n\nThis week a clip went around X of an actor saying GLP-1s aren't all bad, but people are using them as a shortcut and skipping the rest: eating well, moving, lifting. Research on these drugs backs him up. In one major trial, a big share of the weight people lost was lean mass, not just fat.\n\nI'm in my 70s, living on the Sunshine Coast. Whatever any of us use to manage weight, a medication, a drink, or a new way of eating, losing muscle is the part I can't afford.\n\nSo here's what I keep coming back to:\n• Protein at every meal, not just dinner\n• A walk every day, rain or not (and it's usually rain here in December)\n• Some kind of strength work, even light weights or resistance bands\n• A plan worked out with my doctor, not a trend\n\nSmaller isn't the goal. Stronger is.\n\nWhat's one thing you do to protect your strength as you get older?"
     }
   ],
   "trend_keywords": {
@@ -161,44 +146,29 @@
     "ideas": [
       {
         "platform": "X",
-        "title": "2026 Skin Wrapped",
-        "text": "My 2026 Skin Wrapped 🎧\n\nTop habit: rushing my layers\nMost-skipped step: waiting\n\nThis December my face gets 10 slow minutes:\n1. Booster, spray and wait\n2. Serum, massage in\n3. Booster again once it's absorbed\n4. Cream, massaged in\n\nSave this for tonight.",
-        "len": 254,
-        "intent": "https://x.com/intent/post?text=My%202026%20Skin%20Wrapped%20%F0%9F%8E%A7%0A%0ATop%20habit%3A%20rushing%20my%20layers%0AMost-skipped%20step%3A%20waiting%0A%0AThis%20December%20my%20face%20gets%2010%20slow%20minutes%3A%0A1.%20Booster%2C%20spray%20and%20wait%0A2.%20Serum%2C%20massage%20in%0A3.%20Booster%20again%20once%20it's%20absorbed%0A4.%20Cream%2C%20massaged%20in%0A%0ASave%20this%20for%20tonight."
+        "title": "Sold-out list vs. my list",
+        "text": "Everyone's sharing lists of the Korean skincare that's always sold out.\n\nIn my 70s with sensitive skin, my list is short: a gentle cleanser, a calming gel, a serum.\n\nThe best product is the one your skin can handle every single day.",
+        "len": 232,
+        "intent": "https://x.com/intent/post?text=Everyone's%20sharing%20lists%20of%20the%20Korean%20skincare%20that's%20always%20sold%20out.%0A%0AIn%20my%2070s%20with%20sensitive%20skin%2C%20my%20list%20is%20short%3A%20a%20gentle%20cleanser%2C%20a%20calming%20gel%2C%20a%20serum.%0A%0AThe%20best%20product%20is%20the%20one%20your%20skin%20can%20handle%20every%20single%20day."
       },
       {
         "platform": "X",
-        "title": "Overnight lip trick",
-        "text": "Lips cracking by December? Try this before bed:\n\nA generous layer of lip oil as an overnight lip mask.\n\nMorning lips: soft, not flaky.\n\nI use RIMAN Glow Up Lip Oil. A light cooling feel is normal (it has menthol).\n\nWhere does winter hit you first?",
-        "len": 247,
-        "intent": "https://x.com/intent/post?text=Lips%20cracking%20by%20December%3F%20Try%20this%20before%20bed%3A%0A%0AA%20generous%20layer%20of%20lip%20oil%20as%20an%20overnight%20lip%20mask.%0A%0AMorning%20lips%3A%20soft%2C%20not%20flaky.%0A%0AI%20use%20RIMAN%20Glow%20Up%20Lip%20Oil.%20A%20light%20cooling%20feel%20is%20normal%20(it%20has%20menthol).%0A%0AWhere%20does%20winter%20hit%20you%20first%3F"
+        "title": "Start with three",
+        "text": "New to K-beauty? Don't start with ten steps.\n\nStart with three: cleanse gently, calm, moisturize.\n\nDo that every day for a month before you add anything. Your skin will tell you what it actually needs.",
+        "len": 201,
+        "intent": "https://x.com/intent/post?text=New%20to%20K-beauty%3F%20Don't%20start%20with%20ten%20steps.%0A%0AStart%20with%20three%3A%20cleanse%20gently%2C%20calm%2C%20moisturize.%0A%0ADo%20that%20every%20day%20for%20a%20month%20before%20you%20add%20anything.%20Your%20skin%20will%20tell%20you%20what%20it%20actually%20needs."
       },
       {
         "platform": "X",
-        "title": "The habit I kept",
-        "text": "The easiest beauty habit I kept in 2026 doesn't go on my face.\n\nOne RIMAN Beauty Collagen ampoule a day, on its own or in about 6 oz of water. I stack it with the morning kettle.\n\n(Heads up: it contains fish and wheat.)\n\nWhat habit did you actually stick with this year?",
-        "len": 270,
-        "intent": "https://x.com/intent/post?text=The%20easiest%20beauty%20habit%20I%20kept%20in%202026%20doesn't%20go%20on%20my%20face.%0A%0AOne%20RIMAN%20Beauty%20Collagen%20ampoule%20a%20day%2C%20on%20its%20own%20or%20in%20about%206%20oz%20of%20water.%20I%20stack%20it%20with%20the%20morning%20kettle.%0A%0A(Heads%20up%3A%20it%20contains%20fish%20and%20wheat.)%0A%0AWhat%20habit%20did%20you%20actually%20stick%20with%20this%20year%3F"
+        "title": "Not the whole plan",
+        "text": "A shot, a drink, a new diet: whatever you use for weight, it isn't the whole plan.\n\nAt my age, the thing I protect most is muscle.\n\nProtein at every meal. A daily walk. Lift something, even light.\n\nSmaller isn't the goal. Stronger is.",
+        "len": 234,
+        "intent": "https://x.com/intent/post?text=A%20shot%2C%20a%20drink%2C%20a%20new%20diet%3A%20whatever%20you%20use%20for%20weight%2C%20it%20isn't%20the%20whole%20plan.%0A%0AAt%20my%20age%2C%20the%20thing%20I%20protect%20most%20is%20muscle.%0A%0AProtein%20at%20every%20meal.%20A%20daily%20walk.%20Lift%20something%2C%20even%20light.%0A%0ASmaller%20isn't%20the%20goal.%20Stronger%20is."
       },
       {
-        "platform": "Instagram",
-        "title": "Reel: My 2026 Skin Wrapped (over 40)",
-        "text": "On-screen hook (first 3 sec): \"My 2026 Skin Wrapped (over 40 edition)\"\nShots 9:16, ~20 sec: Booster spray \"Top product\" → Serum massage \"Most-repeated step: Boo-Se-Boo\" → waiting with a tea \"Biggest lesson: let each layer dry\" → Cream with spatula \"Minutes a night: 10\".\nCaption: My skin's year in review 🎧 The biggest change after 40 wasn't a new product. It was slowing down: Booster, Serum, Booster, Cream, each layer left to dry. Save this for tonight, and send it to the friend who rushes her routine. Products linked in bio.\n#skincareover40 #winterskin #over40beauty #RIMAN #matureskin"
-      },
-      {
-        "platform": "Instagram",
-        "title": "Carousel: Winter lips after 40",
-        "text": "6 slides, 4:5: 1 \"Winter lips after 40: what actually helps\" → 2 \"Lip oil as an overnight mask\" → 3 \"Liner first, then tint, pat to set\" → 4 \"Lip oil over tint for gloss\" → 5 \"Multi Stick Balm in your coat pocket\" → 6 \"Save this before your next holiday party.\"\nCaption: Cracked lips by December? Here's my winter lip routine. Save this, and send it to a friend with holiday parties coming up. Shop link in bio.\n#skincareover40 #winterskin #over40beauty #RIMAN #lipcare"
-      },
-      {
-        "platform": "Facebook",
-        "title": "The habit you kept",
-        "text": "Can I ask my 40+ friends something? What's one beauty habit you actually stuck with this year?\n\nMine is boring: one Beauty Collagen ampoule every morning while the kettle boils. (It has fish and wheat in it, so not for everyone.)\n\nTell me yours below 👇"
-      },
-      {
-        "platform": "Facebook",
-        "title": "Tonight's Zoom",
-        "text": "People keep asking how I got into RIMAN here on the Sunshine Coast.\n\nI'm on a relaxed RIMAN Zoom tonight at 5 PM Pacific. No pressure, just come listen.\n\nMessage me and I'll send you the link 💛"
+        "platform": "LinkedIn",
+        "title": "Lighter isn't the goal",
+        "text": "The weight-loss conversation is missing something, and at my age I notice it.\n\nThis week a clip went around X of an actor saying GLP-1s aren't all bad, but people are using them as a shortcut and skipping the rest: eating well, moving, lifting. Research on these drugs backs him up. In one major trial, a big share of the weight people lost was lean mass, not just fat.\n\nI'm in my 70s, living on the Sunshine Coast. Whatever any of us use to manage weight, a medication, a drink, or a new way of eating, losing muscle is the part I can't afford.\n\nSo here's what I keep coming back to:\n• Protein at every meal, not just dinner\n• A walk every day, rain or not (and it's usually rain here in December)\n• Some kind of strength work, even light weights or resistance bands\n• A plan worked out with my doctor, not a trend\n\nSmaller isn't the goal. Stronger is.\n\nWhat's one thing you do to protect your strength as you get older?"
       }
     ]
   },
@@ -221,15 +191,15 @@
     {
       "handle": "DiscoverSelf",
       "name": "Celebrate Woman",
-      "views": 40,
-      "total_views": 77,
+      "views": 43,
+      "total_views": 86,
       "hit": false
     },
     {
       "handle": "cerave",
       "name": "CeraVe",
-      "views": 15604,
-      "total_views": 15604,
+      "views": 41673,
+      "total_views": 41673,
       "hit": true
     },
     {
@@ -271,27 +241,28 @@
   "you_rank": null,
   "trend_input_only_posts": [],
   "leaderboards": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "tracking_start": "2026-10-27",
     "days_included": [
-      "2026-11-27",
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "month_days_included": [
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "week": {
-      "label": "Rolling week · Nov 27–Dec 3",
+      "label": "Rolling week · Nov 28–Dec 4",
       "range": [
-        "2026-11-27",
-        "2026-12-03"
+        "2026-11-28",
+        "2026-12-04"
       ],
       "entries": [
         {
@@ -299,8 +270,8 @@
           "name": "CeraVe",
           "hits": 3,
           "days": 3,
-          "views": 43177,
-          "best": 15604,
+          "views": 71208,
+          "best": 41673,
           "best_url": "https://x.com/i/status/2128296423342977250"
         }
       ]
@@ -309,16 +280,16 @@
       "label": "December 2026 · from Dec 1",
       "range": [
         "2026-12-01",
-        "2026-12-03"
+        "2026-12-04"
       ],
       "entries": [
         {
           "handle": "@cerave",
           "name": "CeraVe",
-          "hits": 1,
-          "days": 1,
-          "views": 15604,
-          "best": 15604,
+          "hits": 2,
+          "days": 2,
+          "views": 57277,
+          "best": 41673,
           "best_url": "https://x.com/i/status/2128296423342977250"
         }
       ]
