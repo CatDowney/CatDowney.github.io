@@ -1,312 +1,164 @@
 [
  {
-  "data": [
-   {
-    "conversation_id": "2128530937315229949",
-    "created_at": "2026-12-03T16:44:56.000Z",
-    "edit_history_tweet_ids": [
-     "2128530937315229949"
-    ],
-    "id": "2128530937315229949",
-    "lang": "en",
-    "public_metrics": {
-     "bookmark_count": 0,
-     "impression_count": 988,
-     "like_count": 16,
-     "quote_count": 0,
-     "reply_count": 1,
-     "retweet_count": 1
-    },
-    "referenced_tweets": [
-     {
-      "id": "2128318131139674367",
-      "type": "quoted"
-     }
-    ],
-    "text": "this is what was in the backpack https://t.co/Qx7cCRv5Rw",
-    "url": "https://x.com/i/status/2128530937315229949"
-   },
-   {
-    "conversation_id": "2128528150514774510",
-    "created_at": "2026-12-03T16:33:51.000Z",
-    "edit_history_tweet_ids": [
-     "2128528150514774510"
-    ],
-    "id": "2128528150514774510",
-    "lang": "en",
-    "public_metrics": {
-     "bookmark_count": 0,
-     "impression_count": 704,
-     "like_count": 3,
-     "quote_count": 0,
-     "reply_count": 0,
-     "retweet_count": 0
-    },
-    "referenced_tweets": [
-     {
-      "id": "2128327552548921853",
-      "type": "quoted"
-     }
-    ],
-    "text": "im exactly where i want to be \ud83c\udf92 https://t.co/lpHJ2tYG4Q",
-    "url": "https://x.com/i/status/2128528150514774510"
-   },
-   {
-    "conversation_id": "2128314680296747212",
-    "created_at": "2026-12-03T02:25:36.000Z",
-    "edit_history_tweet_ids": [
-     "2128314680296747212"
-    ],
-    "id": "2128314680296747212",
-    "lang": "en",
-    "public_metrics": {
-     "bookmark_count": 0,
-     "impression_count": 1339,
-     "like_count": 33,
-     "quote_count": 0,
-     "reply_count": 2,
-     "retweet_count": 1
-    },
-    "referenced_tweets": [
-     {
-      "id": "2128305456066310446",
-      "type": "quoted"
-     }
-    ],
-    "text": "stay strapped https://t.co/8I1UE9h8mJ",
-    "url": "https://x.com/i/status/2128314680296747212"
-   },
-   {
-    "conversation_id": "2128296423342977250",
-    "created_at": "2026-12-03T01:13:03.000Z",
-    "edit_history_tweet_ids": [
-     "2128296423342977250"
-    ],
-    "id": "2128296423342977250",
-    "lang": "en",
-    "public_metrics": {
-     "bookmark_count": 46,
-     "impression_count": 41673,
-     "like_count": 787,
-     "quote_count": 27,
-     "reply_count": 25,
-     "retweet_count": 88
-    },
-    "text": "you spent 100,000 minutes listening to drake and couldn\u2019t find 5 minutes moisture after taking a shower \ud83e\udd28",
-    "url": "https://x.com/i/status/2128296423342977250"
-   },
-   {
-    "conversation_id": "2127516359118696955",
-    "created_at": "2026-11-30T21:33:22.000Z",
-    "edit_history_tweet_ids": [
-     "2127516359118696955"
-    ],
-    "id": "2127516359118696955",
-    "lang": "en",
-    "public_metrics": {
-     "bookmark_count": 2,
-     "impression_count": 2382,
-     "like_count": 79,
-     "quote_count": 1,
-     "reply_count": 1,
-     "retweet_count": 3
-    },
-    "referenced_tweets": [
-     {
-      "id": "2127498209857880383",
-      "type": "quoted"
-     }
-    ],
-    "text": "damn a little hydration never hurt anybody https://t.co/YssdcuEi8a",
-    "url": "https://x.com/i/status/2127516359118696955"
-   },
-   {
-    "conversation_id": "2127430989785731193",
-    "created_at": "2026-11-30T15:57:02.000Z",
-    "edit_history_tweet_ids": [
-     "2127431719297151417"
-    ],
-    "id": "2127431719297151417",
-    "lang": "en",
-    "public_metrics": {
-     "bookmark_count": 0,
-     "impression_count": 401,
-     "like_count": 3,
-     "quote_count": 0,
-     "reply_count": 0,
-     "retweet_count": 1
-    },
-    "referenced_tweets": [
-     {
-      "id": "2127430989785731193",
-      "type": "replied_to"
-     }
-    ],
-    "text": "i love when the voice tells me to moisturize.. get tickets for dune part 3 in theaters, dec 18th #dune @dunemovie",
-    "url": "https://x.com/i/status/2127431719297151417"
-   },
-   {
-    "conversation_id": "2127430989785731193",
-    "created_at": "2026-11-30T15:54:08.000Z",
-    "edit_history_tweet_ids": [
-     "2127430989785731193"
-    ],
-    "id": "2127430989785731193",
-    "lang": "en",
-    "public_metrics": {
-     "bookmark_count": 6,
-     "impression_count": 6689,
-     "like_count": 82,
-     "quote_count": 2,
-     "reply_count": 3,
-     "retweet_count": 11
-    },
-    "referenced_tweets": [
-     {
-      "id": "2127332371448168819",
-      "type": "quoted"
-     }
-    ],
-    "text": "maybe this can hold you over in the meantime https://t.co/0TOvyI95OA https://t.co/FGYTg2pCJH",
-    "url": "https://x.com/i/status/2127430989785731193"
-   }
+  "conversation_id": "2128530937315229949",
+  "created_at": "2026-12-03T16:44:56.000Z",
+  "edit_history_tweet_ids": [
+   "2128530937315229949"
   ],
-  "errors": [
-   {
-    "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2127332371448168819].",
-    "parameter": "referenced_tweets.id",
-    "resource_id": "2127332371448168819",
-    "resource_type": "tweet",
-    "section": "includes",
-    "title": "Authorization Error",
-    "type": "https://api.x.com/2/problems/not-authorized-for-resource",
-    "value": "2127332371448168819"
-   }
-  ],
-  "includes": {
-   "tweets": [
-    {
-     "conversation_id": "2128318131139674367",
-     "created_at": "2026-12-03T02:39:19.000Z",
-     "edit_history_tweet_ids": [
-      "2128318131139674367"
-     ],
-     "id": "2128318131139674367",
-     "lang": "en",
-     "public_metrics": {
-      "bookmark_count": 90,
-      "impression_count": 42475,
-      "like_count": 1458,
-      "quote_count": 28,
-      "reply_count": 12,
-      "retweet_count": 55
-     },
-     "text": "At the Dune: Part III premiere there\u2019s a tub of CeraVe on every seat\u2019s armrest. At first I thought it was a snack? Apparently it\u2019s actually the official moisturizer of Arrakis. https://t.co/NPAG6whLig"
-    },
-    {
-     "conversation_id": "2128318131139674367",
-     "created_at": "2026-12-03T03:16:45.000Z",
-     "edit_history_tweet_ids": [
-      "2128327552548921853"
-     ],
-     "id": "2128327552548921853",
-     "lang": "en",
-     "public_metrics": {
-      "bookmark_count": 3,
-      "impression_count": 3743,
-      "like_count": 97,
-      "quote_count": 2,
-      "reply_count": 2,
-      "retweet_count": 3
-     },
-     "referenced_tweets": [
-      {
-       "id": "2128318131139674367",
-       "type": "replied_to"
-      }
-     ],
-     "text": "Timmy Chalamet is here with a backpack. At first I was like, why does he need a backpack? And then I was like, duh, the CeraVe tub. https://t.co/fK0yDpzMXy"
-    },
-    {
-     "conversation_id": "2128305456066310446",
-     "created_at": "2026-12-03T01:48:57.000Z",
-     "edit_history_tweet_ids": [
-      "2128305456066310446"
-     ],
-     "id": "2128305456066310446",
-     "lang": "en",
-     "public_metrics": {
-      "bookmark_count": 580,
-      "impression_count": 217301,
-      "like_count": 13448,
-      "quote_count": 128,
-      "reply_count": 39,
-      "retweet_count": 463
-     },
-     "text": "on every seat at the dune part three premiere is \u201cthe official moisturizer of arrakis,\u201d aka a pot of cerave \ud83d\ude2d https://t.co/4DI7fz5xhV"
-    },
-    {
-     "conversation_id": "2127498209857880383",
-     "created_at": "2026-11-30T20:21:14.000Z",
-     "edit_history_tweet_ids": [
-      "2127498209857880383"
-     ],
-     "id": "2127498209857880383",
-     "lang": "en",
-     "note_tweet": {
-      "entities": {
-       "urls": [
-        {
-         "display_url": "variety.com/2026/film/colu\u2026",
-         "end": 629,
-         "expanded_url": "https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/",
-         "start": 606,
-         "url": "https://t.co/P8ITH29x3Z"
-        }
-       ]
-      },
-      "text": "The world premiere of \u201cDune: Part Three\u201d in Los Angeles is moving from Tuesday, Dec. 1 to Wednesday, Dec. 2 due to severe weather.\n\n\u201cDue to the forecast for severe weather in Los Angeles and in  consultation with city officials, we are postponing the \u2018Dune: Part  Three\u2019 world premiere one day to Wednesday, December 2. The safety of our guests, talent and those working on the event is our priority,\" reads a memo from Warner Bros. \"The premiere remains at the TCL Chinese Theatre in Hollywood at 7:00 PM. We  apologize for any inconvenience this may cause and look forward to  seeing you on Wednesday.\u201d\n\nhttps://t.co/P8ITH29x3Z"
-     },
-     "public_metrics": {
-      "bookmark_count": 43,
-      "impression_count": 54050,
-      "like_count": 696,
-      "quote_count": 17,
-      "reply_count": 16,
-      "retweet_count": 88
-     },
-     "text": "The world premiere of \u201cDune: Part Three\u201d in Los Angeles is moving from Tuesday, Dec. 1 to Wednesday, Dec. 2 due to severe weather.\n\n\u201cDue to the forecast for severe weather in Los Angeles and in  consultation with city officials, we are postponing the \u2018Dune: Part  Three\u2019 world https://t.co/nZKcXkoZui"
-    },
-    {
-     "conversation_id": "2127430989785731193",
-     "created_at": "2026-11-30T15:54:08.000Z",
-     "edit_history_tweet_ids": [
-      "2127430989785731193"
-     ],
-     "id": "2127430989785731193",
-     "lang": "en",
-     "public_metrics": {
-      "bookmark_count": 6,
-      "impression_count": 6689,
-      "like_count": 82,
-      "quote_count": 2,
-      "reply_count": 3,
-      "retweet_count": 11
-     },
-     "referenced_tweets": [
-      {
-       "id": "2127332371448168819",
-       "type": "quoted"
-      }
-     ],
-     "text": "maybe this can hold you over in the meantime https://t.co/0TOvyI95OA https://t.co/FGYTg2pCJH"
-    }
-   ]
+  "id": "2128530937315229949",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 994,
+   "like_count": 16,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 1
   },
-  "meta": {
-   "newest_id": "2128530937315229949",
-   "oldest_id": "2127430989785731193",
-   "result_count": 7
-  }
+  "referenced_tweets": [
+   {
+    "id": "2128318131139674367",
+    "type": "quoted"
+   }
+  ],
+  "text": "this is what was in the backpack https://t.co/Qx7cCRv5Rw",
+  "url": "https://x.com/i/status/2128530937315229949"
+ },
+ {
+  "conversation_id": "2128528150514774510",
+  "created_at": "2026-12-03T16:33:51.000Z",
+  "edit_history_tweet_ids": [
+   "2128528150514774510"
+  ],
+  "id": "2128528150514774510",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 706,
+   "like_count": 3,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "referenced_tweets": [
+   {
+    "id": "2128327552548921853",
+    "type": "quoted"
+   }
+  ],
+  "text": "im exactly where i want to be \ud83c\udf92 https://t.co/lpHJ2tYG4Q",
+  "url": "https://x.com/i/status/2128528150514774510"
+ },
+ {
+  "conversation_id": "2128314680296747212",
+  "created_at": "2026-12-03T02:25:36.000Z",
+  "edit_history_tweet_ids": [
+   "2128314680296747212"
+  ],
+  "id": "2128314680296747212",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 1343,
+   "like_count": 33,
+   "quote_count": 0,
+   "reply_count": 2,
+   "retweet_count": 1
+  },
+  "referenced_tweets": [
+   {
+    "id": "2128305456066310446",
+    "type": "quoted"
+   }
+  ],
+  "text": "stay strapped https://t.co/8I1UE9h8mJ",
+  "url": "https://x.com/i/status/2128314680296747212"
+ },
+ {
+  "conversation_id": "2128296423342977250",
+  "created_at": "2026-12-03T01:13:03.000Z",
+  "edit_history_tweet_ids": [
+   "2128296423342977250"
+  ],
+  "id": "2128296423342977250",
+  "public_metrics": {
+   "bookmark_count": 46,
+   "impression_count": 41746,
+   "like_count": 787,
+   "quote_count": 27,
+   "reply_count": 25,
+   "retweet_count": 88
+  },
+  "text": "you spent 100,000 minutes listening to drake and couldn\u2019t find 5 minutes moisture after taking a shower \ud83e\udd28",
+  "url": "https://x.com/i/status/2128296423342977250"
+ },
+ {
+  "conversation_id": "2127516359118696955",
+  "created_at": "2026-11-30T21:33:22.000Z",
+  "edit_history_tweet_ids": [
+   "2127516359118696955"
+  ],
+  "id": "2127516359118696955",
+  "public_metrics": {
+   "bookmark_count": 2,
+   "impression_count": 2385,
+   "like_count": 79,
+   "quote_count": 1,
+   "reply_count": 1,
+   "retweet_count": 3
+  },
+  "referenced_tweets": [
+   {
+    "id": "2127498209857880383",
+    "type": "quoted"
+   }
+  ],
+  "text": "damn a little hydration never hurt anybody https://t.co/YssdcuEi8a",
+  "url": "https://x.com/i/status/2127516359118696955"
+ },
+ {
+  "conversation_id": "2127430989785731193",
+  "created_at": "2026-11-30T15:57:02.000Z",
+  "edit_history_tweet_ids": [
+   "2127431719297151417"
+  ],
+  "id": "2127431719297151417",
+  "public_metrics": {
+   "bookmark_count": 0,
+   "impression_count": 403,
+   "like_count": 3,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 1
+  },
+  "referenced_tweets": [
+   {
+    "id": "2127430989785731193",
+    "type": "replied_to"
+   }
+  ],
+  "text": "i love when the voice tells me to moisturize.. get tickets for dune part 3 in theaters, dec 18th #dune @dunemovie",
+  "url": "https://x.com/i/status/2127431719297151417"
+ },
+ {
+  "conversation_id": "2127430989785731193",
+  "created_at": "2026-11-30T15:54:08.000Z",
+  "edit_history_tweet_ids": [
+   "2127430989785731193"
+  ],
+  "id": "2127430989785731193",
+  "public_metrics": {
+   "bookmark_count": 6,
+   "impression_count": 6692,
+   "like_count": 82,
+   "quote_count": 2,
+   "reply_count": 3,
+   "retweet_count": 11
+  },
+  "referenced_tweets": [
+   {
+    "id": "2127332371448168819",
+    "type": "quoted"
+   }
+  ],
+  "text": "maybe this can hold you over in the meantime https://t.co/0TOvyI95OA https://t.co/FGYTg2pCJH",
+  "url": "https://x.com/i/status/2127430989785731193"
  }
 ]
