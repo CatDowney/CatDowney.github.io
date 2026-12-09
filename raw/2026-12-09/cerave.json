@@ -1,0 +1,157 @@
+[
+ {
+  "data": [
+   {
+    "conversation_id": "2128530937315229949",
+    "created_at": "2026-12-03T16:44:56.000Z",
+    "edit_history_tweet_ids": [
+     "2128530937315229949"
+    ],
+    "id": "2128530937315229949",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 1190,
+     "like_count": 18,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 1
+    },
+    "referenced_tweets": [
+     {
+      "id": "2128318131139674367",
+      "type": "quoted"
+     }
+    ],
+    "text": "this is what was in the backpack https://t.co/Qx7cCRv5Rw",
+    "url": "https://x.com/i/status/2128530937315229949"
+   },
+   {
+    "conversation_id": "2128528150514774510",
+    "created_at": "2026-12-03T16:33:51.000Z",
+    "edit_history_tweet_ids": [
+     "2128528150514774510"
+    ],
+    "id": "2128528150514774510",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 849,
+     "like_count": 4,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2128327552548921853",
+      "type": "quoted"
+     }
+    ],
+    "text": "im exactly where i want to be 🎒 https://t.co/lpHJ2tYG4Q",
+    "url": "https://x.com/i/status/2128528150514774510"
+   },
+   {
+    "conversation_id": "2128314680296747212",
+    "created_at": "2026-12-03T02:25:36.000Z",
+    "edit_history_tweet_ids": [
+     "2128314680296747212"
+    ],
+    "id": "2128314680296747212",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 1418,
+     "like_count": 34,
+     "quote_count": 0,
+     "reply_count": 2,
+     "retweet_count": 1
+    },
+    "referenced_tweets": [
+     {
+      "id": "2128305456066310446",
+      "type": "quoted"
+     }
+    ],
+    "text": "stay strapped https://t.co/8I1UE9h8mJ",
+    "url": "https://x.com/i/status/2128314680296747212"
+   },
+   {
+    "conversation_id": "2128296423342977250",
+    "created_at": "2026-12-03T01:13:03.000Z",
+    "edit_history_tweet_ids": [
+     "2128296423342977250"
+    ],
+    "id": "2128296423342977250",
+    "public_metrics": {
+     "bookmark_count": 43,
+     "impression_count": 42698,
+     "like_count": 785,
+     "quote_count": 27,
+     "reply_count": 27,
+     "retweet_count": 87
+    },
+    "text": "you spent 100,000 minutes listening to drake and couldn’t find 5 minutes moisture after taking a shower 🤨",
+    "url": "https://x.com/i/status/2128296423342977250"
+   }
+  ],
+  "errors": [
+   {
+    "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2128305456066310446].",
+    "parameter": "referenced_tweets.id",
+    "resource_id": "2128305456066310446",
+    "resource_type": "tweet",
+    "section": "includes",
+    "title": "Authorization Error",
+    "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+    "value": "2128305456066310446"
+   }
+  ],
+  "includes": {
+   "tweets": [
+    {
+     "conversation_id": "2128318131139674367",
+     "created_at": "2026-12-03T02:39:19.000Z",
+     "edit_history_tweet_ids": [
+      "2128318131139674367"
+     ],
+     "id": "2128318131139674367",
+     "public_metrics": {
+      "bookmark_count": 87,
+      "impression_count": 43992,
+      "like_count": 1458,
+      "quote_count": 29,
+      "reply_count": 12,
+      "retweet_count": 55
+     },
+     "text": "At the Dune: Part III premiere there’s a tub of CeraVe on every seat’s armrest. At first I thought it was a snack? Apparently it’s actually the official moisturizer of Arrakis. https://t.co/NPAG6whLig"
+    },
+    {
+     "conversation_id": "2128318131139674367",
+     "created_at": "2026-12-03T03:16:45.000Z",
+     "edit_history_tweet_ids": [
+      "2128327552548921853"
+     ],
+     "id": "2128327552548921853",
+     "public_metrics": {
+      "bookmark_count": 3,
+      "impression_count": 3958,
+      "like_count": 97,
+      "quote_count": 2,
+      "reply_count": 2,
+      "retweet_count": 3
+     },
+     "referenced_tweets": [
+      {
+       "id": "2128318131139674367",
+       "type": "replied_to"
+      }
+     ],
+     "text": "Timmy Chalamet is here with a backpack. At first I was like, why does he need a backpack? And then I was like, duh, the CeraVe tub. https://t.co/fK0yDpzMXy"
+    }
+   ]
+  },
+  "meta": {
+   "newest_id": "2128530937315229949",
+   "oldest_id": "2128296423342977250",
+   "result_count": 4
+  }
+ }
+]
