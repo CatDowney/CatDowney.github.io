@@ -1,0 +1,283 @@
+[
+ {
+  "data": [
+   {
+    "author_id": "44693072",
+    "created_at": "2026-12-10T01:31:35.000Z",
+    "edit_history_tweet_ids": [
+     "2130837800396464359"
+    ],
+    "id": "2130837800396464359",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 466,
+     "like_count": 1,
+     "quote_count": 0,
+     "reply_count": 3,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2130756976212910238",
+      "type": "quoted"
+     }
+    ],
+    "text": "let me know if anyone needs wedding favors https://t.co/Y7germqLrP",
+    "url": "https://x.com/cerave/status/2130837800396464359"
+   },
+   {
+    "author_id": "44693072",
+    "created_at": "2026-12-09T18:03:33.000Z",
+    "edit_history_tweet_ids": [
+     "2130725051032895655"
+    ],
+    "id": "2130725051032895655",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 551,
+     "like_count": 1,
+     "quote_count": 1,
+     "reply_count": 4,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2128375623064445060",
+      "type": "quoted"
+     }
+    ],
+    "text": "ask and you shall receive \nhttps://t.co/tsyMkQDrZb https://t.co/5XmFbYS9vn https://t.co/nj8dAml5Lz",
+    "url": "https://x.com/cerave/status/2130725051032895655"
+   },
+   {
+    "author_id": "44693072",
+    "created_at": "2026-12-09T18:01:21.000Z",
+    "edit_history_tweet_ids": [
+     "2130724496432865717"
+    ],
+    "id": "2130724496432865717",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 284,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2130072521005551875",
+      "type": "quoted"
+     }
+    ],
+    "text": "so sat https://t.co/pvQvgSA4mv",
+    "url": "https://x.com/cerave/status/2130724496432865717"
+   },
+   {
+    "author_id": "44693072",
+    "created_at": "2026-12-09T17:44:37.000Z",
+    "edit_history_tweet_ids": [
+     "2130720286731378982"
+    ],
+    "id": "2130720286731378982",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 610,
+     "like_count": 2,
+     "quote_count": 0,
+     "reply_count": 3,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2130573165156065556",
+      "type": "quoted"
+     }
+    ],
+    "text": "anyone have suggestions? https://t.co/1N9HYCaRnf",
+    "url": "https://x.com/cerave/status/2130720286731378982"
+   },
+   {
+    "author_id": "44693072",
+    "created_at": "2026-12-03T16:44:56.000Z",
+    "edit_history_tweet_ids": [
+     "2128530937315229949"
+    ],
+    "id": "2128530937315229949",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 1220,
+     "like_count": 18,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 1
+    },
+    "referenced_tweets": [
+     {
+      "id": "2128318131139674367",
+      "type": "quoted"
+     }
+    ],
+    "text": "this is what was in the backpack https://t.co/Qx7cCRv5Rw",
+    "url": "https://x.com/cerave/status/2128530937315229949"
+   },
+   {
+    "author_id": "44693072",
+    "created_at": "2026-12-03T16:33:51.000Z",
+    "edit_history_tweet_ids": [
+     "2128528150514774510"
+    ],
+    "id": "2128528150514774510",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 869,
+     "like_count": 4,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2128327552548921853",
+      "type": "quoted"
+     }
+    ],
+    "text": "im exactly where i want to be 🎒 https://t.co/lpHJ2tYG4Q",
+    "url": "https://x.com/cerave/status/2128528150514774510"
+   }
+  ],
+  "includes": {
+   "tweets": [
+    {
+     "author_id": "15640533",
+     "created_at": "2026-12-09T20:10:25.000Z",
+     "edit_history_tweet_ids": [
+      "2130756976212910238"
+     ],
+     "id": "2130756976212910238",
+     "public_metrics": {
+      "bookmark_count": 1005,
+      "impression_count": 494516,
+      "like_count": 8564,
+      "quote_count": 427,
+      "reply_count": 108,
+      "retweet_count": 513
+     },
+     "text": "This Valentine’s Day, take your relationship to the next stop: marriage!\n\nBART is inviting couples to tie the knot aboard a real BART train, with newly ordained BART General Manager Bob Powers serving as the officiant.\n\nWe are 100% serious. https://t.co/rtOr0N84TB"
+    },
+    {
+     "author_id": "121585407",
+     "created_at": "2026-12-03T06:27:46.000Z",
+     "edit_history_tweet_ids": [
+      "2128375623064445060"
+     ],
+     "id": "2128375623064445060",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 764,
+      "like_count": 5,
+      "quote_count": 1,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "referenced_tweets": [
+      {
+       "id": "2128318131139674367",
+       "type": "quoted"
+      }
+     ],
+     "text": "i want dune cerave https://t.co/3b8u1HLxWR"
+    },
+    {
+     "author_id": "1665835186636963847",
+     "created_at": "2026-12-07T22:50:38.000Z",
+     "edit_history_tweet_ids": [
+      "2130072521005551875"
+     ],
+     "id": "2130072521005551875",
+     "public_metrics": {
+      "bookmark_count": 12,
+      "impression_count": 78462,
+      "like_count": 197,
+      "quote_count": 2,
+      "reply_count": 7,
+      "retweet_count": 3
+     },
+     "text": "Now seated for Dune Part Three…. #dune @dunemovie https://t.co/djCvJGsLPg"
+    },
+    {
+     "author_id": "1590387518851227649",
+     "created_at": "2026-12-09T08:00:01.000Z",
+     "edit_history_tweet_ids": [
+      "2130573165156065556"
+     ],
+     "id": "2130573165156065556",
+     "public_metrics": {
+      "bookmark_count": 9,
+      "impression_count": 13423,
+      "like_count": 62,
+      "quote_count": 10,
+      "reply_count": 23,
+      "retweet_count": 15
+     },
+     "text": "Show me a lotion that you don't have to mix with Vaseline/Tissue oil, and it doesn't make you ashy in winter. \n\nI bet it doesn't exist."
+    },
+    {
+     "author_id": "111517935",
+     "created_at": "2026-12-03T02:39:19.000Z",
+     "edit_history_tweet_ids": [
+      "2128318131139674367"
+     ],
+     "id": "2128318131139674367",
+     "public_metrics": {
+      "bookmark_count": 86,
+      "impression_count": 44183,
+      "like_count": 1459,
+      "quote_count": 29,
+      "reply_count": 12,
+      "retweet_count": 55
+     },
+     "text": "At the Dune: Part III premiere there’s a tub of CeraVe on every seat’s armrest. At first I thought it was a snack? Apparently it’s actually the official moisturizer of Arrakis. https://t.co/NPAG6whLig"
+    },
+    {
+     "author_id": "111517935",
+     "created_at": "2026-12-03T03:16:45.000Z",
+     "edit_history_tweet_ids": [
+      "2128327552548921853"
+     ],
+     "id": "2128327552548921853",
+     "in_reply_to_user_id": "111517935",
+     "public_metrics": {
+      "bookmark_count": 3,
+      "impression_count": 4002,
+      "like_count": 97,
+      "quote_count": 2,
+      "reply_count": 2,
+      "retweet_count": 3
+     },
+     "referenced_tweets": [
+      {
+       "id": "2128318131139674367",
+       "type": "replied_to"
+      }
+     ],
+     "text": "Timmy Chalamet is here with a backpack. At first I was like, why does he need a backpack? And then I was like, duh, the CeraVe tub. https://t.co/fK0yDpzMXy"
+    }
+   ],
+   "users": [
+    {
+     "id": "44693072",
+     "name": "CeraVe",
+     "profile_image_url": "https://pbs.twimg.com/profile_images/2118417319818924032/bHZS2cri_normal.jpg",
+     "username": "cerave",
+     "verified": true
+    }
+   ]
+  },
+  "meta": {
+   "newest_id": "2130837800396464359",
+   "oldest_id": "2128528150514774510",
+   "result_count": 6
+  }
+ }
+]

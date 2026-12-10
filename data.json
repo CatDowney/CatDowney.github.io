@@ -1,22 +1,12 @@
 {
   "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-08",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "timezone": "America/Vancouver",
-  "updated": "2026-12-09T09:44:42-07:00",
+  "updated": "2026-12-10T09:40:58-07:00",
   "brand_title": "Cat's Health and Beauty · X Skincare Board",
   "brand_handle": "@CatsBeauty26",
   "virals_title": "Outsiders · last 48h",
-  "hits": [
-    {
-      "handle": "cerave",
-      "name": "CeraVe",
-      "views": 42698,
-      "url": "https://x.com/i/status/2128296423342977250",
-      "text": "you spent 100,000 minutes listening to drake and couldn’t find 5 minutes moisture after taking a shower 🤨",
-      "highlight": true,
-      "hook": "you spent 100,000 minutes listening to drake and couldn’t find 5 minutes moisture after taking a shower 🤨"
-    }
-  ],
+  "hits": [],
   "virals": [],
   "outsiders": [],
   "patterns": [],
@@ -29,6 +19,11 @@
     {
       "handle": "DiscoverSelf",
       "reason": "0 originals in the last 7 days; highest 0 views",
+      "max_views": 0
+    },
+    {
+      "handle": "cerave",
+      "reason": "6 quote posts, 0 originals in the last 7 days; highest 0 views",
       "max_views": 0
     },
     {
@@ -61,39 +56,30 @@
   "narrative_synthesis": "",
   "virals_window": "last ~48h",
   "virals_target": 0,
-  "hits_count": 1,
+  "hits_count": 0,
   "outsiders_count": 0,
-  "watch_window": "2026-12-02T16:00:00Z to 2026-12-09T16:44Z",
-  "watchlist_posts_7d": [
-    {
-      "handle": "cerave",
-      "name": "CeraVe",
-      "views": 42698,
-      "url": "https://x.com/i/status/2128296423342977250",
-      "posted_at": "2026-12-03T01:13:03.000Z",
-      "text": "you spent 100,000 minutes listening to drake and couldn’t find 5 minutes moisture after taking a shower 🤨"
-    }
-  ],
+  "watch_window": "2026-12-03T16:00:00Z to 2026-12-10T16:40Z",
+  "watchlist_posts_7d": [],
   "drafts_today": [
     {
       "platform": "X",
-      "title": "No kitchen-jar glass skin",
-      "text": "A viral \"Korean glass skin\" hack: soak cloves in baby oil and rub it on your face.\n\nI'm in my 70s with sensitive skin. Please don't. Clove oil can irritate skin.\n\nReal K-beauty is gentle: cleanse, calm, then thin layers of hydration.\n\nGlow is consistency, not a kitchen jar.",
-      "len": 274,
-      "intent": "https://x.com/intent/post?text=A%20viral%20%22Korean%20glass%20skin%22%20hack%3A%20soak%20cloves%20in%20baby%20oil%20and%20rub%20it%20on%20your%20face.%0A%0AI%27m%20in%20my%2070s%20with%20sensitive%20skin.%20Please%20don%27t.%20Clove%20oil%20can%20irritate%20skin.%0A%0AReal%20K-beauty%20is%20gentle%3A%20cleanse%2C%20calm%2C%20then%20thin%20layers%20of%20hydration.%0A%0AGlow%20is%20consistency%2C%20not%20a%20kitchen%20jar."
+      "title": "Honest beats ageless",
+      "text": "Christie Brinkley is talking openly about aging in her 70s. Good.\n\nI'm in my 70s too. I've cared for my skin since I was 40 and tried nearly every brand out there.\n\nWhat finally worked wasn't a miracle. Gentle products, morning and night, every day.\n\nHonest beats ageless.",
+      "len": 272,
+      "intent": "https://x.com/intent/post?text=Christie%20Brinkley%20is%20talking%20openly%20about%20aging%20in%20her%2070s.%20Good.%0A%0AI'm%20in%20my%2070s%20too.%20I've%20cared%20for%20my%20skin%20since%20I%20was%2040%20and%20tried%20nearly%20every%20brand%20out%20there.%0A%0AWhat%20finally%20worked%20wasn't%20a%20miracle.%20Gentle%20products%2C%20morning%20and%20night%2C%20every%20day.%0A%0AHonest%20beats%20ageless."
     },
     {
       "platform": "X",
-      "title": "Supplements without the hype",
-      "text": "Same week on X: one post says NMN is a must-take. Another says the latest NAD+ trial was a letdown.\n\nAt my age, I don't add a supplement because a post told me to.\n\nI ask my doctor first, try one thing at a time, and pay attention to how I actually feel.",
-      "len": 254,
-      "intent": "https://x.com/intent/post?text=Same%20week%20on%20X%3A%20one%20post%20says%20NMN%20is%20a%20must-take.%20Another%20says%20the%20latest%20NAD%2B%20trial%20was%20a%20letdown.%0A%0AAt%20my%20age%2C%20I%20don%27t%20add%20a%20supplement%20because%20a%20post%20told%20me%20to.%0A%0AI%20ask%20my%20doctor%20first%2C%20try%20one%20thing%20at%20a%20time%2C%20and%20pay%20attention%20to%20how%20I%20actually%20feel."
+      "title": "Your liver is not a trend",
+      "text": "A \"fatty liver: myth vs reality\" post is everywhere on X this week.\n\nLiver health is personal for me. So before I add any supplement, tea or \"detox,\" I ask my doctor first.\n\nKeep it simple. Skip the hype. Your liver is not a trend.",
+      "len": 231,
+      "intent": "https://x.com/intent/post?text=A%20%22fatty%20liver%3A%20myth%20vs%20reality%22%20post%20is%20everywhere%20on%20X%20this%20week.%0A%0ALiver%20health%20is%20personal%20for%20me.%20So%20before%20I%20add%20any%20supplement%2C%20tea%20or%20%22detox%2C%22%20I%20ask%20my%20doctor%20first.%0A%0AKeep%20it%20simple.%20Skip%20the%20hype.%20Your%20liver%20is%20not%20a%20trend."
     },
     {
       "platform": "LinkedIn",
-      "title": "The glass-skin hack I'd skip",
-      "text": "A \"Korean glass skin\" hack went viral on X this week: fill a jar with whole cloves, cover them with baby oil, and put it on your face.\n\nI'm in my 70s, my skin is sensitive, and I've been caring for it since I was 40. Over those years I tried nearly every treatment and big-name brand out there. So let me save you some trouble: clove oil can irritate skin, and that's the last thing sensitive or mature skin needs.\n\nHere's what real K-beauty taught me:\n• Gentle first. A mild cleanser and something calming do more than anything harsh.\n• Thin layers. I put each layer on dry skin and let it settle before the next one.\n• Twice a day, every day. The hydration I finally got came from showing up morning and night, not from one big trick.\n\nThat consistency is what made me start sharing the products I use, and it's how my RIMAN business here on the Sunshine Coast began.\n\nWhat's the strangest skincare \"hack\" you've seen go around lately?",
-      "len": 937
+      "title": "Honest about aging in my 70s",
+      "text": "Christie Brinkley made the news this week for being honest about beauty, confidence and aging as a woman in her 70s. I was glad to see it, because that's the conversation I want to have too.\n\nI'm in my 70s, I live on the Sunshine Coast, and I've been caring for my skin since I was 40. In those years I tried nearly every treatment and top brand out there. Plenty of promises. Not many results.\n\nWhat finally made a difference wasn't a miracle product. It was:\n• Gentle products that my sensitive skin could handle\n• Using them twice a day, morning and night, without skipping\n• Thin layers on dry skin, giving each one a moment to settle\n\nThe hydration I got from that routine is the reason I started sharing the products I use, and it's how my RIMAN business began.\n\nI'm not trying to look 40 again. I want my skin to feel comfortable and look healthy at the age I am. Honest beats ageless.\n\nWhat's one thing about aging you wish more people talked about openly?",
+      "len": 964
     }
   ],
   "trend_keywords": {
@@ -124,23 +110,23 @@
     "ideas": [
       {
         "platform": "X",
-        "title": "No kitchen-jar glass skin",
-        "text": "A viral \"Korean glass skin\" hack: soak cloves in baby oil and rub it on your face.\n\nI'm in my 70s with sensitive skin. Please don't. Clove oil can irritate skin.\n\nReal K-beauty is gentle: cleanse, calm, then thin layers of hydration.\n\nGlow is consistency, not a kitchen jar.",
-        "len": 274,
-        "intent": "https://x.com/intent/post?text=A%20viral%20%22Korean%20glass%20skin%22%20hack%3A%20soak%20cloves%20in%20baby%20oil%20and%20rub%20it%20on%20your%20face.%0A%0AI%27m%20in%20my%2070s%20with%20sensitive%20skin.%20Please%20don%27t.%20Clove%20oil%20can%20irritate%20skin.%0A%0AReal%20K-beauty%20is%20gentle%3A%20cleanse%2C%20calm%2C%20then%20thin%20layers%20of%20hydration.%0A%0AGlow%20is%20consistency%2C%20not%20a%20kitchen%20jar."
+        "title": "Honest beats ageless",
+        "text": "Christie Brinkley is talking openly about aging in her 70s. Good.\n\nI'm in my 70s too. I've cared for my skin since I was 40 and tried nearly every brand out there.\n\nWhat finally worked wasn't a miracle. Gentle products, morning and night, every day.\n\nHonest beats ageless.",
+        "len": 272,
+        "intent": "https://x.com/intent/post?text=Christie%20Brinkley%20is%20talking%20openly%20about%20aging%20in%20her%2070s.%20Good.%0A%0AI'm%20in%20my%2070s%20too.%20I've%20cared%20for%20my%20skin%20since%20I%20was%2040%20and%20tried%20nearly%20every%20brand%20out%20there.%0A%0AWhat%20finally%20worked%20wasn't%20a%20miracle.%20Gentle%20products%2C%20morning%20and%20night%2C%20every%20day.%0A%0AHonest%20beats%20ageless."
       },
       {
         "platform": "X",
-        "title": "Supplements without the hype",
-        "text": "Same week on X: one post says NMN is a must-take. Another says the latest NAD+ trial was a letdown.\n\nAt my age, I don't add a supplement because a post told me to.\n\nI ask my doctor first, try one thing at a time, and pay attention to how I actually feel.",
-        "len": 254,
-        "intent": "https://x.com/intent/post?text=Same%20week%20on%20X%3A%20one%20post%20says%20NMN%20is%20a%20must-take.%20Another%20says%20the%20latest%20NAD%2B%20trial%20was%20a%20letdown.%0A%0AAt%20my%20age%2C%20I%20don%27t%20add%20a%20supplement%20because%20a%20post%20told%20me%20to.%0A%0AI%20ask%20my%20doctor%20first%2C%20try%20one%20thing%20at%20a%20time%2C%20and%20pay%20attention%20to%20how%20I%20actually%20feel."
+        "title": "Your liver is not a trend",
+        "text": "A \"fatty liver: myth vs reality\" post is everywhere on X this week.\n\nLiver health is personal for me. So before I add any supplement, tea or \"detox,\" I ask my doctor first.\n\nKeep it simple. Skip the hype. Your liver is not a trend.",
+        "len": 231,
+        "intent": "https://x.com/intent/post?text=A%20%22fatty%20liver%3A%20myth%20vs%20reality%22%20post%20is%20everywhere%20on%20X%20this%20week.%0A%0ALiver%20health%20is%20personal%20for%20me.%20So%20before%20I%20add%20any%20supplement%2C%20tea%20or%20%22detox%2C%22%20I%20ask%20my%20doctor%20first.%0A%0AKeep%20it%20simple.%20Skip%20the%20hype.%20Your%20liver%20is%20not%20a%20trend."
       },
       {
         "platform": "LinkedIn",
-        "title": "The glass-skin hack I'd skip",
-        "text": "A \"Korean glass skin\" hack went viral on X this week: fill a jar with whole cloves, cover them with baby oil, and put it on your face.\n\nI'm in my 70s, my skin is sensitive, and I've been caring for it since I was 40. Over those years I tried nearly every treatment and big-name brand out there. So let me save you some trouble: clove oil can irritate skin, and that's the last thing sensitive or mature skin needs.\n\nHere's what real K-beauty taught me:\n• Gentle first. A mild cleanser and something calming do more than anything harsh.\n• Thin layers. I put each layer on dry skin and let it settle before the next one.\n• Twice a day, every day. The hydration I finally got came from showing up morning and night, not from one big trick.\n\nThat consistency is what made me start sharing the products I use, and it's how my RIMAN business here on the Sunshine Coast began.\n\nWhat's the strangest skincare \"hack\" you've seen go around lately?",
-        "len": 937
+        "title": "Honest about aging in my 70s",
+        "text": "Christie Brinkley made the news this week for being honest about beauty, confidence and aging as a woman in her 70s. I was glad to see it, because that's the conversation I want to have too.\n\nI'm in my 70s, I live on the Sunshine Coast, and I've been caring for my skin since I was 40. In those years I tried nearly every treatment and top brand out there. Plenty of promises. Not many results.\n\nWhat finally made a difference wasn't a miracle product. It was:\n• Gentle products that my sensitive skin could handle\n• Using them twice a day, morning and night, without skipping\n• Thin layers on dry skin, giving each one a moment to settle\n\nThe hydration I got from that routine is the reason I started sharing the products I use, and it's how my RIMAN business began.\n\nI'm not trying to look 40 again. I want my skin to feel comfortable and look healthy at the age I am. Honest beats ageless.\n\nWhat's one thing about aging you wish more people talked about openly?",
+        "len": 964
       }
     ]
   },
@@ -170,9 +156,9 @@
     {
       "handle": "cerave",
       "name": "CeraVe",
-      "views": 42698,
-      "total_views": 42698,
-      "hit": true
+      "views": 0,
+      "total_views": 0,
+      "hit": false
     },
     {
       "handle": "LabMuffin",
@@ -213,16 +199,16 @@
   "you_rank": null,
   "trend_input_only_posts": [],
   "leaderboards": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "tracking_start": "2026-10-27",
     "days_included": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "month_days_included": [
       "2026-12-01",
@@ -231,21 +217,22 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "week": {
-      "label": "Rolling week · Dec 3–Dec 9",
+      "label": "Rolling week · Dec 4–Dec 10",
       "range": [
-        "2026-12-03",
-        "2026-12-09"
+        "2026-12-04",
+        "2026-12-10"
       ],
       "entries": [
         {
           "handle": "@cerave",
           "name": "CeraVe",
-          "hits": 5,
-          "days": 5,
-          "views": 185168,
+          "hits": 4,
+          "days": 4,
+          "views": 169564,
           "best": 42698,
           "best_url": "https://x.com/i/status/2128296423342977250"
         }
@@ -255,7 +242,7 @@
       "label": "December 2026 · from Dec 1",
       "range": [
         "2026-12-01",
-        "2026-12-09"
+        "2026-12-10"
       ],
       "entries": [
         {
