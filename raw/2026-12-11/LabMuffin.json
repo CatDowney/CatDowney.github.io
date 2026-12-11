@@ -1,0 +1,46 @@
+{
+ "data": [
+  {
+   "author_id": "428650517",
+   "created_at": "2026-12-10T23:30:39.000Z",
+   "edit_history_tweet_ids": [
+    "2131169757168828424"
+   ],
+   "id": "2131169757168828424",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1125,
+    "like_count": 15,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130868955883696158",
+     "type": "quoted"
+    }
+   ],
+   "text": "My Threads algorithm has decided to send me an endless stream of militantly anti-AI people reposting the most obviously AI-generated threads from AI slop-posters... it's dire https://t.co/kCVsfq1uy2",
+   "url": "https://x.com/LabMuffin/status/2131169757168828424"
+  },
+  {
+   "author_id": "428650517",
+   "created_at": "2026-12-10T22:40:52.000Z",
+   "edit_history_tweet_ids": [
+    "2131157224965959943"
+   ],
+   "id": "2131157224965959943",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2247,
+    "like_count": 28,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "text": "The delusional Pangram denial on Threads might be the thing that finally gets me back on Twitter",
+   "url": "https://x.com/LabMuffin/status/2131157224965959943"
+  }
+ ]
+}
