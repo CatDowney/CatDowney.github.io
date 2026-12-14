@@ -1,8 +1,8 @@
 {
-  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-11",
-  "date": "2026-12-11",
+  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-14",
+  "date": "2026-12-14",
   "timezone": "America/Vancouver",
-  "updated": "2026-12-11T09:42:42-07:00",
+  "updated": "2026-12-14T09:44:28-07:00",
   "brand_title": "Cat's Health and Beauty · X Skincare Board",
   "brand_handle": "@CatsBeauty26",
   "virals_title": "Outsiders · last 48h",
@@ -23,13 +23,13 @@
     },
     {
       "handle": "cerave",
-      "reason": "4 quote posts, 0 originals in the last 7 days; highest 0 views",
+      "reason": "5 quote posts, 0 originals in the last 7 days; highest 0 views",
       "max_views": 0
     },
     {
       "handle": "LabMuffin",
-      "reason": "1 quote posts, 1 originals in the last 7 days; highest 2,247 views",
-      "max_views": 2247
+      "reason": "3 quote posts, 2 originals in the last 7 days; highest 4,398 views",
+      "max_views": 4398
     },
     {
       "handle": "GlowRecipe",
@@ -58,13 +58,21 @@
   "virals_target": 0,
   "hits_count": 0,
   "outsiders_count": 0,
-  "watch_window": "2026-12-04T16:00:00Z to 2026-12-11T16:42Z",
+  "watch_window": "2026-12-07T16:00:00Z to 2026-12-14T16:43Z",
   "watchlist_posts_7d": [
     {
       "handle": "LabMuffin",
       "name": "Lab Muffin",
-      "views": 2247,
-      "url": "https://x.com/LabMuffin/status/2131157224965959943",
+      "views": 4398,
+      "url": "https://x.com/i/status/2131586850787836259",
+      "posted_at": "2026-12-12T03:08:02.000Z",
+      "text": "Has anyone else noticed that heavy AI users seem to have a very short context window?\n\nI often ask AI commenters on my posts to have a conversation without filtering it through an LLM...\n\nOften they'll argue vehemently against my point in the first reply, then agree in the next"
+    },
+    {
+      "handle": "LabMuffin",
+      "name": "Lab Muffin",
+      "views": 2845,
+      "url": "https://x.com/i/status/2131157224965959943",
       "posted_at": "2026-12-10T22:40:52.000Z",
       "text": "The delusional Pangram denial on Threads might be the thing that finally gets me back on Twitter"
     }
@@ -72,23 +80,23 @@
   "drafts_today": [
     {
       "platform": "X",
-      "title": "Tutto passa",
-      "text": "A post about Italian women's secret to aging gracefully is going around: keep stress low. \"Tutto passa.\" Everything passes.\n\nI'm in my 70s on the Sunshine Coast, and I agree. No cream can fix a stressed-out life.\n\nGentle skincare morning and night. Then let the rest go.",
-      "len": 270,
-      "intent": "https://x.com/intent/post?text=A%20post%20about%20Italian%20women's%20secret%20to%20aging%20gracefully%20is%20going%20around%3A%20keep%20stress%20low.%20%22Tutto%20passa.%22%20Everything%20passes.%0A%0AI'm%20in%20my%2070s%20on%20the%20Sunshine%20Coast%2C%20and%20I%20agree.%20No%20cream%20can%20fix%20a%20stressed-out%20life.%0A%0AGentle%20skincare%20morning%20and%20night.%20Then%20let%20the%20rest%20go."
+      "title": "Sitting still is the problem",
+      "text": "A new study put adults over 70 on the same strength program as adults under 40. Same strength gains. Same muscle gains.\n\nI'm in my 70s on the Sunshine Coast. I've heard \"you're too old for that\" plenty of times.\n\nAge isn't what holds us back. Sitting still is.",
+      "len": 260,
+      "intent": "https://x.com/intent/post?text=A%20new%20study%20put%20adults%20over%2070%20on%20the%20same%20strength%20program%20as%20adults%20under%2040.%20Same%20strength%20gains.%20Same%20muscle%20gains.%0A%0AI'm%20in%20my%2070s%20on%20the%20Sunshine%20Coast.%20I've%20heard%20%22you're%20too%20old%20for%20that%22%20plenty%20of%20times.%0A%0AAge%20isn't%20what%20holds%20us%20back.%20Sitting%20still%20is."
     },
     {
       "platform": "X",
-      "title": "Not too late to start",
-      "text": "Everyone says the hard part of a side hustle is working on it after your 9-5.\n\nMine started after years of trying nearly every skincare brand, when one routine finally worked.\n\nNow I share it with women I know. No ads, no pressure. Just real results and real conversations.",
-      "len": 273,
-      "intent": "https://x.com/intent/post?text=Everyone%20says%20the%20hard%20part%20of%20a%20side%20hustle%20is%20working%20on%20it%20after%20your%209-5.%0A%0AMine%20started%20after%20years%20of%20trying%20nearly%20every%20skincare%20brand%2C%20when%20one%20routine%20finally%20worked.%0A%0ANow%20I%20share%20it%20with%20women%20I%20know.%20No%20ads%2C%20no%20pressure.%20Just%20real%20results%20and%20real%20conversations."
+      "title": "Ask before you add",
+      "text": "A liver doctor shared this weekend that a cirrhosis patient got worse after months on diet shakes.\n\nI share health and skin products, and I'll still say it: if you have liver issues, ask your doctor before adding anything. Even what I sell.\n\nNo hype is worth your liver.",
+      "len": 270,
+      "intent": "https://x.com/intent/post?text=A%20liver%20doctor%20shared%20this%20weekend%20that%20a%20cirrhosis%20patient%20got%20worse%20after%20months%20on%20diet%20shakes.%0A%0AI%20share%20health%20and%20skin%20products%2C%20and%20I'll%20still%20say%20it%3A%20if%20you%20have%20liver%20issues%2C%20ask%20your%20doctor%20before%20adding%20anything.%20Even%20what%20I%20sell.%0A%0ANo%20hype%20is%20worth%20your%20liver."
     },
     {
       "platform": "LinkedIn",
-      "title": "Aging gracefully starts with letting things go",
-      "text": "A post about Italian women's \"little secret\" to aging gracefully did well on X this week. The secret wasn't a cream. It was keeping stress at bay: \"Tutto passa.\" Everything passes.\n\nI'm in my 70s, I live on the Sunshine Coast, and I've been caring for my skin since I was 40. I tried nearly every treatment and top brand out there, and I can tell you this: no product outworks a stressed-out life.\n\nWhat has worked for me is keeping things simple:\n• A gentle routine I can do without thinking, morning and night\n• Thin layers on dry skin, giving each one a moment to settle\n• Not chasing every new \"miracle\" I see online\n\nThat steady, low-stress routine gave me the hydration I'd been looking for for years, and it's the reason I started sharing the products I use through my RIMAN business.\n\nAging gracefully, to me, isn't about looking younger. It's about feeling comfortable in my skin and not sweating the small stuff.\n\nWhat helps you keep stress down as you get older?",
-      "len": 973
+      "title": "The calendar doesn't decide",
+      "text": "A new study did well on X this weekend, and I wish every woman my age would see it.\n\nResearchers put healthy adults under 40 and healthy adults over 70 on the same 12-week strength program, with protein. The older group got the same strength gains and the same muscle gains. Their conclusion: aging itself isn't what holds us back. Inactivity and illness are.\n\nI'm in my 70s and I live on the Sunshine Coast. I've heard \"you're too old for that\" about plenty of things, from skincare to starting a business.\n\nIt's the same lesson my skin taught me. I've cared for it since I was 40 and tried nearly every treatment and top brand out there. What finally worked wasn't a miracle. It was:\n• Gentle products my sensitive skin could handle\n• Using them morning and night, every day\n• Sticking with it long enough to see the difference\n\nThat consistency gave me the hydration I'd chased for years, and it's how my RIMAN business started.\n\nStrength, skin, a new business: the calendar doesn't decide. Showing up does. If you have health conditions, check with your doctor before you start something new.\n\nWhat's one thing you started after 60 that you're glad you didn't talk yourself out of?",
+      "len": 1185
     }
   ],
   "trend_keywords": {
@@ -119,23 +127,23 @@
     "ideas": [
       {
         "platform": "X",
-        "title": "Tutto passa",
-        "text": "A post about Italian women's secret to aging gracefully is going around: keep stress low. \"Tutto passa.\" Everything passes.\n\nI'm in my 70s on the Sunshine Coast, and I agree. No cream can fix a stressed-out life.\n\nGentle skincare morning and night. Then let the rest go.",
-        "len": 270,
-        "intent": "https://x.com/intent/post?text=A%20post%20about%20Italian%20women's%20secret%20to%20aging%20gracefully%20is%20going%20around%3A%20keep%20stress%20low.%20%22Tutto%20passa.%22%20Everything%20passes.%0A%0AI'm%20in%20my%2070s%20on%20the%20Sunshine%20Coast%2C%20and%20I%20agree.%20No%20cream%20can%20fix%20a%20stressed-out%20life.%0A%0AGentle%20skincare%20morning%20and%20night.%20Then%20let%20the%20rest%20go."
+        "title": "Sitting still is the problem",
+        "text": "A new study put adults over 70 on the same strength program as adults under 40. Same strength gains. Same muscle gains.\n\nI'm in my 70s on the Sunshine Coast. I've heard \"you're too old for that\" plenty of times.\n\nAge isn't what holds us back. Sitting still is.",
+        "len": 260,
+        "intent": "https://x.com/intent/post?text=A%20new%20study%20put%20adults%20over%2070%20on%20the%20same%20strength%20program%20as%20adults%20under%2040.%20Same%20strength%20gains.%20Same%20muscle%20gains.%0A%0AI'm%20in%20my%2070s%20on%20the%20Sunshine%20Coast.%20I've%20heard%20%22you're%20too%20old%20for%20that%22%20plenty%20of%20times.%0A%0AAge%20isn't%20what%20holds%20us%20back.%20Sitting%20still%20is."
       },
       {
         "platform": "X",
-        "title": "Not too late to start",
-        "text": "Everyone says the hard part of a side hustle is working on it after your 9-5.\n\nMine started after years of trying nearly every skincare brand, when one routine finally worked.\n\nNow I share it with women I know. No ads, no pressure. Just real results and real conversations.",
-        "len": 273,
-        "intent": "https://x.com/intent/post?text=Everyone%20says%20the%20hard%20part%20of%20a%20side%20hustle%20is%20working%20on%20it%20after%20your%209-5.%0A%0AMine%20started%20after%20years%20of%20trying%20nearly%20every%20skincare%20brand%2C%20when%20one%20routine%20finally%20worked.%0A%0ANow%20I%20share%20it%20with%20women%20I%20know.%20No%20ads%2C%20no%20pressure.%20Just%20real%20results%20and%20real%20conversations."
+        "title": "Ask before you add",
+        "text": "A liver doctor shared this weekend that a cirrhosis patient got worse after months on diet shakes.\n\nI share health and skin products, and I'll still say it: if you have liver issues, ask your doctor before adding anything. Even what I sell.\n\nNo hype is worth your liver.",
+        "len": 270,
+        "intent": "https://x.com/intent/post?text=A%20liver%20doctor%20shared%20this%20weekend%20that%20a%20cirrhosis%20patient%20got%20worse%20after%20months%20on%20diet%20shakes.%0A%0AI%20share%20health%20and%20skin%20products%2C%20and%20I'll%20still%20say%20it%3A%20if%20you%20have%20liver%20issues%2C%20ask%20your%20doctor%20before%20adding%20anything.%20Even%20what%20I%20sell.%0A%0ANo%20hype%20is%20worth%20your%20liver."
       },
       {
         "platform": "LinkedIn",
-        "title": "Aging gracefully starts with letting things go",
-        "text": "A post about Italian women's \"little secret\" to aging gracefully did well on X this week. The secret wasn't a cream. It was keeping stress at bay: \"Tutto passa.\" Everything passes.\n\nI'm in my 70s, I live on the Sunshine Coast, and I've been caring for my skin since I was 40. I tried nearly every treatment and top brand out there, and I can tell you this: no product outworks a stressed-out life.\n\nWhat has worked for me is keeping things simple:\n• A gentle routine I can do without thinking, morning and night\n• Thin layers on dry skin, giving each one a moment to settle\n• Not chasing every new \"miracle\" I see online\n\nThat steady, low-stress routine gave me the hydration I'd been looking for for years, and it's the reason I started sharing the products I use through my RIMAN business.\n\nAging gracefully, to me, isn't about looking younger. It's about feeling comfortable in my skin and not sweating the small stuff.\n\nWhat helps you keep stress down as you get older?",
-        "len": 973
+        "title": "The calendar doesn't decide",
+        "text": "A new study did well on X this weekend, and I wish every woman my age would see it.\n\nResearchers put healthy adults under 40 and healthy adults over 70 on the same 12-week strength program, with protein. The older group got the same strength gains and the same muscle gains. Their conclusion: aging itself isn't what holds us back. Inactivity and illness are.\n\nI'm in my 70s and I live on the Sunshine Coast. I've heard \"you're too old for that\" about plenty of things, from skincare to starting a business.\n\nIt's the same lesson my skin taught me. I've cared for it since I was 40 and tried nearly every treatment and top brand out there. What finally worked wasn't a miracle. It was:\n• Gentle products my sensitive skin could handle\n• Using them morning and night, every day\n• Sticking with it long enough to see the difference\n\nThat consistency gave me the hydration I'd chased for years, and it's how my RIMAN business started.\n\nStrength, skin, a new business: the calendar doesn't decide. Showing up does. If you have health conditions, check with your doctor before you start something new.\n\nWhat's one thing you started after 60 that you're glad you didn't talk yourself out of?",
+        "len": 1185
       }
     ]
   },
@@ -172,8 +180,8 @@
     {
       "handle": "LabMuffin",
       "name": "Lab Muffin",
-      "views": 2247,
-      "total_views": 2247,
+      "views": 4398,
+      "total_views": 7243,
       "hit": false
     },
     {
@@ -208,16 +216,16 @@
   "you_rank": null,
   "trend_input_only_posts": [],
   "leaderboards": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-14",
     "tracking_start": "2026-10-27",
     "days_included": [
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
     ],
     "month_days_included": [
       "2026-12-01",
@@ -228,21 +236,22 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
     ],
     "week": {
-      "label": "Rolling week · Dec 5–Dec 11",
+      "label": "Rolling week · Dec 8–Dec 14",
       "range": [
-        "2026-12-05",
-        "2026-12-11"
+        "2026-12-08",
+        "2026-12-14"
       ],
       "entries": [
         {
           "handle": "@cerave",
           "name": "CeraVe",
-          "hits": 3,
-          "days": 3,
-          "views": 127818,
+          "hits": 2,
+          "days": 2,
+          "views": 85319,
           "best": 42698,
           "best_url": "https://x.com/i/status/2128296423342977250"
         }
@@ -252,7 +261,7 @@
       "label": "December 2026 · from Dec 1",
       "range": [
         "2026-12-01",
-        "2026-12-11"
+        "2026-12-14"
       ],
       "entries": [
         {
