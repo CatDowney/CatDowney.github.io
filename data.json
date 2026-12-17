@@ -1,288 +1,287 @@
 {
- "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-16",
- "date": "2026-12-16",
- "timezone": "America/Vancouver",
- "updated": "2026-12-16T09:41:01-07:00",
- "brand_title": "Cat's Health and Beauty · X Skincare Board",
- "brand_handle": "@CatsBeauty26",
- "virals_title": "Outsiders · last 48h",
- "hits": [],
- "virals": [],
- "outsiders": [],
- "patterns": [],
- "no_hits": [
-  {
-   "handle": "skincarebyhyram",
-   "reason": "0 originals in the last 7 days; highest 0 views",
-   "max_views": 0
-  },
-  {
-   "handle": "DiscoverSelf",
-   "reason": "1 originals in the last 7 days; highest 22 views",
-   "max_views": 22
-  },
-  {
-   "handle": "cerave",
-   "reason": "17 quote posts, 0 originals in the last 7 days; highest 0 views",
-   "max_views": 0
-  },
-  {
-   "handle": "LabMuffin",
-   "reason": "17 quote posts, 2 originals in the last 7 days; highest 4,437 views",
-   "max_views": 4437
-  },
-  {
-   "handle": "GlowRecipe",
-   "reason": "0 originals in the last 7 days; highest 0 views",
-   "max_views": 0
-  },
-  {
-   "handle": "PaulasChoice",
-   "reason": "0 originals in the last 7 days; highest 0 views",
-   "max_views": 0
-  },
-  {
-   "handle": "sokoglam",
-   "reason": "0 originals in the last 7 days; highest 0 views",
-   "max_views": 0
-  },
-  {
-   "handle": "drdrayzday",
-   "reason": "0 originals in the last 7 days; highest 0 views",
-   "max_views": 0
-  }
- ],
- "virals_narrative": "",
- "narrative_synthesis": "",
- "virals_window": "last ~48h",
- "virals_target": 0,
- "hits_count": 0,
- "outsiders_count": 0,
- "watch_window": "2026-12-09T16:00:00Z to 2026-12-16T16:41Z",
- "watchlist_posts_7d": [
-  {
-   "handle": "LabMuffin",
-   "name": "Lab Muffin",
-   "views": 4437,
-   "url": "https://x.com/LabMuffin/status/2131586850787836259",
-   "posted_at": "2026-12-12T03:08:02.000Z",
-   "text": "Has anyone else noticed that heavy AI users seem to have a very short context window?\n\nI often ask AI commenters on my posts to have a conversation without filtering it through an LLM...\n\nOften they'll argue vehemently against my point in the first reply, then agree in the next"
-  },
-  {
-   "handle": "LabMuffin",
-   "name": "Lab Muffin",
-   "views": 2860,
-   "url": "https://x.com/LabMuffin/status/2131157224965959943",
-   "posted_at": "2026-12-10T22:40:52.000Z",
-   "text": "The delusional Pangram denial on Threads might be the thing that finally gets me back on Twitter"
-  },
-  {
-   "handle": "DiscoverSelf",
-   "name": "DiscoverSelf",
-   "views": 22,
-   "url": "https://x.com/DiscoverSelf/status/2132884641757766007",
-   "posted_at": "2026-12-15T17:05:00.000Z",
-   "text": "Cozy Night gift basket: a shea butter #soap gift set, a soft towel, and a little something warm to sip. Gift ideas for every woman on your list are on The Holiday Gift Shelf. #MenopauseGifts #gifts #giftideas #giftforher https://t.co/ktZ09wjwsI https://t.co/X0w1eFkoI4"
-  }
- ],
- "drafts_today": [
-  {
-   "platform": "X",
-   "title": "Basics before bottles",
-   "text": "Before I add any supplement, I ask the boring questions first.\n\nAm I sleeping? Walking? Eating real food? Drinking water?\n\nIf you have liver or kidney issues, ask your doctor too.\n\nSupplements come after the basics. Not instead of them.",
-   "len": 236,
-   "intent": "https://x.com/intent/post?text=Before%20I%20add%20any%20supplement%2C%20I%20ask%20the%20boring%20questions%20first.%0A%0AAm%20I%20sleeping%3F%20Walking%3F%20Eating%20real%20food%3F%20Drinking%20water%3F%0A%0AIf%20you%20have%20liver%20or%20kidney%20issues%2C%20ask%20your%20doctor%20too.%0A%0ASupplements%20come%20after%20the%20basics.%20Not%20instead%20of%20them."
-  },
-  {
-   "platform": "X",
-   "title": "Never too late for your skin",
-   "text": "Saw a post telling young people to invest in Korean skincare now.\n\nI started caring for my skin at 40. I'm in my 70s now on the Sunshine Coast.\n\nIt's never too late.\n\nGentle products, morning and night, every day. That's what finally gave me the hydration I'd chased for years.",
-   "len": 277,
-   "intent": "https://x.com/intent/post?text=Saw%20a%20post%20telling%20young%20people%20to%20invest%20in%20Korean%20skincare%20now.%0A%0AI%20started%20caring%20for%20my%20skin%20at%2040.%20I'm%20in%20my%2070s%20now%20on%20the%20Sunshine%20Coast.%0A%0AIt's%20never%20too%20late.%0A%0AGentle%20products%2C%20morning%20and%20night%2C%20every%20day.%20That's%20what%20finally%20gave%20me%20the%20hydration%20I'd%20chased%20for%20years."
-  },
-  {
-   "platform": "LinkedIn",
-   "title": "Before you buy the viral supplement",
-   "text": "A post about magnesium did well on X this week. It said over 70% of people are low in it, and the signs get mistaken for stress, aging or fatigue.\n\nMaybe so. But I've learned to slow down before I buy anything because of one viral post, even in my business, where I share health products myself.\n\nI spent years reading fine print as a CPA. I still read it. Here's how I think it through now that I'm in my 70s:\n• Basics first. Sleep, walking, real food and water fix more than any bottle.\n• Read the label. What's in it, how much, and what else is in there.\n• Ask my doctor, especially if there's anything going on with the liver or kidneys. Some supplements that are fine for most people aren't fine for everyone.\n• Add one thing at a time, so I can tell what's actually helping.\n\nAnother post going around this week said it well: nail down the boring stuff before you touch supplements, peptides or drugs.\n\nI'm not against supplements. I use some, and I share products I believe in. I just don't think any woman my age should take one because a stranger online said \"you're probably deficient.\"\n\nWhat's your rule before you try something new for your health?",
-   "len": 1160
-  }
- ],
- "trend_keywords": {
-  "keywords": [
-   {
-    "rank": 1,
-    "keyword": "skin barrier"
-   },
-   {
-    "rank": 2,
-    "keyword": "winter dryness"
-   },
-   {
-    "rank": 3,
-    "keyword": "menopause skin"
-   },
-   {
-    "rank": 4,
-    "keyword": "fewer products"
-   },
-   {
-    "rank": 5,
-    "keyword": "three-step routine"
-   }
-  ]
- },
- "trend_radar": {
-  "ideas": [
-   {
-    "platform": "X",
-    "title": "Basics before bottles",
-    "text": "Before I add any supplement, I ask the boring questions first.\n\nAm I sleeping? Walking? Eating real food? Drinking water?\n\nIf you have liver or kidney issues, ask your doctor too.\n\nSupplements come after the basics. Not instead of them.",
-    "len": 236,
-    "intent": "https://x.com/intent/post?text=Before%20I%20add%20any%20supplement%2C%20I%20ask%20the%20boring%20questions%20first.%0A%0AAm%20I%20sleeping%3F%20Walking%3F%20Eating%20real%20food%3F%20Drinking%20water%3F%0A%0AIf%20you%20have%20liver%20or%20kidney%20issues%2C%20ask%20your%20doctor%20too.%0A%0ASupplements%20come%20after%20the%20basics.%20Not%20instead%20of%20them."
-   },
-   {
-    "platform": "X",
-    "title": "Never too late for your skin",
-    "text": "Saw a post telling young people to invest in Korean skincare now.\n\nI started caring for my skin at 40. I'm in my 70s now on the Sunshine Coast.\n\nIt's never too late.\n\nGentle products, morning and night, every day. That's what finally gave me the hydration I'd chased for years.",
-    "len": 277,
-    "intent": "https://x.com/intent/post?text=Saw%20a%20post%20telling%20young%20people%20to%20invest%20in%20Korean%20skincare%20now.%0A%0AI%20started%20caring%20for%20my%20skin%20at%2040.%20I'm%20in%20my%2070s%20now%20on%20the%20Sunshine%20Coast.%0A%0AIt's%20never%20too%20late.%0A%0AGentle%20products%2C%20morning%20and%20night%2C%20every%20day.%20That's%20what%20finally%20gave%20me%20the%20hydration%20I'd%20chased%20for%20years."
-   },
-   {
-    "platform": "LinkedIn",
-    "title": "Before you buy the viral supplement",
-    "text": "A post about magnesium did well on X this week. It said over 70% of people are low in it, and the signs get mistaken for stress, aging or fatigue.\n\nMaybe so. But I've learned to slow down before I buy anything because of one viral post, even in my business, where I share health products myself.\n\nI spent years reading fine print as a CPA. I still read it. Here's how I think it through now that I'm in my 70s:\n• Basics first. Sleep, walking, real food and water fix more than any bottle.\n• Read the label. What's in it, how much, and what else is in there.\n• Ask my doctor, especially if there's anything going on with the liver or kidneys. Some supplements that are fine for most people aren't fine for everyone.\n• Add one thing at a time, so I can tell what's actually helping.\n\nAnother post going around this week said it well: nail down the boring stuff before you touch supplements, peptides or drugs.\n\nI'm not against supplements. I use some, and I share products I believe in. I just don't think any woman my age should take one because a stranger online said \"you're probably deficient.\"\n\nWhat's your rule before you try something new for your health?",
-    "len": 1160
-   }
-  ]
- },
- "operator": {
-  "handle": "@CatsBeauty26",
-  "name": "Cat's Health and Beauty",
-  "profile_url": "https://x.com/CatsBeauty26"
- },
- "ui": {
-  "default_theme": "day"
- },
- "day_roster": [
-  {
-   "handle": "skincarebyhyram",
-   "name": "Hyram",
-   "views": 0,
-   "total_views": 0,
-   "hit": false
-  },
-  {
-   "handle": "DiscoverSelf",
-   "name": "DiscoverSelf",
-   "views": 22,
-   "total_views": 22,
-   "hit": false
-  },
-  {
-   "handle": "cerave",
-   "name": "CeraVe",
-   "views": 0,
-   "total_views": 0,
-   "hit": false
-  },
-  {
-   "handle": "LabMuffin",
-   "name": "Lab Muffin",
-   "views": 4437,
-   "total_views": 7297,
-   "hit": false
-  },
-  {
-   "handle": "GlowRecipe",
-   "name": "Glow Recipe",
-   "views": 0,
-   "total_views": 0,
-   "hit": false
-  },
-  {
-   "handle": "PaulasChoice",
-   "name": "Paula's Choice",
-   "views": 0,
-   "total_views": 0,
-   "hit": false
-  },
-  {
-   "handle": "sokoglam",
-   "name": "Soko Glam",
-   "views": 0,
-   "total_views": 0,
-   "hit": false
-  },
-  {
-   "handle": "drdrayzday",
-   "name": "Dr. Dray",
-   "views": 0,
-   "total_views": 0,
-   "hit": false
-  }
- ],
- "you_rank": null,
- "trend_input_only_posts": [],
- "leaderboards": {
-  "as_of": "2026-12-15",
-  "tracking_start": "2026-10-27",
-  "days_included": [
-   "2026-12-09",
-   "2026-12-10",
-   "2026-12-11",
-   "2026-12-12",
-   "2026-12-13",
-   "2026-12-14",
-   "2026-12-15"
-  ],
-  "month_days_included": [
-   "2026-12-01",
-   "2026-12-02",
-   "2026-12-03",
-   "2026-12-04",
-   "2026-12-07",
-   "2026-12-08",
-   "2026-12-09",
-   "2026-12-10",
-   "2026-12-11",
-   "2026-12-14",
-   "2026-12-15"
-  ],
-  "week": {
-   "label": "Rolling week · Dec 9–Dec 15",
-   "range": [
-    "2026-12-09",
-    "2026-12-15"
-   ],
-   "entries": [
+  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-17",
+  "date": "2026-12-17",
+  "timezone": "America/Vancouver",
+  "updated": "2026-12-17T09:41:04-07:00",
+  "brand_title": "Cat's Health and Beauty · X Skincare Board",
+  "brand_handle": "@CatsBeauty26",
+  "virals_title": "Outsiders · last 48h",
+  "hits": [],
+  "virals": [],
+  "outsiders": [],
+  "patterns": [],
+  "no_hits": [
     {
-     "handle": "@cerave",
-     "name": "CeraVe",
-     "hits": 1,
-     "days": 1,
-     "views": 42698,
-     "best": 42698,
-     "best_url": "https://x.com/i/status/2128296423342977250"
-    }
-   ]
-  },
-  "month": {
-   "label": "December 2026 · from Dec 1",
-   "range": [
-    "2026-12-01",
-    "2026-12-15"
-   ],
-   "entries": [
+      "handle": "skincarebyhyram",
+      "reason": "0 originals in the last 7 days; highest 0 views",
+      "max_views": 0
+    },
     {
-     "handle": "@cerave",
-     "name": "CeraVe",
-     "hits": 5,
-     "days": 5,
-     "views": 185168,
-     "best": 42698,
-     "best_url": "https://x.com/i/status/2128296423342977250"
+      "handle": "DiscoverSelf",
+      "reason": "1 originals in the last 7 days; highest 34 views",
+      "max_views": 34
+    },
+    {
+      "handle": "cerave",
+      "reason": "1 quote posts, 1 originals in the last 7 days; highest 432 views",
+      "max_views": 432
+    },
+    {
+      "handle": "LabMuffin",
+      "reason": "7 quote posts, 2 originals in the last 7 days; highest 4,465 views",
+      "max_views": 4465
+    },
+    {
+      "handle": "GlowRecipe",
+      "reason": "0 originals in the last 7 days; highest 0 views",
+      "max_views": 0
+    },
+    {
+      "handle": "PaulasChoice",
+      "reason": "0 originals in the last 7 days; highest 0 views",
+      "max_views": 0
+    },
+    {
+      "handle": "sokoglam",
+      "reason": "0 originals in the last 7 days; highest 0 views",
+      "max_views": 0
+    },
+    {
+      "handle": "drdrayzday",
+      "reason": "0 originals in the last 7 days; highest 0 views",
+      "max_views": 0
     }
-   ]
+  ],
+  "virals_narrative": "",
+  "narrative_synthesis": "",
+  "virals_window": "last ~48h",
+  "virals_target": 0,
+  "hits_count": 0,
+  "outsiders_count": 0,
+  "watch_window": "2026-12-10T16:00:00Z to 2026-12-17T16:41Z",
+  "watchlist_posts_7d": [
+    {
+      "handle": "LabMuffin",
+      "name": "Lab Muffin",
+      "views": 4465,
+      "url": "https://x.com/i/status/2131586850787836259",
+      "posted_at": "2026-12-12T03:08:02.000Z",
+      "text": "Has anyone else noticed that heavy AI users seem to have a very short context window?\n\nI often ask AI commenters on my posts to have a conversation without filtering it through an LLM...\n\nOften they'll argue vehemently against my point in the first reply, then agree in the next"
+    },
+    {
+      "handle": "LabMuffin",
+      "name": "Lab Muffin",
+      "views": 2875,
+      "url": "https://x.com/i/status/2131157224965959943",
+      "posted_at": "2026-12-10T22:40:52.000Z",
+      "text": "The delusional Pangram denial on Threads might be the thing that finally gets me back on Twitter"
+    },
+    {
+      "handle": "cerave",
+      "name": "CeraVe",
+      "views": 432,
+      "url": "https://x.com/i/status/2133244608142557261",
+      "posted_at": "2026-12-16T16:55:23.000Z",
+      "text": "office white elephant today https://t.co/fXJBpzdKuO"
+    },
+    {
+      "handle": "DiscoverSelf",
+      "name": "DiscoverSelf",
+      "views": 34,
+      "url": "https://x.com/i/status/2132884641757766007",
+      "posted_at": "2026-12-15T17:05:00.000Z",
+      "text": "Cozy Night gift basket: a shea butter #soap gift set, a soft towel, and a little something warm to sip. Gift ideas for every woman on your list are on The Holiday Gift Shelf. #MenopauseGifts #gifts #giftideas #giftforher https://t.co/ktZ09wjwsI https://t.co/X0w1eFkoI4"
+    }
+  ],
+  "drafts_today": [
+    {
+      "platform": "X",
+      "title": "Side income in retirement",
+      "text": "Picking a side income in retirement? Here's how I picked mine.\n\nI'd tried nearly every skincare brand since I was 40. When one finally gave me real hydration, I started telling friends.\n\nUse what you love. Share real results. Keep it small.",
+      "len": 240,
+      "intent": "https://x.com/intent/post?text=Picking%20a%20side%20income%20in%20retirement%3F%20Here%27s%20how%20I%20picked%20mine.%0A%0AI%27d%20tried%20nearly%20every%20skincare%20brand%20since%20I%20was%2040.%20When%20one%20finally%20gave%20me%20real%20hydration%2C%20I%20started%20telling%20friends.%0A%0AUse%20what%20you%20love.%20Share%20real%20results.%20Keep%20it%20small."
+    },
+    {
+      "platform": "X",
+      "title": "Dry winter skin, kept simple",
+      "text": "Dry winter skin in my 70s? I keep it simple.\n\nCleanser. Booster. Serum. Cream.\nMorning and night, on dry skin, and I let each layer dry.\n\nI've tried nearly every brand since I was 40. Fewer steps, done every day, is what finally worked.",
+      "len": 236,
+      "intent": "https://x.com/intent/post?text=Dry%20winter%20skin%20in%20my%2070s%3F%20I%20keep%20it%20simple.%0A%0ACleanser.%20Booster.%20Serum.%20Cream.%0AMorning%20and%20night%2C%20on%20dry%20skin%2C%20and%20I%20let%20each%20layer%20dry.%0A%0AI%27ve%20tried%20nearly%20every%20brand%20since%20I%20was%2040.%20Fewer%20steps%2C%20done%20every%20day%2C%20is%20what%20finally%20worked."
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "How I picked my side income",
+      "text": "A post on how to pick a side hustle in retirement got a lot of saves on X this week. Another \"retirement gig\" video passed a million views.\n\nClearly a lot of us are thinking about it.\n\nHere's how I picked mine. I didn't go looking for a business. I went looking for skincare that worked.\n\nI've cared for my skin since I was 40 and tried nearly every brand out there. When RIMAN finally gave me the hydration I'd been chasing, using it morning and night, I started telling friends. That turned into a small business from home here on the Sunshine Coast.\n\nWhat I'd tell any woman my age thinking about a side income:\n• Start with something you already use and believe in. People can tell.\n• Keep it simple. A few friends around a table, trying products on themselves, beats a big launch.\n• Share real results, not hype.\n• Know your numbers. I do bookkeeping too, so I watch what comes in and what goes out.\n\nIt doesn't have to be big to be worth doing.\n\nIf you started a side income today, what would it be built around?",
+      "len": 1018
+    }
+  ],
+  "trend_keywords": {
+    "keywords": [
+      {
+        "rank": 1,
+        "keyword": "skin barrier"
+      },
+      {
+        "rank": 2,
+        "keyword": "winter dryness"
+      },
+      {
+        "rank": 3,
+        "keyword": "menopause skin"
+      },
+      {
+        "rank": 4,
+        "keyword": "fewer products"
+      },
+      {
+        "rank": 5,
+        "keyword": "three-step routine"
+      }
+    ]
+  },
+  "trend_radar": {
+    "ideas": [
+      {
+        "platform": "X",
+        "title": "Side income in retirement",
+        "text": "Picking a side income in retirement? Here's how I picked mine.\n\nI'd tried nearly every skincare brand since I was 40. When one finally gave me real hydration, I started telling friends.\n\nUse what you love. Share real results. Keep it small.",
+        "len": 240,
+        "intent": "https://x.com/intent/post?text=Picking%20a%20side%20income%20in%20retirement%3F%20Here%27s%20how%20I%20picked%20mine.%0A%0AI%27d%20tried%20nearly%20every%20skincare%20brand%20since%20I%20was%2040.%20When%20one%20finally%20gave%20me%20real%20hydration%2C%20I%20started%20telling%20friends.%0A%0AUse%20what%20you%20love.%20Share%20real%20results.%20Keep%20it%20small."
+      },
+      {
+        "platform": "X",
+        "title": "Dry winter skin, kept simple",
+        "text": "Dry winter skin in my 70s? I keep it simple.\n\nCleanser. Booster. Serum. Cream.\nMorning and night, on dry skin, and I let each layer dry.\n\nI've tried nearly every brand since I was 40. Fewer steps, done every day, is what finally worked.",
+        "len": 236,
+        "intent": "https://x.com/intent/post?text=Dry%20winter%20skin%20in%20my%2070s%3F%20I%20keep%20it%20simple.%0A%0ACleanser.%20Booster.%20Serum.%20Cream.%0AMorning%20and%20night%2C%20on%20dry%20skin%2C%20and%20I%20let%20each%20layer%20dry.%0A%0AI%27ve%20tried%20nearly%20every%20brand%20since%20I%20was%2040.%20Fewer%20steps%2C%20done%20every%20day%2C%20is%20what%20finally%20worked."
+      },
+      {
+        "platform": "LinkedIn",
+        "title": "How I picked my side income",
+        "text": "A post on how to pick a side hustle in retirement got a lot of saves on X this week. Another \"retirement gig\" video passed a million views.\n\nClearly a lot of us are thinking about it.\n\nHere's how I picked mine. I didn't go looking for a business. I went looking for skincare that worked.\n\nI've cared for my skin since I was 40 and tried nearly every brand out there. When RIMAN finally gave me the hydration I'd been chasing, using it morning and night, I started telling friends. That turned into a small business from home here on the Sunshine Coast.\n\nWhat I'd tell any woman my age thinking about a side income:\n• Start with something you already use and believe in. People can tell.\n• Keep it simple. A few friends around a table, trying products on themselves, beats a big launch.\n• Share real results, not hype.\n• Know your numbers. I do bookkeeping too, so I watch what comes in and what goes out.\n\nIt doesn't have to be big to be worth doing.\n\nIf you started a side income today, what would it be built around?",
+        "len": 1018
+      }
+    ]
+  },
+  "operator": {
+    "handle": "@CatsBeauty26",
+    "name": "Cat's Health and Beauty",
+    "profile_url": "https://x.com/CatsBeauty26"
+  },
+  "ui": {
+    "default_theme": "day"
+  },
+  "day_roster": [
+    {
+      "handle": "skincarebyhyram",
+      "name": "Hyram",
+      "views": 0,
+      "total_views": 0,
+      "hit": false
+    },
+    {
+      "handle": "DiscoverSelf",
+      "name": "DiscoverSelf",
+      "views": 34,
+      "total_views": 34,
+      "hit": false
+    },
+    {
+      "handle": "cerave",
+      "name": "CeraVe",
+      "views": 432,
+      "total_views": 432,
+      "hit": false
+    },
+    {
+      "handle": "LabMuffin",
+      "name": "Lab Muffin",
+      "views": 4465,
+      "total_views": 7340,
+      "hit": false
+    },
+    {
+      "handle": "GlowRecipe",
+      "name": "Glow Recipe",
+      "views": 0,
+      "total_views": 0,
+      "hit": false
+    },
+    {
+      "handle": "PaulasChoice",
+      "name": "Paula's Choice",
+      "views": 0,
+      "total_views": 0,
+      "hit": false
+    },
+    {
+      "handle": "sokoglam",
+      "name": "Soko Glam",
+      "views": 0,
+      "total_views": 0,
+      "hit": false
+    },
+    {
+      "handle": "drdrayzday",
+      "name": "Dr. Dray",
+      "views": 0,
+      "total_views": 0,
+      "hit": false
+    }
+  ],
+  "you_rank": null,
+  "trend_input_only_posts": [],
+  "leaderboards": {
+    "as_of": "2026-12-17",
+    "tracking_start": "2026-10-27",
+    "days_included": [
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17"
+    ],
+    "month_days_included": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-17"
+    ],
+    "week": {
+      "label": "Rolling week · Dec 11–Dec 17",
+      "range": [
+        "2026-12-11",
+        "2026-12-17"
+      ],
+      "entries": []
+    },
+    "month": {
+      "label": "December 2026 · from Dec 1",
+      "range": [
+        "2026-12-01",
+        "2026-12-17"
+      ],
+      "entries": [
+        {
+          "handle": "@cerave",
+          "name": "CeraVe",
+          "hits": 5,
+          "days": 5,
+          "views": 185168,
+          "best": 42698,
+          "best_url": "https://x.com/i/status/2128296423342977250"
+        }
+      ]
+    }
   }
- }
 }
