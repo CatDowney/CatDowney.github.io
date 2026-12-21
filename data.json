@@ -1,8 +1,8 @@
 {
-  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-17",
-  "date": "2026-12-17",
+  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-21",
+  "date": "2026-12-21",
   "timezone": "America/Vancouver",
-  "updated": "2026-12-17T09:41:04-07:00",
+  "updated": "2026-12-21T09:46:41-07:00",
   "brand_title": "Cat's Health and Beauty · X Skincare Board",
   "brand_handle": "@CatsBeauty26",
   "virals_title": "Outsiders · last 48h",
@@ -18,18 +18,18 @@
     },
     {
       "handle": "DiscoverSelf",
-      "reason": "1 originals in the last 7 days; highest 34 views",
-      "max_views": 34
+      "reason": "2 originals in the last 7 days; highest 52 views",
+      "max_views": 52
     },
     {
       "handle": "cerave",
-      "reason": "1 quote posts, 1 originals in the last 7 days; highest 432 views",
-      "max_views": 432
+      "reason": "2 originals in the last 7 days; highest 574 views",
+      "max_views": 574
     },
     {
       "handle": "LabMuffin",
-      "reason": "7 quote posts, 2 originals in the last 7 days; highest 4,465 views",
-      "max_views": 4465
+      "reason": "0 originals in the last 7 days; highest 0 views",
+      "max_views": 0
     },
     {
       "handle": "GlowRecipe",
@@ -58,61 +58,61 @@
   "virals_target": 0,
   "hits_count": 0,
   "outsiders_count": 0,
-  "watch_window": "2026-12-10T16:00:00Z to 2026-12-17T16:41Z",
+  "watch_window": "2026-12-14T16:00:00Z to 2026-12-21T16:46Z",
   "watchlist_posts_7d": [
     {
-      "handle": "LabMuffin",
-      "name": "Lab Muffin",
-      "views": 4465,
-      "url": "https://x.com/i/status/2131586850787836259",
-      "posted_at": "2026-12-12T03:08:02.000Z",
-      "text": "Has anyone else noticed that heavy AI users seem to have a very short context window?\n\nI often ask AI commenters on my posts to have a conversation without filtering it through an LLM...\n\nOften they'll argue vehemently against my point in the first reply, then agree in the next"
-    },
-    {
-      "handle": "LabMuffin",
-      "name": "Lab Muffin",
-      "views": 2875,
-      "url": "https://x.com/i/status/2131157224965959943",
-      "posted_at": "2026-12-10T22:40:52.000Z",
-      "text": "The delusional Pangram denial on Threads might be the thing that finally gets me back on Twitter"
+      "handle": "cerave",
+      "views": 574,
+      "url": "https://x.com/cerave/status/2134067708107149330",
+      "posted_at": "2026-12-18T23:26:05.000Z",
+      "text": "s/o @warnerbros for the outfit https://t.co/g7i4ETHtuV",
+      "name": "CeraVe"
     },
     {
       "handle": "cerave",
-      "name": "CeraVe",
-      "views": 432,
-      "url": "https://x.com/i/status/2133244608142557261",
+      "views": 555,
+      "url": "https://x.com/cerave/status/2133244608142557261",
       "posted_at": "2026-12-16T16:55:23.000Z",
-      "text": "office white elephant today https://t.co/fXJBpzdKuO"
+      "text": "office white elephant today https://t.co/fXJBpzdKuO",
+      "name": "CeraVe"
     },
     {
       "handle": "DiscoverSelf",
-      "name": "DiscoverSelf",
-      "views": 34,
-      "url": "https://x.com/i/status/2132884641757766007",
+      "views": 52,
+      "url": "https://x.com/DiscoverSelf/status/2132884641757766007",
       "posted_at": "2026-12-15T17:05:00.000Z",
-      "text": "Cozy Night gift basket: a shea butter #soap gift set, a soft towel, and a little something warm to sip. Gift ideas for every woman on your list are on The Holiday Gift Shelf. #MenopauseGifts #gifts #giftideas #giftforher https://t.co/ktZ09wjwsI https://t.co/X0w1eFkoI4"
+      "text": "Cozy Night gift basket: a shea butter #soap gift set, a soft towel, and a little something warm to sip. Gift ideas for every woman on your list are on The Holiday Gift Shelf. #MenopauseGifts #gifts #giftideas #giftforher https://t.co/ktZ09wjwsI https://t.co/X0w1eFkoI4",
+      "name": "DiscoverSelf"
+    },
+    {
+      "handle": "DiscoverSelf",
+      "views": 31,
+      "url": "https://x.com/DiscoverSelf/status/2133760663956947311",
+      "posted_at": "2026-12-18T03:06:00.000Z",
+      "text": "One box, four holiday scents, four small presents. A shea butter soap gift set is an easy win for hostesses, teachers, and neighbors. #holidayseason #soaps #giftsforher #giftideas #gifting https://t.co/ktZ09wjwsI https://t.co/3GTJBqCOYf",
+      "name": "DiscoverSelf"
     }
   ],
   "drafts_today": [
     {
       "platform": "X",
-      "title": "Side income in retirement",
-      "text": "Picking a side income in retirement? Here's how I picked mine.\n\nI'd tried nearly every skincare brand since I was 40. When one finally gave me real hydration, I started telling friends.\n\nUse what you love. Share real results. Keep it small.",
-      "len": 240,
-      "intent": "https://x.com/intent/post?text=Picking%20a%20side%20income%20in%20retirement%3F%20Here%27s%20how%20I%20picked%20mine.%0A%0AI%27d%20tried%20nearly%20every%20skincare%20brand%20since%20I%20was%2040.%20When%20one%20finally%20gave%20me%20real%20hydration%2C%20I%20started%20telling%20friends.%0A%0AUse%20what%20you%20love.%20Share%20real%20results.%20Keep%20it%20small."
+      "title": "A walk before another supplement",
+      "text": "Before you buy another supplement this winter, go for a walk.\n\nI'm in my 70s, and I walk with a pole-walking group here on the Sunshine Coast.\n\nSupplements have their place. But nothing in a bottle replaces 30 minutes outside, moving, with people you like.",
+      "len": 256,
+      "intent": "https://x.com/intent/post?text=Before%20you%20buy%20another%20supplement%20this%20winter%2C%20go%20for%20a%20walk.%0A%0AI%27m%20in%20my%2070s%2C%20and%20I%20walk%20with%20a%20pole-walking%20group%20here%20on%20the%20Sunshine%20Coast.%0A%0ASupplements%20have%20their%20place.%20But%20nothing%20in%20a%20bottle%20replaces%2030%20minutes%20outside%2C%20moving%2C%20with%20people%20you%20like."
     },
     {
       "platform": "X",
-      "title": "Dry winter skin, kept simple",
-      "text": "Dry winter skin in my 70s? I keep it simple.\n\nCleanser. Booster. Serum. Cream.\nMorning and night, on dry skin, and I let each layer dry.\n\nI've tried nearly every brand since I was 40. Fewer steps, done every day, is what finally worked.",
-      "len": 236,
-      "intent": "https://x.com/intent/post?text=Dry%20winter%20skin%20in%20my%2070s%3F%20I%20keep%20it%20simple.%0A%0ACleanser.%20Booster.%20Serum.%20Cream.%0AMorning%20and%20night%2C%20on%20dry%20skin%2C%20and%20I%20let%20each%20layer%20dry.%0A%0AI%27ve%20tried%20nearly%20every%20brand%20since%20I%20was%2040.%20Fewer%20steps%2C%20done%20every%20day%2C%20is%20what%20finally%20worked."
+      "title": "GLP-1 headlines, no hype",
+      "text": "Every week there's a new GLP-1 headline. This week it's eye health.\n\nMy rule at my age: skip the hype.\n\nAsk your doctor. Watch how your own body responds. Keep the basics: walk, eat protein, sleep.\n\nNothing replaces those.",
+      "len": 222,
+      "intent": "https://x.com/intent/post?text=Every%20week%20there%27s%20a%20new%20GLP-1%20headline.%20This%20week%20it%27s%20eye%20health.%0A%0AMy%20rule%20at%20my%20age%3A%20skip%20the%20hype.%0A%0AAsk%20your%20doctor.%20Watch%20how%20your%20own%20body%20responds.%20Keep%20the%20basics%3A%20walk%2C%20eat%20protein%2C%20sleep.%0A%0ANothing%20replaces%20those."
     },
     {
       "platform": "LinkedIn",
-      "title": "How I picked my side income",
-      "text": "A post on how to pick a side hustle in retirement got a lot of saves on X this week. Another \"retirement gig\" video passed a million views.\n\nClearly a lot of us are thinking about it.\n\nHere's how I picked mine. I didn't go looking for a business. I went looking for skincare that worked.\n\nI've cared for my skin since I was 40 and tried nearly every brand out there. When RIMAN finally gave me the hydration I'd been chasing, using it morning and night, I started telling friends. That turned into a small business from home here on the Sunshine Coast.\n\nWhat I'd tell any woman my age thinking about a side income:\n• Start with something you already use and believe in. People can tell.\n• Keep it simple. A few friends around a table, trying products on themselves, beats a big launch.\n• Share real results, not hype.\n• Know your numbers. I do bookkeeping too, so I watch what comes in and what goes out.\n\nIt doesn't have to be big to be worth doing.\n\nIf you started a side income today, what would it be built around?",
-      "len": 1018
+      "title": "Movement first, supplements second",
+      "text": "A post about a simple 20–30 minute brisk walk is getting a lot of saves on X this week. The point: a walk does things for your body that most supplements can't.\n\nI believe it.\n\nI'm in my 70s. I've spent years reading labels, trying products, and asking what actually works, first as a CPA and now running a small skincare business from home here on the Sunshine Coast.\n\nHere's what I keep coming back to:\n\n• Movement first. I walk with a pole-walking group. Fresh air, poles in hand, people to talk to.\n• Supplements second. Some have their place, but I check with my doctor and try one thing at a time.\n• Skip the hype. Every week there's a new \"miracle.\" Most of what helps is boring and free.\n\nAt this stage of life, I think more about what I have than what I don't. A body that still walks is high on that list.\n\nWhat's the one simple habit that's done the most for your health?",
+      "len": 882
     }
   ],
   "trend_keywords": {
@@ -143,23 +143,23 @@
     "ideas": [
       {
         "platform": "X",
-        "title": "Side income in retirement",
-        "text": "Picking a side income in retirement? Here's how I picked mine.\n\nI'd tried nearly every skincare brand since I was 40. When one finally gave me real hydration, I started telling friends.\n\nUse what you love. Share real results. Keep it small.",
-        "len": 240,
-        "intent": "https://x.com/intent/post?text=Picking%20a%20side%20income%20in%20retirement%3F%20Here%27s%20how%20I%20picked%20mine.%0A%0AI%27d%20tried%20nearly%20every%20skincare%20brand%20since%20I%20was%2040.%20When%20one%20finally%20gave%20me%20real%20hydration%2C%20I%20started%20telling%20friends.%0A%0AUse%20what%20you%20love.%20Share%20real%20results.%20Keep%20it%20small."
+        "title": "A walk before another supplement",
+        "text": "Before you buy another supplement this winter, go for a walk.\n\nI'm in my 70s, and I walk with a pole-walking group here on the Sunshine Coast.\n\nSupplements have their place. But nothing in a bottle replaces 30 minutes outside, moving, with people you like.",
+        "len": 256,
+        "intent": "https://x.com/intent/post?text=Before%20you%20buy%20another%20supplement%20this%20winter%2C%20go%20for%20a%20walk.%0A%0AI%27m%20in%20my%2070s%2C%20and%20I%20walk%20with%20a%20pole-walking%20group%20here%20on%20the%20Sunshine%20Coast.%0A%0ASupplements%20have%20their%20place.%20But%20nothing%20in%20a%20bottle%20replaces%2030%20minutes%20outside%2C%20moving%2C%20with%20people%20you%20like."
       },
       {
         "platform": "X",
-        "title": "Dry winter skin, kept simple",
-        "text": "Dry winter skin in my 70s? I keep it simple.\n\nCleanser. Booster. Serum. Cream.\nMorning and night, on dry skin, and I let each layer dry.\n\nI've tried nearly every brand since I was 40. Fewer steps, done every day, is what finally worked.",
-        "len": 236,
-        "intent": "https://x.com/intent/post?text=Dry%20winter%20skin%20in%20my%2070s%3F%20I%20keep%20it%20simple.%0A%0ACleanser.%20Booster.%20Serum.%20Cream.%0AMorning%20and%20night%2C%20on%20dry%20skin%2C%20and%20I%20let%20each%20layer%20dry.%0A%0AI%27ve%20tried%20nearly%20every%20brand%20since%20I%20was%2040.%20Fewer%20steps%2C%20done%20every%20day%2C%20is%20what%20finally%20worked."
+        "title": "GLP-1 headlines, no hype",
+        "text": "Every week there's a new GLP-1 headline. This week it's eye health.\n\nMy rule at my age: skip the hype.\n\nAsk your doctor. Watch how your own body responds. Keep the basics: walk, eat protein, sleep.\n\nNothing replaces those.",
+        "len": 222,
+        "intent": "https://x.com/intent/post?text=Every%20week%20there%27s%20a%20new%20GLP-1%20headline.%20This%20week%20it%27s%20eye%20health.%0A%0AMy%20rule%20at%20my%20age%3A%20skip%20the%20hype.%0A%0AAsk%20your%20doctor.%20Watch%20how%20your%20own%20body%20responds.%20Keep%20the%20basics%3A%20walk%2C%20eat%20protein%2C%20sleep.%0A%0ANothing%20replaces%20those."
       },
       {
         "platform": "LinkedIn",
-        "title": "How I picked my side income",
-        "text": "A post on how to pick a side hustle in retirement got a lot of saves on X this week. Another \"retirement gig\" video passed a million views.\n\nClearly a lot of us are thinking about it.\n\nHere's how I picked mine. I didn't go looking for a business. I went looking for skincare that worked.\n\nI've cared for my skin since I was 40 and tried nearly every brand out there. When RIMAN finally gave me the hydration I'd been chasing, using it morning and night, I started telling friends. That turned into a small business from home here on the Sunshine Coast.\n\nWhat I'd tell any woman my age thinking about a side income:\n• Start with something you already use and believe in. People can tell.\n• Keep it simple. A few friends around a table, trying products on themselves, beats a big launch.\n• Share real results, not hype.\n• Know your numbers. I do bookkeeping too, so I watch what comes in and what goes out.\n\nIt doesn't have to be big to be worth doing.\n\nIf you started a side income today, what would it be built around?",
-        "len": 1018
+        "title": "Movement first, supplements second",
+        "text": "A post about a simple 20–30 minute brisk walk is getting a lot of saves on X this week. The point: a walk does things for your body that most supplements can't.\n\nI believe it.\n\nI'm in my 70s. I've spent years reading labels, trying products, and asking what actually works, first as a CPA and now running a small skincare business from home here on the Sunshine Coast.\n\nHere's what I keep coming back to:\n\n• Movement first. I walk with a pole-walking group. Fresh air, poles in hand, people to talk to.\n• Supplements second. Some have their place, but I check with my doctor and try one thing at a time.\n• Skip the hype. Every week there's a new \"miracle.\" Most of what helps is boring and free.\n\nAt this stage of life, I think more about what I have than what I don't. A body that still walks is high on that list.\n\nWhat's the one simple habit that's done the most for your health?",
+        "len": 882
       }
     ]
   },
@@ -182,22 +182,22 @@
     {
       "handle": "DiscoverSelf",
       "name": "DiscoverSelf",
-      "views": 34,
-      "total_views": 34,
+      "views": 52,
+      "total_views": 83,
       "hit": false
     },
     {
       "handle": "cerave",
       "name": "CeraVe",
-      "views": 432,
-      "total_views": 432,
+      "views": 574,
+      "total_views": 1129,
       "hit": false
     },
     {
       "handle": "LabMuffin",
       "name": "Lab Muffin",
-      "views": 4465,
-      "total_views": 7340,
+      "views": 0,
+      "total_views": 0,
       "hit": false
     },
     {
@@ -232,16 +232,16 @@
   "you_rank": null,
   "trend_input_only_posts": [],
   "leaderboards": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-21",
     "tracking_start": "2026-10-27",
     "days_included": [
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21"
     ],
     "month_days_included": [
       "2026-12-01",
@@ -255,13 +255,14 @@
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-21"
     ],
     "week": {
-      "label": "Rolling week · Dec 11–Dec 17",
+      "label": "Rolling week · Dec 15–Dec 21",
       "range": [
-        "2026-12-11",
-        "2026-12-17"
+        "2026-12-15",
+        "2026-12-21"
       ],
       "entries": []
     },
@@ -269,7 +270,7 @@
       "label": "December 2026 · from Dec 1",
       "range": [
         "2026-12-01",
-        "2026-12-17"
+        "2026-12-21"
       ],
       "entries": [
         {

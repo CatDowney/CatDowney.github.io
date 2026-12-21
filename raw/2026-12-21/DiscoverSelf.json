@@ -1,0 +1,58 @@
+[
+ {
+  "data": [
+   {
+    "author_id": "24968293",
+    "created_at": "2026-12-18T03:06:00.000Z",
+    "edit_history_tweet_ids": [
+     "2133760663956947311"
+    ],
+    "id": "2133760663956947311",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 31,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "text": "One box, four holiday scents, four small presents. A shea butter soap gift set is an easy win for hostesses, teachers, and neighbors. #holidayseason #soaps #giftsforher #giftideas #gifting\u00a0https://t.co/ktZ09wjwsI https://t.co/3GTJBqCOYf",
+    "url": "https://x.com/DiscoverSelf/status/2133760663956947311"
+   },
+   {
+    "author_id": "24968293",
+    "created_at": "2026-12-15T17:05:00.000Z",
+    "edit_history_tweet_ids": [
+     "2132884641757766007"
+    ],
+    "id": "2132884641757766007",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 52,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "text": "Cozy Night gift basket: a shea butter #soap gift set, a soft towel, and a little something warm to sip. Gift ideas for every woman on your list are on The Holiday Gift Shelf. #MenopauseGifts\u00a0#gifts #giftideas #giftforher https://t.co/ktZ09wjwsI https://t.co/X0w1eFkoI4",
+    "url": "https://x.com/DiscoverSelf/status/2132884641757766007"
+   }
+  ],
+  "includes": {
+   "users": [
+    {
+     "id": "24968293",
+     "name": "Celebrate Woman",
+     "profile_image_url": "https://pbs.twimg.com/profile_images/1855412970798428160/epuOPFfD_normal.jpg",
+     "username": "DiscoverSelf",
+     "verified": false
+    }
+   ]
+  },
+  "meta": {
+   "newest_id": "2133760663956947311",
+   "oldest_id": "2132884641757766007",
+   "result_count": 2
+  }
+ }
+]

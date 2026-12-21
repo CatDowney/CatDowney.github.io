@@ -1,0 +1,283 @@
+[
+ {
+  "data": [
+   {
+    "author_id": "428650517",
+    "created_at": "2026-12-19T04:28:35.000Z",
+    "edit_history_tweet_ids": [
+     "2134143834783379867"
+    ],
+    "id": "2134143834783379867",
+    "public_metrics": {
+     "bookmark_count": 10,
+     "impression_count": 4064,
+     "like_count": 48,
+     "quote_count": 0,
+     "reply_count": 6,
+     "retweet_count": 3
+    },
+    "referenced_tweets": [
+     {
+      "id": "2134118272903569579",
+      "type": "quoted"
+     }
+    ],
+    "text": "Yet another example of AI boosters opining about a field without understanding it first...\n\nThere's already a huge backlog of flagged papers. The bottleneck is getting journals to actually do something about them. https://t.co/UIZsuIchJy",
+    "url": "https://x.com/LabMuffin/status/2134143834783379867"
+   },
+   {
+    "author_id": "428650517",
+    "created_at": "2026-12-17T23:24:13.000Z",
+    "edit_history_tweet_ids": [
+     "2133704851762872475"
+    ],
+    "id": "2133704851762872475",
+    "public_metrics": {
+     "bookmark_count": 99,
+     "impression_count": 39290,
+     "like_count": 589,
+     "quote_count": 3,
+     "reply_count": 13,
+     "retweet_count": 15
+    },
+    "referenced_tweets": [
+     {
+      "id": "2133641755660878244",
+      "type": "quoted"
+     }
+    ],
+    "text": "Depressingly, this author was runner-up in another writing competition earlier this year with a 100% Human piece. https://t.co/feyhuYJ4P8 https://t.co/KkKoiu0cpb",
+    "url": "https://x.com/LabMuffin/status/2133704851762872475"
+   },
+   {
+    "author_id": "428650517",
+    "created_at": "2026-12-17T10:25:53.000Z",
+    "edit_history_tweet_ids": [
+     "2133508977535422542"
+    ],
+    "id": "2133508977535422542",
+    "in_reply_to_user_id": "428650517",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 386,
+     "like_count": 9,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 1
+    },
+    "referenced_tweets": [
+     {
+      "id": "2133508974997622916",
+      "type": "replied_to"
+     }
+    ],
+    "text": "soluble and volatile - it'll be gone after your first wash, except for trace amounts that wouldn't be carcinogenic.",
+    "url": "https://x.com/LabMuffin/status/2133508977535422542"
+   },
+   {
+    "author_id": "428650517",
+    "created_at": "2026-12-17T10:25:52.000Z",
+    "edit_history_tweet_ids": [
+     "2133508974997622916"
+    ],
+    "id": "2133508974997622916",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 1525,
+     "like_count": 33,
+     "quote_count": 0,
+     "reply_count": 4,
+     "retweet_count": 3
+    },
+    "referenced_tweets": [
+     {
+      "id": "2133472637871394981",
+      "type": "quoted"
+     }
+    ],
+    "text": "Why is an economics editor opining about chemistry??\n\nFormaldehyde reacts with cotton, and then it's not there anymore... it's like saying table salt has highly reactive sodium and toxic green chlorine gas in it.\n\nEven if it was still there, formaldehyde is highly water https://t.co/UDZdIUFyIJ",
+    "url": "https://x.com/LabMuffin/status/2133508974997622916"
+   },
+   {
+    "author_id": "428650517",
+    "created_at": "2026-12-17T00:29:48.000Z",
+    "edit_history_tweet_ids": [
+     "2133358965920796907"
+    ],
+    "id": "2133358965920796907",
+    "public_metrics": {
+     "bookmark_count": 47,
+     "impression_count": 15796,
+     "like_count": 365,
+     "quote_count": 3,
+     "reply_count": 16,
+     "retweet_count": 22
+    },
+    "referenced_tweets": [
+     {
+      "id": "2132799348052558092",
+      "type": "quoted"
+     }
+    ],
+    "text": "You don't have to use Pangram.\n\nBut if you can't tell this is AI writing, you shouldn't work in publishing.\n\n\"He smiled as if that settled something\"\n\n\"He watched the window the way some people watch a mouth they are trying to read\"\n\n\"I wanted to ask what matters. What stays.\" https://t.co/8YrRf6mze6",
+    "url": "https://x.com/LabMuffin/status/2133358965920796907"
+   },
+   {
+    "author_id": "428650517",
+    "created_at": "2026-12-16T23:50:10.000Z",
+    "edit_history_tweet_ids": [
+     "2133348994332143803"
+    ],
+    "id": "2133348994332143803",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 1298,
+     "like_count": 4,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2133311734639431846",
+      "type": "quoted"
+     }
+    ],
+    "text": "Back in my day, they tried to get you to stick your hand up a cow's butt AND get shocked by the electric fence in the first agriculture class https://t.co/OioBc5XRsC",
+    "url": "https://x.com/LabMuffin/status/2133348994332143803"
+   }
+  ],
+  "includes": {
+   "tweets": [
+    {
+     "author_id": "1087510306652413952",
+     "created_at": "2026-12-19T02:47:00.000Z",
+     "edit_history_tweet_ids": [
+      "2134118272903569579"
+     ],
+     "id": "2134118272903569579",
+     "public_metrics": {
+      "bookmark_count": 77,
+      "impression_count": 32387,
+      "like_count": 244,
+      "quote_count": 4,
+      "reply_count": 21,
+      "retweet_count": 32
+     },
+     "text": "Plenty of hype around the apparent \"AI audit of science\" right now. Some findings are impressive, some results seem embarrassingly overhyped. Some of it doesn't really seem to be \"AI\" in any meaningful sense. You don't need AI to identify duplicate values in spreadsheets?! https://t.co/jNV2GBzTZt"
+    },
+    {
+     "author_id": "1990941298950586368",
+     "created_at": "2026-12-17T19:13:30.000Z",
+     "edit_history_tweet_ids": [
+      "2133641755660878244"
+     ],
+     "id": "2133641755660878244",
+     "public_metrics": {
+      "bookmark_count": 137,
+      "impression_count": 104448,
+      "like_count": 977,
+      "quote_count": 27,
+      "reply_count": 34,
+      "retweet_count": 39
+     },
+     "referenced_tweets": [
+      {
+       "id": "2123840390876856617",
+       "type": "quoted"
+      }
+     ],
+     "text": "This is AI-generated. You guys awarded a prize to AI-generated work. Pangram has an incredibly low false positive rate for texts of this length. What a joke your lit mag is becoming. https://t.co/WqpDKVnJIN https://t.co/WJPj86UDVE"
+    },
+    {
+     "author_id": "428650517",
+     "created_at": "2026-12-17T10:25:52.000Z",
+     "edit_history_tweet_ids": [
+      "2133508974997622916"
+     ],
+     "id": "2133508974997622916",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1525,
+      "like_count": 33,
+      "quote_count": 0,
+      "reply_count": 4,
+      "retweet_count": 3
+     },
+     "referenced_tweets": [
+      {
+       "id": "2133472637871394981",
+       "type": "quoted"
+      }
+     ],
+     "text": "Why is an economics editor opining about chemistry??\n\nFormaldehyde reacts with cotton, and then it's not there anymore... it's like saying table salt has highly reactive sodium and toxic green chlorine gas in it.\n\nEven if it was still there, formaldehyde is highly water https://t.co/UDZdIUFyIJ"
+    },
+    {
+     "author_id": "601148365",
+     "created_at": "2026-12-17T08:01:29.000Z",
+     "edit_history_tweet_ids": [
+      "2133472637871394981"
+     ],
+     "id": "2133472637871394981",
+     "public_metrics": {
+      "bookmark_count": 628,
+      "impression_count": 116979,
+      "like_count": 583,
+      "quote_count": 11,
+      "reply_count": 26,
+      "retweet_count": 86
+     },
+     "text": "Are you wearing a non-iron cotton shirt? It could contain a compound that causes cancer.\n\nOn Downstream, Sky News economics editor @EdConwaySky explains that cotton is a hollow fibre \u2013 and the way to stop shirts from creasing is to \u201cinflate formaldehyde into the hollow bit\u201d. https://t.co/8Wn5yHqZSh"
+    },
+    {
+     "author_id": "172517165",
+     "created_at": "2026-12-15T11:26:04.000Z",
+     "edit_history_tweet_ids": [
+      "2132799348052558092"
+     ],
+     "id": "2132799348052558092",
+     "public_metrics": {
+      "bookmark_count": 79,
+      "impression_count": 181254,
+      "like_count": 439,
+      "quote_count": 26,
+      "reply_count": 28,
+      "retweet_count": 12
+     },
+     "text": "ai slop got published in a tier 3 literary journal again\nwhat's the point of submitting writing that isn't even yours? that isn't even human? https://t.co/TMqhX7hAKr"
+    },
+    {
+     "author_id": "957984416504033285",
+     "created_at": "2026-12-16T21:22:07.000Z",
+     "edit_history_tweet_ids": [
+      "2133311734639431846"
+     ],
+     "id": "2133311734639431846",
+     "public_metrics": {
+      "bookmark_count": 32,
+      "impression_count": 20459,
+      "like_count": 334,
+      "quote_count": 6,
+      "reply_count": 17,
+      "retweet_count": 10
+     },
+     "text": "A secret about Sydney is that the most selective and academically high performing school makes all their supernerds feed chickens and grow wheat, like, physically on a farm. This is a very funny, long-running practical joke. Us Australians like this kind of stuff."
+    }
+   ],
+   "users": [
+    {
+     "id": "428650517",
+     "name": "Dr Michelle Wong",
+     "profile_image_url": "https://pbs.twimg.com/profile_images/1084788984746729472/nWy6RDCu_normal.jpg",
+     "username": "LabMuffin",
+     "verified": false
+    }
+   ]
+  },
+  "meta": {
+   "newest_id": "2134143834783379867",
+   "oldest_id": "2133348994332143803",
+   "result_count": 6
+  }
+ }
+]
