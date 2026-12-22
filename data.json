@@ -1,8 +1,8 @@
 {
-  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-21",
-  "date": "2026-12-21",
+  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-22",
+  "date": "2026-12-22",
   "timezone": "America/Vancouver",
-  "updated": "2026-12-21T09:46:41-07:00",
+  "updated": "2026-12-22T09:40:14-07:00",
   "brand_title": "Cat's Health and Beauty · X Skincare Board",
   "brand_handle": "@CatsBeauty26",
   "virals_title": "Outsiders · last 48h",
@@ -18,17 +18,17 @@
     },
     {
       "handle": "DiscoverSelf",
-      "reason": "2 originals in the last 7 days; highest 52 views",
-      "max_views": 52
+      "reason": "2 originals in the last 7 days; highest 54 views",
+      "max_views": 54
     },
     {
       "handle": "cerave",
-      "reason": "2 originals in the last 7 days; highest 574 views",
-      "max_views": 574
+      "reason": "3 originals in the last 7 days; highest 612 views",
+      "max_views": 612
     },
     {
       "handle": "LabMuffin",
-      "reason": "0 originals in the last 7 days; highest 0 views",
+      "reason": "7 posts in the last 7 days (top 45,953 views), none about skincare",
       "max_views": 0
     },
     {
@@ -58,11 +58,11 @@
   "virals_target": 0,
   "hits_count": 0,
   "outsiders_count": 0,
-  "watch_window": "2026-12-14T16:00:00Z to 2026-12-21T16:46Z",
+  "watch_window": "2026-12-15T16:36:00Z to 2026-12-22T16:42Z",
   "watchlist_posts_7d": [
     {
       "handle": "cerave",
-      "views": 574,
+      "views": 612,
       "url": "https://x.com/cerave/status/2134067708107149330",
       "posted_at": "2026-12-18T23:26:05.000Z",
       "text": "s/o @warnerbros for the outfit https://t.co/g7i4ETHtuV",
@@ -70,49 +70,63 @@
     },
     {
       "handle": "cerave",
-      "views": 555,
+      "views": 573,
       "url": "https://x.com/cerave/status/2133244608142557261",
       "posted_at": "2026-12-16T16:55:23.000Z",
       "text": "office white elephant today https://t.co/fXJBpzdKuO",
       "name": "CeraVe"
     },
     {
-      "handle": "DiscoverSelf",
-      "views": 52,
-      "url": "https://x.com/DiscoverSelf/status/2132884641757766007",
-      "posted_at": "2026-12-15T17:05:00.000Z",
-      "text": "Cozy Night gift basket: a shea butter #soap gift set, a soft towel, and a little something warm to sip. Gift ideas for every woman on your list are on The Holiday Gift Shelf. #MenopauseGifts #gifts #giftideas #giftforher https://t.co/ktZ09wjwsI https://t.co/X0w1eFkoI4",
-      "name": "DiscoverSelf"
+      "handle": "cerave",
+      "views": 146,
+      "url": "https://x.com/cerave/status/2134067710984425818",
+      "posted_at": "2026-12-18T23:26:06.000Z",
+      "text": "See Dune: Part Three in theaters now!! @dunemovie #DuneMovie",
+      "name": "CeraVe"
     },
     {
       "handle": "DiscoverSelf",
-      "views": 31,
+      "views": 54,
+      "url": "https://x.com/DiscoverSelf/status/2132884641757766007",
+      "posted_at": "2026-12-15T17:05:00.000Z",
+      "text": "Cozy Night gift basket: a shea butter #soap gift set, a soft towel, and a little something warm to sip. Gift ideas for every woman on your list are on The Holiday Gift Shelf. #MenopauseGifts #gifts #giftideas #giftforher https://t.co/ktZ09wjwsI https://t.co/X0w1eFkoI4",
+      "name": "Celebrate Woman"
+    },
+    {
+      "handle": "DiscoverSelf",
+      "views": 34,
       "url": "https://x.com/DiscoverSelf/status/2133760663956947311",
       "posted_at": "2026-12-18T03:06:00.000Z",
       "text": "One box, four holiday scents, four small presents. A shea butter soap gift set is an easy win for hostesses, teachers, and neighbors. #holidayseason #soaps #giftsforher #giftideas #gifting https://t.co/ktZ09wjwsI https://t.co/3GTJBqCOYf",
-      "name": "DiscoverSelf"
+      "name": "Celebrate Woman"
     }
   ],
   "drafts_today": [
     {
       "platform": "X",
-      "title": "A walk before another supplement",
-      "text": "Before you buy another supplement this winter, go for a walk.\n\nI'm in my 70s, and I walk with a pole-walking group here on the Sunshine Coast.\n\nSupplements have their place. But nothing in a bottle replaces 30 minutes outside, moving, with people you like.",
-      "len": 256,
-      "intent": "https://x.com/intent/post?text=Before%20you%20buy%20another%20supplement%20this%20winter%2C%20go%20for%20a%20walk.%0A%0AI%27m%20in%20my%2070s%2C%20and%20I%20walk%20with%20a%20pole-walking%20group%20here%20on%20the%20Sunshine%20Coast.%0A%0ASupplements%20have%20their%20place.%20But%20nothing%20in%20a%20bottle%20replaces%2030%20minutes%20outside%2C%20moving%2C%20with%20people%20you%20like."
+      "title": "Layering on dry skin (contrarian K-beauty)",
+      "text": "Everyone says to put skincare on damp skin. I do the opposite.\n\nI've cared for my skin since 40 and tried nearly every brand. Now I layer on dry skin, twice a day, letting each step dry: Booster, Serum, Booster, Cream.\n\nSimple steps. Real hydration.",
+      "len": 249,
+      "intent": "https://x.com/intent/post?text=Everyone%20says%20to%20put%20skincare%20on%20damp%20skin.%20I%20do%20the%20opposite.%0A%0AI've%20cared%20for%20my%20skin%20since%2040%20and%20tried%20nearly%20every%20brand.%20Now%20I%20layer%20on%20dry%20skin%2C%20twice%20a%20day%2C%20letting%20each%20step%20dry%3A%20Booster%2C%20Serum%2C%20Booster%2C%20Cream.%0A%0ASimple%20steps.%20Real%20hydration."
     },
     {
       "platform": "X",
-      "title": "GLP-1 headlines, no hype",
-      "text": "Every week there's a new GLP-1 headline. This week it's eye health.\n\nMy rule at my age: skip the hype.\n\nAsk your doctor. Watch how your own body responds. Keep the basics: walk, eat protein, sleep.\n\nNothing replaces those.",
-      "len": 222,
-      "intent": "https://x.com/intent/post?text=Every%20week%20there%27s%20a%20new%20GLP-1%20headline.%20This%20week%20it%27s%20eye%20health.%0A%0AMy%20rule%20at%20my%20age%3A%20skip%20the%20hype.%0A%0AAsk%20your%20doctor.%20Watch%20how%20your%20own%20body%20responds.%20Keep%20the%20basics%3A%20walk%2C%20eat%20protein%2C%20sleep.%0A%0ANothing%20replaces%20those."
+      "title": "GLP-1s & muscle loss: back to basics",
+      "text": "New study on GLP-1s and muscle loss just came out. The takeaway isn't magic—it's the basics.\n\nWhen weight comes off, holding onto muscle matters most. At my age, I skip the hype: eat your protein, keep moving, and talk to your doctor.",
+      "len": 234,
+      "intent": "https://x.com/intent/post?text=New%20study%20on%20GLP-1s%20and%20muscle%20loss%20just%20came%20out.%20The%20takeaway%20isn't%20magic%E2%80%94it's%20the%20basics.%0A%0AWhen%20weight%20comes%20off%2C%20holding%20onto%20muscle%20matters%20most.%20At%20my%20age%2C%20I%20skip%20the%20hype%3A%20eat%20your%20protein%2C%20keep%20moving%2C%20and%20talk%20to%20your%20doctor."
     },
     {
       "platform": "LinkedIn",
-      "title": "Movement first, supplements second",
-      "text": "A post about a simple 20–30 minute brisk walk is getting a lot of saves on X this week. The point: a walk does things for your body that most supplements can't.\n\nI believe it.\n\nI'm in my 70s. I've spent years reading labels, trying products, and asking what actually works, first as a CPA and now running a small skincare business from home here on the Sunshine Coast.\n\nHere's what I keep coming back to:\n\n• Movement first. I walk with a pole-walking group. Fresh air, poles in hand, people to talk to.\n• Supplements second. Some have their place, but I check with my doctor and try one thing at a time.\n• Skip the hype. Every week there's a new \"miracle.\" Most of what helps is boring and free.\n\nAt this stage of life, I think more about what I have than what I don't. A body that still walks is high on that list.\n\nWhat's the one simple habit that's done the most for your health?",
-      "len": 882
+      "title": "Why I stopped following the damp-skin rule",
+      "text": "Almost every winter skincare post gives the same advice: put your moisturizer on while your skin is still damp.\n\nI used to follow all the standard rules, too. I've cared for my skin since I was 40, and over the years I've tried just about every treatment and top brand out there.\n\nWhat actually gave me the hydration I'd been looking for wasn't adding more steps or chasing the latest trend. It was switching to a Korean skincare routine I use twice a day—and doing it on dry skin.\n\nMorning and night, I let each layer dry before the next: Booster, Serum, Booster, Cream.\n\nThat's it. No complicated 10-step shelf, no guessing what goes where. Just a routine I can stick with every day here on the Sunshine Coast.\n\nIf you're over 50, 60, or 70 and your winter skin still feels tight no matter what you put on it, sometimes the answer isn't another product—it's a simpler routine you'll actually do twice a day.\n\nWhat's the one step in your routine you never skip in winter?",
+      "len": 972
+    },
+    {
+      "platform": "LinkedIn",
+      "title": "Skip the hype, protect the basics",
+      "text": "Two health posts caught my eye this week.\n\nOne was a new December study on GLP-1 medications and muscle loss. The real takeaway wasn't a miracle or a scare story—it was that whenever weight comes off, holding onto muscle comes down to the basics: enough protein and regular movement.\n\nThe other was about gut health: how many people burn years bouncing from diet to diet and bottle to bottle without ever figuring out what their body actually needs.\n\nIn my 70s, that's the rule I live by. Skip the hype. Don't throw ten new things at your body at once. Talk with your doctor, pay attention to how you actually feel, and protect the fundamentals—movement, protein, sleep, and a routine you can keep up.\n\nRunning a small health and skincare business from home on the Sunshine Coast, I hear from women every week who are tired of being sold quick fixes. Most of us don't want hype. We just want what's practical and honest.\n\nHow do you filter out the noise when a new health headline hits your feed?",
+      "len": 996
     }
   ],
   "trend_keywords": {
