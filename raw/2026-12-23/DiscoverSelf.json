@@ -1,0 +1,38 @@
+{
+  "data": [
+    {
+      "author_id": "24968293",
+      "created_at": "2026-12-18T03:06:00.000Z",
+      "edit_history_tweet_ids": [
+        "2133760663956947311"
+      ],
+      "id": "2133760663956947311",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 37,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "One box, four holiday scents, four small presents. A shea butter soap gift set is an easy win for hostesses, teachers, and neighbors. #holidayseason #soaps #giftsforher #giftideas #gifting https://t.co/ktZ09wjwsI https://t.co/3GTJBqCOYf",
+      "url": "https://x.com/DiscoverSelf/status/2133760663956947311"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "24968293",
+        "name": "Celebrate Woman",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1855412970798428160/epuOPFfD_normal.jpg",
+        "username": "DiscoverSelf",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2133760663956947311",
+    "oldest_id": "2133760663956947311",
+    "result_count": 1
+  }
+}
