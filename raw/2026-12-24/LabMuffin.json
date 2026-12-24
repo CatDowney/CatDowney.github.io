@@ -1,0 +1,280 @@
+{
+  "data": [
+    {
+      "author_id": "428650517",
+      "conversation_id": "2136050518401421404",
+      "created_at": "2026-12-24T10:45:04.000Z",
+      "edit_history_tweet_ids": [
+        "2136050518401421404"
+      ],
+      "id": "2136050518401421404",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1260,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135785258830184677",
+          "type": "quoted"
+        }
+      ],
+      "text": "This is true for most beauty standards tbh.\n\n1 in 4 Australian women under 24 report suntanning - skin cancer rate is 2 in 3... https://t.co/2HElfKaA4q",
+      "url": "https://x.com/LabMuffin/status/2136050518401421404"
+    },
+    {
+      "author_id": "428650517",
+      "conversation_id": "2135599063315722371",
+      "created_at": "2026-12-23T04:51:08.000Z",
+      "edit_history_tweet_ids": [
+        "2135599063315722371"
+      ],
+      "id": "2135599063315722371",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1697,
+        "like_count": 27,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135520403426783652",
+          "type": "quoted"
+        }
+      ],
+      "text": "Testing drinks for spiking is actually a pretty good analogy for testing with Pangram https://t.co/HB1ybb984F",
+      "url": "https://x.com/LabMuffin/status/2135599063315722371"
+    },
+    {
+      "author_id": "428650517",
+      "conversation_id": "2135186486907883645",
+      "created_at": "2026-12-22T01:31:42.000Z",
+      "edit_history_tweet_ids": [
+        "2135186486907883645"
+      ],
+      "id": "2135186486907883645",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 146,
+        "impression_count": 68722,
+        "like_count": 1529,
+        "quote_count": 3,
+        "reply_count": 39,
+        "retweet_count": 32
+      },
+      "referenced_tweets": [
+        {
+          "id": "2134462642622484953",
+          "type": "quoted"
+        }
+      ],
+      "text": "My US-raised husband always has a very different reaction to me (Australian-raised) with videos like this\n\nNot sure if it's because respect for the military dominates US culture, or because respect for The Chaser dominates ours https://t.co/ZmOqA2yOF4",
+      "url": "https://x.com/LabMuffin/status/2135186486907883645"
+    },
+    {
+      "author_id": "428650517",
+      "conversation_id": "2134143834783379867",
+      "created_at": "2026-12-19T04:28:35.000Z",
+      "edit_history_tweet_ids": [
+        "2134143834783379867"
+      ],
+      "id": "2134143834783379867",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 10,
+        "impression_count": 4351,
+        "like_count": 50,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 3
+      },
+      "referenced_tweets": [
+        {
+          "id": "2134118272903569579",
+          "type": "quoted"
+        }
+      ],
+      "text": "Yet another example of AI boosters opining about a field without understanding it first...\n\nThere's already a huge backlog of flagged papers. The bottleneck is getting journals to actually do something about them. https://t.co/UIZsuIchJy",
+      "url": "https://x.com/LabMuffin/status/2134143834783379867"
+    },
+    {
+      "author_id": "428650517",
+      "conversation_id": "2133704851762872475",
+      "created_at": "2026-12-17T23:24:13.000Z",
+      "edit_history_tweet_ids": [
+        "2133704851762872475"
+      ],
+      "id": "2133704851762872475",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 98,
+        "impression_count": 39706,
+        "like_count": 588,
+        "quote_count": 3,
+        "reply_count": 13,
+        "retweet_count": 15
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133641755660878244",
+          "type": "quoted"
+        }
+      ],
+      "text": "Depressingly, this author was runner-up in another writing competition earlier this year with a 100% Human piece. https://t.co/feyhuYJ4P8 https://t.co/KkKoiu0cpb",
+      "url": "https://x.com/LabMuffin/status/2133704851762872475"
+    }
+  ],
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2135520403426783652].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2135520403426783652",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2135520403426783652"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "2978298451",
+        "conversation_id": "2135785258830184677",
+        "created_at": "2026-12-23T17:11:01.000Z",
+        "edit_history_tweet_ids": [
+          "2135785258830184677"
+        ],
+        "id": "2135785258830184677",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 1072,
+          "impression_count": 190867,
+          "like_count": 9912,
+          "quote_count": 23,
+          "reply_count": 61,
+          "retweet_count": 393
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135727032223007138",
+            "type": "quoted"
+          }
+        ],
+        "text": "It's hard to escape the impression that a disturbing number of E. Asians really dislike the kinds of eyes that most E. Asians actually have, in the same way as a disturbing number of S. Asians really dislike the skin tones that most S. Asians actually have. https://t.co/3Q0UdeTQy8"
+      },
+      {
+        "author_id": "1412661007541956609",
+        "conversation_id": "2134462642622484953",
+        "created_at": "2026-12-20T01:35:25.000Z",
+        "edit_history_tweet_ids": [
+          "2134462642622484953"
+        ],
+        "id": "2134462642622484953",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 2254,
+          "impression_count": 3416378,
+          "like_count": 17638,
+          "quote_count": 514,
+          "reply_count": 589,
+          "retweet_count": 825
+        },
+        "text": "I put a tracking device on an aircraft carrier.\n\nAre there any CCP guys here on twitter that want to buy the location of the Aircraft Carrier from me? https://t.co/9CU2HYTqUC"
+      },
+      {
+        "author_id": "1087510306652413952",
+        "conversation_id": "2134118272903569579",
+        "created_at": "2026-12-19T02:47:00.000Z",
+        "edit_history_tweet_ids": [
+          "2134118272903569579"
+        ],
+        "id": "2134118272903569579",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 77,
+          "impression_count": 33319,
+          "like_count": 246,
+          "quote_count": 4,
+          "reply_count": 22,
+          "retweet_count": 33
+        },
+        "text": "Plenty of hype around the apparent \"AI audit of science\" right now. Some findings are impressive, some results seem embarrassingly overhyped. Some of it doesn't really seem to be \"AI\" in any meaningful sense. You don't need AI to identify duplicate values in spreadsheets?! https://t.co/jNV2GBzTZt"
+      },
+      {
+        "author_id": "1990941298950586368",
+        "conversation_id": "2133641755660878244",
+        "created_at": "2026-12-17T19:13:30.000Z",
+        "edit_history_tweet_ids": [
+          "2133641755660878244"
+        ],
+        "id": "2133641755660878244",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 136,
+          "impression_count": 105658,
+          "like_count": 974,
+          "quote_count": 27,
+          "reply_count": 34,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123840390876856617",
+            "type": "quoted"
+          }
+        ],
+        "text": "This is AI-generated. You guys awarded a prize to AI-generated work. Pangram has an incredibly low false positive rate for texts of this length. What a joke your lit mag is becoming. https://t.co/WqpDKVnJIN https://t.co/WJPj86UDVE"
+      }
+    ],
+    "users": [
+      {
+        "id": "428650517",
+        "name": "Dr Michelle Wong",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1084788984746729472/nWy6RDCu_normal.jpg",
+        "username": "LabMuffin",
+        "verified": false
+      },
+      {
+        "id": "2978298451",
+        "name": "Sturgeon's Law",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/993712049719984128/ob5qPxfz_normal.jpg",
+        "username": "Sturgeons_Law",
+        "verified": false
+      },
+      {
+        "id": "1412661007541956609",
+        "name": "Boy Boy",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1429373699669458946/xZzeHpya_normal.jpg",
+        "username": "BoyBoy_Official",
+        "verified": false
+      },
+      {
+        "id": "1087510306652413952",
+        "name": "Sholto David",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1699373965968379906/RPIbmmTQ_normal.jpg",
+        "username": "addictedtoigno1",
+        "verified": false
+      },
+      {
+        "id": "1990941298950586368",
+        "name": "tellymachus87",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1990942131624579072/OT_Pyhsz_normal.jpg",
+        "username": "tellymachus87",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2136050518401421404",
+    "oldest_id": "2133704851762872475",
+    "result_count": 5
+  }
+}

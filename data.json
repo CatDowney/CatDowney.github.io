@@ -1,8 +1,8 @@
 {
-  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-23",
-  "date": "2026-12-23",
+  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-24",
+  "date": "2026-12-24",
   "timezone": "America/Vancouver",
-  "updated": "2026-12-23T09:41:14-07:00",
+  "updated": "2026-12-24T09:47:01-07:00",
   "brand_title": "Cat's Health and Beauty · X Skincare Board",
   "brand_handle": "@CatsBeauty26",
   "virals_title": "Outsiders · last 48h",
@@ -18,18 +18,18 @@
     },
     {
       "handle": "DiscoverSelf",
-      "reason": "1 originals in the last 7 days; highest 37 views",
-      "max_views": 37
+      "reason": "1 original in the last 7 days; highest 42 views",
+      "max_views": 42
     },
     {
       "handle": "cerave",
-      "reason": "3 originals in the last 7 days; highest 640 views",
-      "max_views": 640
+      "reason": "2 originals in the last 7 days (movie promos); highest 665 views",
+      "max_views": 665
     },
     {
       "handle": "LabMuffin",
-      "reason": "8 posts in the last 7 days (top 68,461 views), none about skincare",
-      "max_views": 0
+      "reason": "5 originals in the last 7 days (top 68,722 views off-topic; 1 beauty-standards/suntanning post at 1,260 views)",
+      "max_views": 1260
     },
     {
       "handle": "GlowRecipe",
@@ -58,11 +58,19 @@
   "virals_target": 0,
   "hits_count": 0,
   "outsiders_count": 0,
-  "watch_window": "2026-12-16T16:37:00Z to 2026-12-23T16:41:00Z",
+  "watch_window": "2026-12-17T16:43:00Z to 2026-12-24T16:43:00Z",
   "watchlist_posts_7d": [
     {
+      "handle": "LabMuffin",
+      "views": 1260,
+      "url": "https://x.com/LabMuffin/status/2136050518401421404",
+      "posted_at": "2026-12-24T10:45:04.000Z",
+      "text": "This is true for most beauty standards tbh. 1 in 4 Australian women under 24 report suntanning - skin cancer rate is 2 in 3...",
+      "name": "Lab Muffin"
+    },
+    {
       "handle": "cerave",
-      "views": 640,
+      "views": 665,
       "url": "https://x.com/cerave/status/2134067708107149330",
       "posted_at": "2026-12-18T23:26:05.000Z",
       "text": "s/o @warnerbros for the outfit https://t.co/g7i4ETHtuV",
@@ -70,15 +78,7 @@
     },
     {
       "handle": "cerave",
-      "views": 585,
-      "url": "https://x.com/cerave/status/2133244608142557261",
-      "posted_at": "2026-12-16T16:55:23.000Z",
-      "text": "office white elephant today https://t.co/fXJBpzdKuO",
-      "name": "CeraVe"
-    },
-    {
-      "handle": "cerave",
-      "views": 161,
+      "views": 175,
       "url": "https://x.com/cerave/status/2134067710984425818",
       "posted_at": "2026-12-18T23:26:06.000Z",
       "text": "See Dune: Part Three in theaters now!! @dunemovie #DuneMovie",
@@ -86,39 +86,39 @@
     },
     {
       "handle": "DiscoverSelf",
-      "views": 37,
+      "views": 42,
       "url": "https://x.com/DiscoverSelf/status/2133760663956947311",
       "posted_at": "2026-12-18T03:06:00.000Z",
-      "text": "One box, four holiday scents, four small presents. A shea butter soap gift set is an easy win for hostesses, teachers, and neighbors. #holidayseason #soaps #giftsforher #giftideas #gifting https://t.co/ktZ09wjwsI https://t.co/3GTJBqCOYf",
+      "text": "One box, four holiday scents, four small presents. A shea butter soap gift set is an easy win for hostesses, teachers, and neighbors.",
       "name": "Celebrate Woman"
     }
   ],
   "drafts_today": [
     {
       "platform": "X",
-      "title": "Winter dry skin: stop stripping it first",
-      "text": "Cold weather isn't the only thing drying out winter skin—harsh cleansers and overly hot showers strip it before you even reach for moisturizer.\n\nI've cared for my skin since 40. Switching to a gentle routine I do twice a day made more difference than chasing stronger products.",
-      "len": 277,
-      "intent": "https://x.com/intent/post?text=Cold%20weather%20isn't%20the%20only%20thing%20drying%20out%20winter%20skin%E2%80%94harsh%20cleansers%20and%20overly%20hot%20showers%20strip%20it%20before%20you%20even%20reach%20for%20moisturizer.%0A%0AI've%20cared%20for%20my%20skin%20since%2040.%20Switching%20to%20a%20gentle%20routine%20I%20do%20twice%20a%20day%20made%20more%20difference%20than%20chasing%20stronger%20products."
+      "title": "K-beauty & skin barrier: gentle routine + day-10 photo",
+      "text": "You don't need a 10-step K-beauty shelf to support your skin barrier. You need a gentle routine you actually do twice a day.\n\nI've cared for my skin since 40 and tried nearly every brand. Take a day-1 photo and look again at day 10—gradual change is easy to miss.",
+      "len": 263,
+      "intent": "https://x.com/intent/post?text=You%20don't%20need%20a%2010-step%20K-beauty%20shelf%20to%20support%20your%20skin%20barrier.%20You%20need%20a%20gentle%20routine%20you%20actually%20do%20twice%20a%20day.%0A%0AI've%20cared%20for%20my%20skin%20since%2040%20and%20tried%20nearly%20every%20brand.%20Take%20a%20day-1%20photo%20and%20look%20again%20at%20day%2010%E2%80%94gradual%20change%20is%20easy%20to%20miss."
     },
     {
       "platform": "X",
-      "title": "NAD+ & NMN headlines: stay curious, skip the hype",
-      "text": "Another big NAD+ and NMN headline is making the rounds—this time from a mouse study.\n\nI love following longevity science, especially in my 70s. My rule is simple: stay curious, skip the hype, and don't confuse a lab study with a shortcut.\n\nThe basics still do the heavy lifting.",
-      "len": 278,
-      "intent": "https://x.com/intent/post?text=Another%20big%20NAD%2B%20and%20NMN%20headline%20is%20making%20the%20rounds%E2%80%94this%20time%20from%20a%20mouse%20study.%0A%0AI%20love%20following%20longevity%20science%2C%20especially%20in%20my%2070s.%20My%20rule%20is%20simple%3A%20stay%20curious%2C%20skip%20the%20hype%2C%20and%20don't%20confuse%20a%20lab%20study%20with%20a%20shortcut.%0A%0AThe%20basics%20still%20do%20the%20heavy%20lifting."
+      "title": "Liver health & miracle-vitamin headlines: skip the hype",
+      "text": "Another headline asking if one cheap vitamin can reverse fatty liver.\n\nWhen you live with cirrhosis in your 70s, you stop chasing miracle headlines fast. No single bottle replaces checking with your doctor and sticking to the quiet daily habits you can keep up.",
+      "len": 261,
+      "intent": "https://x.com/intent/post?text=Another%20headline%20asking%20if%20one%20cheap%20vitamin%20can%20reverse%20fatty%20liver.%0A%0AWhen%20you%20live%20with%20cirrhosis%20in%20your%2070s%2C%20you%20stop%20chasing%20miracle%20headlines%20fast.%20No%20single%20bottle%20replaces%20checking%20with%20your%20doctor%20and%20sticking%20to%20the%20quiet%20daily%20habits%20you%20can%20keep%20up."
     },
     {
       "platform": "LinkedIn",
-      "title": "Why winter skin needs protection, not harsher products",
-      "text": "A post about avoiding dry winter skin picked up nearly 40,000 views on X yesterday, and the part that stood out to me had nothing to do with buying a trendy new serum.\n\nIt was the reminder to stop stripping your skin in the first place—skip the scalding showers, ditch harsh soaps, and focus on gentle hydration and basic nutrition.\n\nI've cared for my skin since I was 40 and tried nearly every treatment and top brand along the way. What finally gave me real, lasting hydration wasn't a complicated routine or aggressive products. It was switching to a gentle Korean skincare routine I use twice a day on dry skin—Booster, Serum, Booster, Cream, letting each layer dry.\n\nWhen I host small mini-facials here on the Sunshine Coast, women put the products on themselves so they can feel the difference right away. Almost everyone is surprised by how gentle it feels.\n\nIn winter, especially for women over 50, 60, and 70, your skin usually doesn't need to be pushed harder—it needs to be protected.\n\nWhat's one winter habit you've changed that helped your skin the most?",
-      "len": 1067
+      "title": "Why a 10-day photo beats a 10-step K-beauty shelf",
+      "text": "Korean skincare posts are everywhere right now—especially ones promising to heal your skin barrier overnight with a 10-product haul.\n\nHere's what I've learned after caring for my skin since age 40 and trying nearly every treatment and top brand out there: your skin doesn't reward complicated routines. It rewards a gentle one you actually stick with, morning and night.\n\nOne small habit I always suggest to women starting a new routine is to take a photo on day one, then take another on day ten.\n\nWhen your skin changes gradually, you get used to seeing your own face in the mirror every morning and stop noticing the difference. That happened to me—I didn't realize how much my hydration had changed until I looked back at a 10-day comparison.\n\nIf you're over 60 or 70 and tired of chasing the next trendy bottle, keep it simple: gentle steps, twice a day, and give yourself ten days to actually see what's working.\n\nWhat's one skincare habit you've stuck with for years?",
+      "len": 974
     },
     {
       "platform": "LinkedIn",
-      "title": "Longevity headlines vs. what actually works in your 70s",
-      "text": "Every week there's a new longevity headline making the rounds. Yesterday it was NAD+ and NMN again—over 36,000 views on X—this time sharing lab results in older female mice.\n\nI genuinely enjoy following this research. Living in my 70s here on the Sunshine Coast, I care a lot about staying active, sharp, and independent.\n\nBut I've also learned to separate interesting lab science from what actually moves the needle day to day.\n\nMouse studies are a starting point, not a magic bottle. Before I add anything new, I slow down, read carefully, and keep my focus on the boring habits that never go out of style: getting outside to walk with my pole-walking group, eating well, sleeping properly, and sticking to routines I can actually maintain.\n\nRunning a small health and skincare business from home, I talk with plenty of women who feel overwhelmed by all the noise online. You don't have to chase every new headline to take good care of yourself.\n\nHow do you decide which health trends are worth your time—and which ones to ignore?",
-      "len": 1032
+      "title": "Filtering out viral liver-health & supplement headlines in your 70s",
+      "text": "This week my feed is full of headlines asking whether one cheap vitamin can reverse fatty liver disease.\n\nWhenever a \"one pill fixes everything\" headline goes viral, I slow way down.\n\nLiving with cirrhosis in my 70s has taught me to be very careful about what I put in my body—and very skeptical of shortcuts. When your liver is already working hard, you don't experiment with whatever is trending on social media that week.\n\nFor me, practical health at this stage of life is a lot less glamorous than the headlines:\n• Check everything with your doctor before adding something new.\n• Focus on the daily basics you can actually sustain—movement, hydration, and simple meals.\n• Skip the hype and pay attention to how you actually feel over weeks, not hours.\n\nGood health in your 70s isn't built in a headline. It's built in the boring, steady choices you repeat every day.\n\nHow do you filter out the noise when a new health headline pops up in your feed?",
+      "len": 952
     }
   ],
   "trend_keywords": {
@@ -188,22 +188,22 @@
     {
       "handle": "DiscoverSelf",
       "name": "DiscoverSelf",
-      "views": 37,
-      "total_views": 37,
+      "views": 42,
+      "total_views": 42,
       "hit": false
     },
     {
       "handle": "cerave",
       "name": "CeraVe",
-      "views": 640,
-      "total_views": 1386,
+      "views": 665,
+      "total_views": 840,
       "hit": false
     },
     {
       "handle": "LabMuffin",
       "name": "Lab Muffin",
-      "views": 0,
-      "total_views": 0,
+      "views": 1260,
+      "total_views": 1260,
       "hit": false
     },
     {
