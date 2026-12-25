@@ -1,0 +1,186 @@
+{
+  "data": [
+    {
+      "author_id": "44693072",
+      "created_at": "2026-12-22T22:07:10.000Z",
+      "edit_history_tweet_ids": [
+        "2135497399896330321"
+      ],
+      "id": "2135497399896330321",
+      "in_reply_to_user_id": "1447603917823647755",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 38,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135115127686881453",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@RajPatel tehehe",
+      "url": "https://x.com/cerave/status/2135497399896330321"
+    },
+    {
+      "author_id": "44693072",
+      "created_at": "2026-12-21T18:52:07.000Z",
+      "edit_history_tweet_ids": [
+        "2135085925864710266"
+      ],
+      "id": "2135085925864710266",
+      "in_reply_to_user_id": "1450105343820787715",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 29,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2134916495767703585",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@KA_6060 🙋🏻‍♀️🙋🏻‍♀️",
+      "url": "https://x.com/cerave/status/2135085925864710266"
+    },
+    {
+      "author_id": "44693072",
+      "created_at": "2026-12-18T23:26:06.000Z",
+      "edit_history_tweet_ids": [
+        "2134067710984425818"
+      ],
+      "id": "2134067710984425818",
+      "in_reply_to_user_id": "44693072",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 190,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2134067708107149330",
+          "type": "replied_to"
+        }
+      ],
+      "text": "See Dune: Part Three in theaters now!! @dunemovie #DuneMovie",
+      "url": "https://x.com/cerave/status/2134067710984425818"
+    },
+    {
+      "author_id": "44693072",
+      "created_at": "2026-12-18T23:26:05.000Z",
+      "edit_history_tweet_ids": [
+        "2134067708107149330"
+      ],
+      "id": "2134067708107149330",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 693,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "text": "s/o @warnerbros for the outfit https://t.co/g7i4ETHtuV",
+      "url": "https://x.com/cerave/status/2134067708107149330"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "1447603917823647755",
+        "created_at": "2026-12-21T20:48:09.000Z",
+        "edit_history_tweet_ids": [
+          "2135115127686881453"
+        ],
+        "id": "2135115127686881453",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1664,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130694370802204808",
+            "type": "quoted"
+          }
+        ],
+        "text": "Huge thank you to @cerave for the PR package \n\nNo more ashy elbows in 2027 🫡 https://t.co/F75g6FuEPW https://t.co/B06Eu65Xp1"
+      },
+      {
+        "author_id": "1450105343820787715",
+        "created_at": "2026-12-21T07:38:52.000Z",
+        "edit_history_tweet_ids": [
+          "2134916495767703585"
+        ],
+        "id": "2134916495767703585",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 4840,
+          "like_count": 221,
+          "quote_count": 1,
+          "reply_count": 71,
+          "retweet_count": 4
+        },
+        "text": "Who's watched Dune part 3 already?"
+      },
+      {
+        "author_id": "44693072",
+        "created_at": "2026-12-18T23:26:05.000Z",
+        "edit_history_tweet_ids": [
+          "2134067708107149330"
+        ],
+        "id": "2134067708107149330",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 693,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "text": "s/o @warnerbros for the outfit https://t.co/g7i4ETHtuV"
+      }
+    ],
+    "users": [
+      {
+        "id": "44693072",
+        "name": "CeraVe",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118417319818924032/bHZS2cri_normal.jpg",
+        "username": "cerave",
+        "verified": true
+      },
+      {
+        "id": "1447603917823647755",
+        "name": "Raj",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023423580122615810/02zzrgZQ_normal.jpg",
+        "username": "RajPatel",
+        "verified": false
+      },
+      {
+        "id": "1450105343820787715",
+        "name": "KA",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131638928805711872/Q6JoIn-J_normal.jpg",
+        "username": "KA_6060",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2135497399896330321",
+    "oldest_id": "2134067708107149330",
+    "result_count": 4
+  }
+}

@@ -1,0 +1,1272 @@
+{
+  "data": [
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-25T11:05:24.000Z",
+      "edit_history_tweet_ids": [
+        "2136418023468683574"
+      ],
+      "id": "2136418023468683574",
+      "in_reply_to_user_id": "428650517",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 197,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2136050518401421404",
+          "type": "replied_to"
+        }
+      ],
+      "text": "(But most people expressing concern about this clutch their pearls at eyelid surgery, but skin cancer and tanning peptides are accepted norms)",
+      "url": "https://x.com/LabMuffin/status/2136418023468683574"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-25T00:18:14.000Z",
+      "edit_history_tweet_ids": [
+        "2136255161903480888"
+      ],
+      "id": "2136255161903480888",
+      "in_reply_to_user_id": "1928757791251947520",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 13,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2136122839296245789",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@KeepCanStrong @KentLavis If they've made a search engine more efficient than Google, they would be selling a more lucrative product than AI text detection",
+      "url": "https://x.com/LabMuffin/status/2136255161903480888"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-24T14:36:07.000Z",
+      "edit_history_tweet_ids": [
+        "2136108664305877161"
+      ],
+      "id": "2136108664305877161",
+      "in_reply_to_user_id": "1928757791251947520",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 127,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2136078168603898338",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@KeepCanStrong @KentLavis I don't think they can actually store and search all publicly available data that quickly - that would be like building Google.\n\nBut my PhD and honours theses aren't available online and all the sections of them I've tried scan as 100% human...",
+      "url": "https://x.com/LabMuffin/status/2136108664305877161"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-24T10:58:56.000Z",
+      "edit_history_tweet_ids": [
+        "2136054010079830230"
+      ],
+      "id": "2136054010079830230",
+      "in_reply_to_user_id": "1916116107737632773",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 63,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2136052285516255595",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@urmatesno1 @lala5vno @nsoz07 No one from Sydney would count Olympic Park as \"Eastern Suburbs\" - it's further west than the Inner West. The East/West line is the CBD, Eastern Suburbs extends to around Paddington.",
+      "url": "https://x.com/LabMuffin/status/2136054010079830230"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-24T10:49:19.000Z",
+      "edit_history_tweet_ids": [
+        "2136051591056949685"
+      ],
+      "id": "2136051591056949685",
+      "in_reply_to_user_id": "1012598131970662400",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1349,
+        "like_count": 24,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135813761307213953",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@KentLavis If that were the case, there would be plenty of false positives from before 2022 in scholarly journals...",
+      "url": "https://x.com/LabMuffin/status/2136051591056949685"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-24T10:46:12.000Z",
+      "edit_history_tweet_ids": [
+        "2136050806877221002"
+      ],
+      "id": "2136050806877221002",
+      "in_reply_to_user_id": "1916116107737632773",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 65,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2136022566355751186",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@urmatesno1 @lala5vno @nsoz07 None of these are Eastern Suburbs",
+      "url": "https://x.com/LabMuffin/status/2136050806877221002"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-24T10:45:04.000Z",
+      "edit_history_tweet_ids": [
+        "2136050518401421404"
+      ],
+      "id": "2136050518401421404",
+      "public_metrics": {
+        "bookmark_count": 8,
+        "impression_count": 4123,
+        "like_count": 39,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135785258830184677",
+          "type": "quoted"
+        }
+      ],
+      "text": "This is true for most beauty standards tbh.\n\n1 in 4 Australian women under 24 report suntanning - skin cancer rate is 2 in 3... https://t.co/2HElfKaA4q",
+      "url": "https://x.com/LabMuffin/status/2136050518401421404"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-23T04:51:08.000Z",
+      "edit_history_tweet_ids": [
+        "2135599063315722371"
+      ],
+      "id": "2135599063315722371",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1788,
+        "like_count": 27,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135520403426783652",
+          "type": "quoted"
+        }
+      ],
+      "text": "Testing drinks for spiking is actually a pretty good analogy for testing with Pangram https://t.co/HB1ybb984F",
+      "url": "https://x.com/LabMuffin/status/2135599063315722371"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T15:33:31.000Z",
+      "edit_history_tweet_ids": [
+        "2135398334294806601"
+      ],
+      "id": "2135398334294806601",
+      "in_reply_to_user_id": "1103390639977365505",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 108,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135395398252417102",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ThosVarley @PEWilliams_ Yeah, I think at this point they're non-swimmers scoffing at the lifeboats",
+      "url": "https://x.com/LabMuffin/status/2135398334294806601"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T14:32:10.000Z",
+      "edit_history_tweet_ids": [
+        "2135382896957677651"
+      ],
+      "id": "2135382896957677651",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 42,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135376323904462923",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen @xsnowtiger I'd recommend reading the article. It's ahistorical and very Western imperialist to pretend Australia isn't part of the imperial core, and doesn't benefit from unequal exchange with the Global South that's fostered by US imperialism.\n\nhttps://t.co/L2eaLsYh6A",
+      "url": "https://x.com/LabMuffin/status/2135382896957677651"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T14:19:17.000Z",
+      "edit_history_tweet_ids": [
+        "2135379654303428710"
+      ],
+      "id": "2135379654303428710",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 36,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135376029787234762",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen @xsnowtiger I think the video tactically avoids mentioning short term benefits of a US alliance in favour of highlighting longer term risks. It's a great persuasive piece and it aligns with my own stance. I'm not under the illusion that it's meant to be a balanced comprehensive analysis.",
+      "url": "https://x.com/LabMuffin/status/2135379654303428710"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T14:00:59.000Z",
+      "edit_history_tweet_ids": [
+        "2135375047372194296"
+      ],
+      "id": "2135375047372194296",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 36,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135373623691252077",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen @xsnowtiger But they don't? Again, see popular support for Palestine. \n\nWhere did I say he disliked and felt offended by the video? Literally didn't happen.\n\nI feel that perhaps a firm grasp on reality is not your strong suit",
+      "url": "https://x.com/LabMuffin/status/2135375047372194296"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T13:58:30.000Z",
+      "edit_history_tweet_ids": [
+        "2135374422269657139"
+      ],
+      "id": "2135374422269657139",
+      "in_reply_to_user_id": "53348301",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1142,
+        "like_count": 26,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135229944452301280",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PEWilliams_ 1. Determinations of guilt that could result in legal consequences shouldn't be in the hands of a single private company\n\n2. Cognitive offloading will erode people's ability to discern AI writing on their own\n\nI don't think there's a better solution, but worth keeping in mind",
+      "url": "https://x.com/LabMuffin/status/2135374422269657139"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T13:47:04.000Z",
+      "edit_history_tweet_ids": [
+        "2135371545925374430"
+      ],
+      "id": "2135371545925374430",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 35,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135366663856066880",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen @xsnowtiger Same as voting for Trump, which is why I don't see why it makes a difference.\n\nI'm arguing that not every American is consistently acting in their own self-interest. Not everyone is a perfectly rational actor, but you seem to think Americans are, somehow",
+      "url": "https://x.com/LabMuffin/status/2135371545925374430"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T13:41:47.000Z",
+      "edit_history_tweet_ids": [
+        "2135370216783642691"
+      ],
+      "id": "2135370216783642691",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 34,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135367049845395686",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen @xsnowtiger My argument is that a lot of Americans do seem to be against US imperialism, to the point where politicians (informed by opinion polls) feel the need to pay lip service to the Palestinian cause (agree the politicians aren't actually doing anything).",
+      "url": "https://x.com/LabMuffin/status/2135370216783642691"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T13:37:29.000Z",
+      "edit_history_tweet_ids": [
+        "2135369135567831236"
+      ],
+      "id": "2135369135567831236",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 31,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135335762778574958",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen @xsnowtiger I already asked - do you genuinely think people in the imperial core don't benefit from Western imperialism? Do you think Australian politicians ally themselves with the US for zero benefit?\n\nhttps://t.co/L2eaLsYh6A",
+      "url": "https://x.com/LabMuffin/status/2135369135567831236"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T13:24:33.000Z",
+      "edit_history_tweet_ids": [
+        "2135365880418799747"
+      ],
+      "id": "2135365880418799747",
+      "in_reply_to_user_id": "1086630545239482368",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 57,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135365692300140793",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Hesymeme @GwentStefani_ @DrewPavlou And if they do, it's because of the video where his dad tells him to get a job",
+      "url": "https://x.com/LabMuffin/status/2135365880418799747"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T13:23:22.000Z",
+      "edit_history_tweet_ids": [
+        "2135365582501421118"
+      ],
+      "id": "2135365582501421118",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 47,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135336322571309384",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen @xsnowtiger If Americans only act in support of US imperialism, why is being pro-Palestine popular enough that politicians are virtue signalling about it?\n\n(Again, he's not American - but I'm curious, why would it matter who he voted for?)",
+      "url": "https://x.com/LabMuffin/status/2135365582501421118"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T11:24:15.000Z",
+      "edit_history_tweet_ids": [
+        "2135335606838579645"
+      ],
+      "id": "2135335606838579645",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 43,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135327381791572284",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen @xsnowtiger Does principled objection to injustice not exist, in your opinion?\n\nIs there no reason to support trans rights if you aren't trans? Is there no reason to support a free Palestine if you don't personally benefit? Are all white people intentionally racist?",
+      "url": "https://x.com/LabMuffin/status/2135335606838579645"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T11:18:05.000Z",
+      "edit_history_tweet_ids": [
+        "2135334053377372622"
+      ],
+      "id": "2135334053377372622",
+      "in_reply_to_user_id": "1798147030935592960",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4216,
+        "like_count": 138,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135330617935954328",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@by1775 Yep",
+      "url": "https://x.com/LabMuffin/status/2135334053377372622"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T11:17:13.000Z",
+      "edit_history_tweet_ids": [
+        "2135333833574858833"
+      ],
+      "id": "2135333833574858833",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 55,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135328441427964056",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen @xsnowtiger Are you serious? This is like when a bunch of Hasan fans tried to tell me US imperialism only benefited the US elite, and that a trans person in the US had worse living conditions than the average South American. Maybe go read some Lenin",
+      "url": "https://x.com/LabMuffin/status/2135333833574858833"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T10:58:51.000Z",
+      "edit_history_tweet_ids": [
+        "2135329212617908406"
+      ],
+      "id": "2135329212617908406",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 70,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135327610846761031",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen Well, you seem to have the time and energy, and that would be a more effective action than whatever this is",
+      "url": "https://x.com/LabMuffin/status/2135329212617908406"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T10:57:32.000Z",
+      "edit_history_tweet_ids": [
+        "2135328880374284578"
+      ],
+      "id": "2135328880374284578",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 25,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135327740282999176",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen Yeah you missed the context of the rest of the post - The Chaser aren't exactly known to be wildly anti-US imperialism",
+      "url": "https://x.com/LabMuffin/status/2135328880374284578"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T10:52:37.000Z",
+      "edit_history_tweet_ids": [
+        "2135327644988350872"
+      ],
+      "id": "2135327644988350872",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 49,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135326901250195599",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen @xsnowtiger You don't think Western imperialism benefits those living in the imperial core?",
+      "url": "https://x.com/LabMuffin/status/2135327644988350872"
+    },
+    {
+      "author_id": "428650517",
+      "created_at": "2026-12-22T10:50:10.000Z",
+      "edit_history_tweet_ids": [
+        "2135327026248823256"
+      ],
+      "id": "2135327026248823256",
+      "in_reply_to_user_id": "720626268337610752",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 292,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2135324612410089699",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LividEllen Where did I say that? Be specific.\n\nNah, it was the fact you turned one tiny detail into a whole narrative - I usually see that with white women of a certain vintage with too much time on their hands, itching to find something to write a stern letter to their MP about",
+      "url": "https://x.com/LabMuffin/status/2135327026248823256"
+    }
+  ],
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the user with in_reply_to_user_id: [1928757791251947520].",
+      "parameter": "in_reply_to_user_id",
+      "resource_id": "1928757791251947520",
+      "resource_type": "user",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1928757791251947520"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the user with in_reply_to_user_id: [1928757791251947520].",
+      "parameter": "in_reply_to_user_id",
+      "resource_id": "1928757791251947520",
+      "resource_type": "user",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1928757791251947520"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2136122839296245789].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2136122839296245789",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2136122839296245789"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2136078168603898338].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2136078168603898338",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2136078168603898338"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2135520403426783652].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2135520403426783652",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2135520403426783652"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "428650517",
+        "created_at": "2026-12-24T10:45:04.000Z",
+        "edit_history_tweet_ids": [
+          "2136050518401421404"
+        ],
+        "id": "2136050518401421404",
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 4123,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135785258830184677",
+            "type": "quoted"
+          }
+        ],
+        "text": "This is true for most beauty standards tbh.\n\n1 in 4 Australian women under 24 report suntanning - skin cancer rate is 2 in 3... https://t.co/2HElfKaA4q"
+      },
+      {
+        "author_id": "1916116107737632773",
+        "created_at": "2026-12-24T10:52:05.000Z",
+        "edit_history_tweet_ids": [
+          "2136052285516255595"
+        ],
+        "id": "2136052285516255595",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 61,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2136050806877221002",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @lala5vno @nsoz07 In a pure West vs East. East starts from Olympic Park and goes to Lapa. West starts from Parra."
+      },
+      {
+        "author_id": "1012598131970662400",
+        "created_at": "2026-12-23T19:04:16.000Z",
+        "edit_history_tweet_ids": [
+          "2135813761307213953"
+        ],
+        "id": "2135813761307213953",
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 19859,
+          "like_count": 326,
+          "quote_count": 1,
+          "reply_count": 19,
+          "retweet_count": 14
+        },
+        "text": "“It is mathematically impossible for a human to conjure texts with the writing styles of AI” vs. STANDARDIZED FORMAT OF SCHOLARLY WRITING. https://t.co/EdrecXv6mH"
+      },
+      {
+        "author_id": "1916116107737632773",
+        "created_at": "2026-12-24T08:53:59.000Z",
+        "edit_history_tweet_ids": [
+          "2136022566355751186"
+        ],
+        "id": "2136022566355751186",
+        "in_reply_to_user_id": "2109659754683645953",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 116,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135984091803885656",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@lala5vno @nsoz07 Wolli Creek place by the river, Tentacios in Surry Hills, Braz Flame etc list goes on"
+      },
+      {
+        "author_id": "2978298451",
+        "created_at": "2026-12-23T17:11:01.000Z",
+        "edit_history_tweet_ids": [
+          "2135785258830184677"
+        ],
+        "id": "2135785258830184677",
+        "public_metrics": {
+          "bookmark_count": 1115,
+          "impression_count": 231064,
+          "like_count": 10395,
+          "quote_count": 25,
+          "reply_count": 68,
+          "retweet_count": 420
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135727032223007138",
+            "type": "quoted"
+          }
+        ],
+        "text": "It's hard to escape the impression that a disturbing number of E. Asians really dislike the kinds of eyes that most E. Asians actually have, in the same way as a disturbing number of S. Asians really dislike the skin tones that most S. Asians actually have. https://t.co/3Q0UdeTQy8"
+      },
+      {
+        "author_id": "1103390639977365505",
+        "created_at": "2026-12-22T15:21:51.000Z",
+        "edit_history_tweet_ids": [
+          "2135395398252417102"
+        ],
+        "id": "2135395398252417102",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 120,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135374422269657139",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @PEWilliams_ The MFA holding literati haven't exactly proven themselves to be great at distinguishing human writing from AI writing though."
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T14:06:03.000Z",
+        "edit_history_tweet_ids": [
+          "2135376323904462923"
+        ],
+        "id": "2135376323904462923",
+        "in_reply_to_user_id": "720626268337610752",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135376029787234762",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @xsnowtiger Aussies hate and resent but can't prevent because our politicians care more about the US than us, which is a state of affairs the US deliberately cultivated\n\nit's gross to imply otherwise in defence of your American imperialist husband"
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T14:04:53.000Z",
+        "edit_history_tweet_ids": [
+          "2135376029787234762"
+        ],
+        "id": "2135376029787234762",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135369135567831236",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @xsnowtiger our politicians are their puppets, they get rid of them when they aren't compliant, so they comply. I shouldn't have to explain to you that American imperialism exists to benefit Americans. Did you watch the video or not? It documents a series of things the US has done to us that"
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T13:55:19.000Z",
+        "edit_history_tweet_ids": [
+          "2135373623691252077"
+        ],
+        "id": "2135373623691252077",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135371545925374430",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @xsnowtiger yeah I'm saying Americans all support American imperialism because they know it benefits them. Your husband was \"raised in America\" and thus has an American imperialist worldview that makes him dislike and feel offended by Boy Boy's video, and so to defend him you have found"
+      },
+      {
+        "author_id": "53348301",
+        "created_at": "2026-12-22T04:24:24.000Z",
+        "edit_history_tweet_ids": [
+          "2135229944452301280"
+        ],
+        "id": "2135229944452301280",
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 43398,
+          "like_count": 497,
+          "quote_count": 2,
+          "reply_count": 28,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135195507345744090",
+            "type": "quoted"
+          }
+        ],
+        "text": "Can anyone explain why using Pangram sucks? I don't understand the view. Genuinely confused! https://t.co/JPOGzWpan1"
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T13:27:40.000Z",
+        "edit_history_tweet_ids": [
+          "2135366663856066880"
+        ],
+        "id": "2135366663856066880",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135365582501421118",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @xsnowtiger Because Americans who voted for Kamala demonstrated that they care more about themselves than the genocide of Palestinians, genius\n\nDo you realise you are on Twitter arguing that Americans aren't American imperialists right now? Have some self awareness"
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T13:29:12.000Z",
+        "edit_history_tweet_ids": [
+          "2135367049845395686"
+        ],
+        "id": "2135367049845395686",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135365582501421118",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @xsnowtiger what have any of those politicians actually done for Palestinians? Like your big arguments is ppl like Mamdani, who got himself elected by being pro Palestine then immediately turned around and abandoned them once in office"
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T11:24:53.000Z",
+        "edit_history_tweet_ids": [
+          "2135335762778574958"
+        ],
+        "id": "2135335762778574958",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135333833574858833",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @xsnowtiger Why are you unable to answer the question?"
+      },
+      {
+        "author_id": "1086630545239482368",
+        "created_at": "2026-12-22T13:23:48.000Z",
+        "edit_history_tweet_ids": [
+          "2135365692300140793"
+        ],
+        "id": "2135365692300140793",
+        "in_reply_to_user_id": "1706822474619592704",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 54,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135356591386046546",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@GwentStefani_ @DrewPavlou @LabMuffin Don't think the median Australian knows who Pavlou is."
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T11:27:06.000Z",
+        "edit_history_tweet_ids": [
+          "2135336322571309384"
+        ],
+        "id": "2135336322571309384",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 35,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135335606838579645",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @xsnowtiger It doesn't for Americans like your husband, when it comes to American imperialism specifically\n\nDoes he still get to vote in US elections? If so, who did he vote for? Was it Kamala?"
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T10:51:34.000Z",
+        "edit_history_tweet_ids": [
+          "2135327381791572284"
+        ],
+        "id": "2135327381791572284",
+        "in_reply_to_user_id": "720626268337610752",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135327280268480999",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @xsnowtiger against our self interest? Curious worldview you got there"
+      },
+      {
+        "author_id": "1798147030935592960",
+        "created_at": "2026-12-22T11:04:26.000Z",
+        "edit_history_tweet_ids": [
+          "2135330617935954328"
+        ],
+        "id": "2135330617935954328",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4293,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135186486907883645",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin Men and Women sign up to protect you and your husband and your okay with putting them at risk? even if that risk is 1 in a billion it says something about your character."
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T10:55:47.000Z",
+        "edit_history_tweet_ids": [
+          "2135328441427964056"
+        ],
+        "id": "2135328441427964056",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 50,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135327644988350872",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @xsnowtiger How does US imperialism benefit Australia? Currently?\n\nUS imperialism exists to benefit the US and the citizens of the US, which is what it does.\n\nIt really feels like you didn't actually watch the video, very odd to post it then turn around and defend American imperialism"
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T10:52:29.000Z",
+        "edit_history_tweet_ids": [
+          "2135327610846761031"
+        ],
+        "id": "2135327610846761031",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 260,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135327026248823256",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin So you think it would be bad if someone wrote to their MP to oppose American imperialism and its stranglehold on Australia?"
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T10:53:00.000Z",
+        "edit_history_tweet_ids": [
+          "2135327740282999176"
+        ],
+        "id": "2135327740282999176",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135327026248823256",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin when you told us he reacted negatively to the Boy Boy video because he's American"
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T10:49:40.000Z",
+        "edit_history_tweet_ids": [
+          "2135326901250195599"
+        ],
+        "id": "2135326901250195599",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 47,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135325477304955031",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin @xsnowtiger I guess this is what marrying an American imperialist does to a person. You think the US turning us into their vassal is in our self interest, as if they would need to do that to us if it were. They just got out puppet parliament to pass laws that will see us go to jail for seven"
+      },
+      {
+        "author_id": "720626268337610752",
+        "created_at": "2026-12-22T10:40:34.000Z",
+        "edit_history_tweet_ids": [
+          "2135324612410089699"
+        ],
+        "id": "2135324612410089699",
+        "in_reply_to_user_id": "428650517",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 286,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135323769212432675",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@LabMuffin You already told us all he has the American imperialist worldview, you just didn't user that terminology because he's your husband.\n\nI'm 36, why, are over 60s more strident than you in their anti American imperialism, in your experience?"
+      }
+    ],
+    "users": [
+      {
+        "id": "428650517",
+        "name": "Dr Michelle Wong",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1084788984746729472/nWy6RDCu_normal.jpg",
+        "username": "LabMuffin",
+        "verified": false
+      },
+      {
+        "id": "1916116107737632773",
+        "name": "🖨️",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041100346597236736/K2ja01ii_normal.jpg",
+        "username": "urmatesno1",
+        "verified": false
+      },
+      {
+        "id": "1012598131970662400",
+        "name": "Kent Lavis",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069441685072052224/gLqYQKhE_normal.jpg",
+        "username": "KentLavis",
+        "verified": false
+      },
+      {
+        "id": "2978298451",
+        "name": "Sturgeon's Law",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/993712049719984128/ob5qPxfz_normal.jpg",
+        "username": "Sturgeons_Law",
+        "verified": false
+      },
+      {
+        "id": "1103390639977365505",
+        "name": "Thomas F. Varley",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1103392544195575809/m83fBB55_normal.png",
+        "username": "ThosVarley",
+        "verified": false
+      },
+      {
+        "id": "720626268337610752",
+        "name": "LividEllen",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1491798208418557952/sc-GaECK_normal.jpg",
+        "username": "LividEllen",
+        "verified": false
+      },
+      {
+        "id": "53348301",
+        "name": "Paul E Williams",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061680803705245696/oXxy237d_normal.jpg",
+        "username": "PEWilliams_",
+        "verified": false
+      },
+      {
+        "id": "1086630545239482368",
+        "name": "Monterin",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028882247441354752/3f9bi5UV_normal.jpg",
+        "username": "Hesymeme",
+        "verified": false
+      },
+      {
+        "id": "1798147030935592960",
+        "name": "Jack",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798147163735588864/hm6f0ImS_normal.jpg",
+        "username": "by1775",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2136418023468683574",
+    "next_token": "7140dibdnow9c7btwp0h1jbtz4hqzjouo61rpzjgckbw6",
+    "oldest_id": "2135327026248823256",
+    "result_count": 25
+  }
+}

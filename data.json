@@ -1,15 +1,86 @@
 {
-  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-24",
-  "date": "2026-12-24",
+  "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-25",
+  "date": "2026-12-25",
   "timezone": "America/Vancouver",
-  "updated": "2026-12-24T09:47:01-07:00",
+  "updated": "2026-12-25T09:47:42-07:00",
   "brand_title": "Cat's Health and Beauty · X Skincare Board",
   "brand_handle": "@CatsBeauty26",
   "virals_title": "Outsiders · last 48h",
   "hits": [],
-  "virals": [],
-  "outsiders": [],
-  "patterns": [],
+  "virals": [
+    {
+      "name": "Ken D Berry MD",
+      "handle": "@KenDBerryMD",
+      "views": 8490,
+      "hook": "Crippling your immune system with drugs does NOT fix the root cause of an autoimmune condition! Most doctors hand out immune-suppressing medications without ever asking what is triggering the chronic inflammation every time you eat.",
+      "why_hit": "Root-cause chronic inflammation angle; strong saves/likes from readers tired of surface-level quick fixes.",
+      "url": "https://x.com/KenDBerryMD/status/2135948832521289903"
+    },
+    {
+      "name": "OSHOMAH01",
+      "handle": "@OSHOMAH01",
+      "views": 6716,
+      "hook": "My rough ranking of the peptides people ask me about most as of right now (fat loss GLP-1s, sleep, longevity).",
+      "why_hit": "High curiosity around GLP-1 & peptide rankings; sets up a grounded, doctor-first 70s contrast.",
+      "url": "https://x.com/OSHOMAH01/status/2136090472615444596"
+    },
+    {
+      "name": "skinstitution",
+      "handle": "@skinstitution",
+      "views": 5712,
+      "hook": "Best Korean skincare toners.",
+      "why_hit": "Curated single-category K-beauty pick; readers want simple, edited recommendations instead of 10-step overwhelm.",
+      "url": "https://x.com/skinstitution/status/2135798530459521150"
+    },
+    {
+      "name": "Nessakins_",
+      "handle": "@Nessakins_",
+      "views": 5119,
+      "hook": "Korean skincare + proper Christmas movie",
+      "why_hit": "Cozy holiday wind-down framing turns skincare into a low-stress evening ritual.",
+      "url": "https://x.com/Nessakins_/status/2136301617561641159"
+    }
+  ],
+  "outsiders": [
+    {
+      "name": "Ken D Berry MD",
+      "handle": "@KenDBerryMD",
+      "views": 8490,
+      "hook": "Crippling your immune system with drugs does NOT fix the root cause of an autoimmune condition! Most doctors hand out immune-suppressing medications without ever asking what is triggering the chronic inflammation every time you eat.",
+      "why_hit": "Root-cause chronic inflammation angle; strong saves/likes from readers tired of surface-level quick fixes.",
+      "url": "https://x.com/KenDBerryMD/status/2135948832521289903"
+    },
+    {
+      "name": "OSHOMAH01",
+      "handle": "@OSHOMAH01",
+      "views": 6716,
+      "hook": "My rough ranking of the peptides people ask me about most as of right now (fat loss GLP-1s, sleep, longevity).",
+      "why_hit": "High curiosity around GLP-1 & peptide rankings; sets up a grounded, doctor-first 70s contrast.",
+      "url": "https://x.com/OSHOMAH01/status/2136090472615444596"
+    },
+    {
+      "name": "skinstitution",
+      "handle": "@skinstitution",
+      "views": 5712,
+      "hook": "Best Korean skincare toners.",
+      "why_hit": "Curated single-category K-beauty pick; readers want simple, edited recommendations instead of 10-step overwhelm.",
+      "url": "https://x.com/skinstitution/status/2135798530459521150"
+    },
+    {
+      "name": "Nessakins_",
+      "handle": "@Nessakins_",
+      "views": 5119,
+      "hook": "Korean skincare + proper Christmas movie",
+      "why_hit": "Cozy holiday wind-down framing turns skincare into a low-stress evening ritual.",
+      "url": "https://x.com/Nessakins_/status/2136301617561641159"
+    }
+  ],
+  "patterns": [
+    "Cozy holiday K-beauty ritual",
+    "Curated simple steps over 10-step hauls",
+    "GLP-1 & peptide ranking noise vs doctor-first basics",
+    "Root-cause inflammation & sustainable daily habits"
+  ],
   "no_hits": [
     {
       "handle": "skincarebyhyram",
@@ -18,18 +89,18 @@
     },
     {
       "handle": "DiscoverSelf",
-      "reason": "1 original in the last 7 days; highest 42 views",
-      "max_views": 42
+      "reason": "0 originals in the last 7 days; highest 0 views",
+      "max_views": 0
     },
     {
       "handle": "cerave",
-      "reason": "2 originals in the last 7 days (movie promos); highest 665 views",
-      "max_views": 665
+      "reason": "1 original (+ 1 self-reply) in the last 7 days (movie promo); highest 693 views",
+      "max_views": 693
     },
     {
       "handle": "LabMuffin",
-      "reason": "5 originals in the last 7 days (top 68,722 views off-topic; 1 beauty-standards/suntanning post at 1,260 views)",
-      "max_views": 1260
+      "reason": "2 originals (+ 1 self-reply) in the last 7 days (beauty-standards/suntanning post at 4,123 views; off-topic post at 1,788 views)",
+      "max_views": 4123
     },
     {
       "handle": "GlowRecipe",
@@ -52,25 +123,33 @@
       "max_views": 0
     }
   ],
-  "virals_narrative": "",
-  "narrative_synthesis": "",
+  "virals_narrative": "Watchlist was quiet on Christmas Day (0 accounts cleared 5,000 views; LabMuffin's suntanning/beauty-standards thread climbed to 4,123 views). Outside the watchlist, four kill-list-adjacent posts cleared 5,000 views in the last 48h across cozy K-beauty rituals, chronic inflammation, and GLP-1/peptide rankings.",
+  "narrative_synthesis": "Holiday-week skincare posts that performed best framed K-beauty as a calm evening wind-down rather than an overwhelming haul. On the health side, viral GLP-1/peptide rankings and inflammation threads create a clean opening for Cat's grounded, doctor-first 70s perspective.",
   "virals_window": "last ~48h",
-  "virals_target": 0,
+  "virals_target": 4,
   "hits_count": 0,
-  "outsiders_count": 0,
-  "watch_window": "2026-12-17T16:43:00Z to 2026-12-24T16:43:00Z",
+  "outsiders_count": 4,
+  "watch_window": "2026-12-18T16:44:00Z to 2026-12-25T16:44:00Z",
   "watchlist_posts_7d": [
     {
       "handle": "LabMuffin",
-      "views": 1260,
+      "views": 4123,
       "url": "https://x.com/LabMuffin/status/2136050518401421404",
       "posted_at": "2026-12-24T10:45:04.000Z",
       "text": "This is true for most beauty standards tbh. 1 in 4 Australian women under 24 report suntanning - skin cancer rate is 2 in 3...",
       "name": "Lab Muffin"
     },
     {
+      "handle": "LabMuffin",
+      "views": 197,
+      "url": "https://x.com/LabMuffin/status/2136418023468683574",
+      "posted_at": "2026-12-25T11:05:24.000Z",
+      "text": "(But most people expressing concern about this clutch their pearls at eyelid surgery, but skin cancer and tanning peptides are accepted norms)",
+      "name": "Lab Muffin"
+    },
+    {
       "handle": "cerave",
-      "views": 665,
+      "views": 693,
       "url": "https://x.com/cerave/status/2134067708107149330",
       "posted_at": "2026-12-18T23:26:05.000Z",
       "text": "s/o @warnerbros for the outfit https://t.co/g7i4ETHtuV",
@@ -78,47 +157,39 @@
     },
     {
       "handle": "cerave",
-      "views": 175,
+      "views": 190,
       "url": "https://x.com/cerave/status/2134067710984425818",
       "posted_at": "2026-12-18T23:26:06.000Z",
       "text": "See Dune: Part Three in theaters now!! @dunemovie #DuneMovie",
       "name": "CeraVe"
-    },
-    {
-      "handle": "DiscoverSelf",
-      "views": 42,
-      "url": "https://x.com/DiscoverSelf/status/2133760663956947311",
-      "posted_at": "2026-12-18T03:06:00.000Z",
-      "text": "One box, four holiday scents, four small presents. A shea butter soap gift set is an easy win for hostesses, teachers, and neighbors.",
-      "name": "Celebrate Woman"
     }
   ],
   "drafts_today": [
     {
       "platform": "X",
-      "title": "K-beauty & skin barrier: gentle routine + day-10 photo",
-      "text": "You don't need a 10-step K-beauty shelf to support your skin barrier. You need a gentle routine you actually do twice a day.\n\nI've cared for my skin since 40 and tried nearly every brand. Take a day-1 photo and look again at day 10—gradual change is easy to miss.",
-      "len": 263,
-      "intent": "https://x.com/intent/post?text=You%20don't%20need%20a%2010-step%20K-beauty%20shelf%20to%20support%20your%20skin%20barrier.%20You%20need%20a%20gentle%20routine%20you%20actually%20do%20twice%20a%20day.%0A%0AI've%20cared%20for%20my%20skin%20since%2040%20and%20tried%20nearly%20every%20brand.%20Take%20a%20day-1%20photo%20and%20look%20again%20at%20day%2010%E2%80%94gradual%20change%20is%20easy%20to%20miss."
+      "title": "Cozy holiday K-beauty ritual (simple winter steps)",
+      "text": "Quiet holiday nights are my favorite time for skincare. No 10-step shelf—just a gentle cleanse, calming gel, serum, and a good moisturizer before sitting down to relax.\n\nOn a damp Sunshine Coast winter evening, keeping it simple is the only routine I actually stick to.",
+      "len": 269,
+      "intent": "https://x.com/intent/post?text=Quiet%20holiday%20nights%20are%20my%20favorite%20time%20for%20skincare.%20No%2010-step%20shelf%E2%80%94just%20a%20gentle%20cleanse%2C%20calming%20gel%2C%20serum%2C%20and%20a%20good%20moisturizer%20before%20sitting%20down%20to%20relax.%0A%0AOn%20a%20damp%20Sunshine%20Coast%20winter%20evening%2C%20keeping%20it%20simple%20is%20the%20only%20routine%20I%20actually%20stick%20to."
     },
     {
       "platform": "X",
-      "title": "Liver health & miracle-vitamin headlines: skip the hype",
-      "text": "Another headline asking if one cheap vitamin can reverse fatty liver.\n\nWhen you live with cirrhosis in your 70s, you stop chasing miracle headlines fast. No single bottle replaces checking with your doctor and sticking to the quiet daily habits you can keep up.",
-      "len": 261,
-      "intent": "https://x.com/intent/post?text=Another%20headline%20asking%20if%20one%20cheap%20vitamin%20can%20reverse%20fatty%20liver.%0A%0AWhen%20you%20live%20with%20cirrhosis%20in%20your%2070s%2C%20you%20stop%20chasing%20miracle%20headlines%20fast.%20No%20single%20bottle%20replaces%20checking%20with%20your%20doctor%20and%20sticking%20to%20the%20quiet%20daily%20habits%20you%20can%20keep%20up."
+      "title": "Peptide rankings & inflammation hype vs. 70s doctor-first basics",
+      "text": "My feed is full of peptide rankings and \"fix inflammation fast\" threads this week.\n\nIn my 70s, living with cirrhosis, I don't chase internet stacks. Every new thing gets checked with my doctor first—and the real work is still the steady daily basics you can live with.",
+      "len": 268,
+      "intent": "https://x.com/intent/post?text=My%20feed%20is%20full%20of%20peptide%20rankings%20and%20%22fix%20inflammation%20fast%22%20threads%20this%20week.%0A%0AIn%20my%2070s%2C%20living%20with%20cirrhosis%2C%20I%20don't%20chase%20internet%20stacks.%20Every%20new%20thing%20gets%20checked%20with%20my%20doctor%20first%E2%80%94and%20the%20real%20work%20is%20still%20the%20steady%20daily%20basics%20you%20can%20live%20with."
     },
     {
       "platform": "LinkedIn",
-      "title": "Why a 10-day photo beats a 10-step K-beauty shelf",
-      "text": "Korean skincare posts are everywhere right now—especially ones promising to heal your skin barrier overnight with a 10-product haul.\n\nHere's what I've learned after caring for my skin since age 40 and trying nearly every treatment and top brand out there: your skin doesn't reward complicated routines. It rewards a gentle one you actually stick with, morning and night.\n\nOne small habit I always suggest to women starting a new routine is to take a photo on day one, then take another on day ten.\n\nWhen your skin changes gradually, you get used to seeing your own face in the mirror every morning and stop noticing the difference. That happened to me—I didn't realize how much my hydration had changed until I looked back at a 10-day comparison.\n\nIf you're over 60 or 70 and tired of chasing the next trendy bottle, keep it simple: gentle steps, twice a day, and give yourself ten days to actually see what's working.\n\nWhat's one skincare habit you've stuck with for years?",
-      "len": 974
+      "title": "Why a five-minute K-beauty wind-down beats a 10-step haul",
+      "text": "One of the quietest trends popping up in my feed this week is people pairing Korean skincare with a cozy holiday night in—less \"10-step haul,\" more simple evening ritual.\n\nThat's the part of skincare I wish more women over 60 and 70 heard about.\n\nI've cared for my skin since age 40 and tried nearly every treatment and top brand along the way. What actually stuck—especially through damp, windy winters here on the Sunshine Coast—wasn't a complicated shelf of bottles. It was finding a gentle, hydrating routine I actually enjoy doing morning and night: cleanse, calm, hydrate, lock it in.\n\nWhen your routine feels like a five-minute wind-down instead of a chore, you don't have to force consistency. You just do it.\n\nWishing everyone a calm, cozy Christmas. What's one small evening habit that helps you unwind during the holidays?",
+      "len": 833
     },
     {
       "platform": "LinkedIn",
-      "title": "Filtering out viral liver-health & supplement headlines in your 70s",
-      "text": "This week my feed is full of headlines asking whether one cheap vitamin can reverse fatty liver disease.\n\nWhenever a \"one pill fixes everything\" headline goes viral, I slow way down.\n\nLiving with cirrhosis in my 70s has taught me to be very careful about what I put in my body—and very skeptical of shortcuts. When your liver is already working hard, you don't experiment with whatever is trending on social media that week.\n\nFor me, practical health at this stage of life is a lot less glamorous than the headlines:\n• Check everything with your doctor before adding something new.\n• Focus on the daily basics you can actually sustain—movement, hydration, and simple meals.\n• Skip the hype and pay attention to how you actually feel over weeks, not hours.\n\nGood health in your 70s isn't built in a headline. It's built in the boring, steady choices you repeat every day.\n\nHow do you filter out the noise when a new health headline pops up in your feed?",
-      "len": 952
+      "title": "Filtering out peptide rankings and inflammation noise in your 70s",
+      "text": "Scroll through health feeds right now and you'll see endless \"top peptide rankings\" for fat loss and longevity alongside heated debates about what triggers chronic inflammation.\n\nIt's a lot of noise—especially if you're in your 70s and just trying to feel steady and well.\n\nLiving with cirrhosis has made me pretty blunt about health trends. When your liver is already doing heavy lifting, you don't experiment with whatever stack is trending on social media that week.\n\nMy filter is simple:\n• Run anything new past my doctor first—no exceptions.\n• Ignore miracle promises and look for gentle, sustainable habits I can actually keep up on ordinary days.\n• Pay attention to how my body responds over weeks, not what a headline promises in 48 hours.\n\nPractical wellness isn't flashy, and it doesn't usually go viral. It's just steady, informed choices you repeat day after day.\n\nHow do you decide what's worth trying—and what to scroll right past—when health trends flood your feed?",
+      "len": 980
     }
   ],
   "trend_keywords": {
@@ -188,22 +259,22 @@
     {
       "handle": "DiscoverSelf",
       "name": "DiscoverSelf",
-      "views": 42,
-      "total_views": 42,
+      "views": 0,
+      "total_views": 0,
       "hit": false
     },
     {
       "handle": "cerave",
       "name": "CeraVe",
-      "views": 665,
-      "total_views": 840,
+      "views": 693,
+      "total_views": 883,
       "hit": false
     },
     {
       "handle": "LabMuffin",
       "name": "Lab Muffin",
-      "views": 1260,
-      "total_views": 1260,
+      "views": 4123,
+      "total_views": 4320,
       "hit": false
     },
     {
@@ -238,16 +309,16 @@
   "you_rank": null,
   "trend_input_only_posts": [],
   "leaderboards": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-25",
     "tracking_start": "2026-10-27",
     "days_included": [
-      "2026-12-15",
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
       "2026-12-19",
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25"
     ],
     "month_days_included": [
       "2026-12-01",
@@ -262,13 +333,14 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-17",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-25"
     ],
     "week": {
-      "label": "Rolling week · Dec 15–Dec 21",
+      "label": "Rolling week · Dec 19–Dec 25",
       "range": [
-        "2026-12-15",
-        "2026-12-21"
+        "2026-12-19",
+        "2026-12-25"
       ],
       "entries": []
     },
@@ -276,7 +348,7 @@
       "label": "December 2026 · from Dec 1",
       "range": [
         "2026-12-01",
-        "2026-12-21"
+        "2026-12-25"
       ],
       "entries": [
         {
