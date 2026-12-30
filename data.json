@@ -43,60 +43,74 @@
   ],
   "outsiders": [
     {
-      "handle": "agingroy",
+      "handle": "@agingroy",
       "views": 15460,
       "saves": 43,
       "url": "https://x.com/agingroy/status/2137981223972573291",
       "posted_at": "2026-12-29T18:37:00.000Z",
-      "hook": "Ozempic mimics one hormone. Zepbound mimics two. Retatrutide mimics three.\n\nNow Celltrion says its new obesity drug goes further and copies "
+      "hook": "Ozempic mimics one hormone. Zepbound mimics two. Retatrutide mimics three.\n\nNow Celltrion says its new obesity drug goes further and copies ",
+      "name": "agingroy",
+      "why_hit": "New drug copying four hormones; big curiosity, 43 saves"
     },
     {
-      "handle": "OwenGregorian",
+      "handle": "@OwenGregorian",
       "views": 9880,
       "saves": 7,
       "url": "https://x.com/OwenGregorian/status/2137893478050812022",
       "posted_at": "2026-12-29T12:48:19.000Z",
-      "hook": "Weight-loss drugs could slow ageing process, say scientists | Nicola Davis, The Guardian\n\nWeight-loss drugs have revolutionised health, from"
+      "hook": "Weight-loss drugs could slow ageing process, say scientists | Nicola Davis, The Guardian\n\nWeight-loss drugs have revolutionised health, from",
+      "name": "OwenGregorian",
+      "why_hit": "Guardian report that weight-loss drugs may slow ageing"
     },
     {
-      "handle": "KenDBerryMD",
+      "handle": "@KenDBerryMD",
       "views": 12173,
       "saves": 51,
       "url": "https://x.com/KenDBerryMD/status/2137745673780953519",
       "posted_at": "2026-12-29T03:01:00.000Z",
-      "hook": "Your liver manufactures fat out of the sugar and starch you eat!\n\nWhen you eat more sugar, bread, rice, and potatoes than your body needs, o"
+      "hook": "Your liver manufactures fat out of the sugar and starch you eat!\n\nWhen you eat more sugar, bread, rice, and potatoes than your body needs, o",
+      "name": "KenDBerryMD",
+      "why_hit": "Plain liver-fat explainer from a doctor; 51 saves"
     },
     {
-      "handle": "heyitsalexP",
+      "handle": "@heyitsalexP",
       "views": 9870,
       "saves": 41,
       "url": "https://x.com/heyitsalexP/status/2138078868695396401",
       "posted_at": "2026-12-30T01:05:00.000Z",
-      "hook": "A few months ago, @Jason______A sent me a bottle of his new NAD tablets, along with 100 other folks.\n\nI just re-ordered with my own money, b"
+      "hook": "A few months ago, @Jason______A sent me a bottle of his new NAD tablets, along with 100 other folks.\n\nI just re-ordered with my own money, b",
+      "name": "heyitsalexP",
+      "why_hit": "Personal re-order story on NAD tablets"
     },
     {
-      "handle": "biohackerziv",
+      "handle": "@biohackerziv",
       "views": 4955,
       "saves": 100,
       "url": "https://x.com/biohackerziv/status/2137931826090176916",
       "posted_at": "2026-12-29T15:20:42.000Z",
-      "hook": "Why Sulforaphane Outperforms $500 Longevity Stacks for Cellular Cleanup, Brain Speed, and Aging\n\nPeople spend hundreds every month stacking "
+      "hook": "Why Sulforaphane Outperforms $500 Longevity Stacks for Cellular Cleanup, Brain Speed, and Aging\n\nPeople spend hundreds every month stacking ",
+      "name": "biohackerziv",
+      "why_hit": "'Sulforaphane beats $500 longevity stacks'; 100 saves on ~5K views"
     },
     {
-      "handle": "PreventionMag",
+      "handle": "@PreventionMag",
       "views": 627,
       "saves": 0,
       "url": "https://x.com/PreventionMag/status/2137866257131094222",
       "posted_at": "2026-12-29T11:00:09.000Z",
-      "hook": "Do ‘Natural GLP-1’ Supplements Actually Work for Weight Loss? A Dietitian Breaks It Down https://t.co/NjS3PrwaLo"
+      "hook": "Do ‘Natural GLP-1’ Supplements Actually Work for Weight Loss? A Dietitian Breaks It Down https://t.co/NjS3PrwaLo",
+      "name": "PreventionMag",
+      "why_hit": "Prevention: do 'natural GLP-1' supplements work?"
     },
     {
-      "handle": "BibatheDiva",
+      "handle": "@BibatheDiva",
       "views": 176,
       "saves": 0,
       "url": "https://x.com/BibatheDiva/status/2137749340445934043",
       "posted_at": "2026-12-29T03:15:34.000Z",
-      "hook": "Apropos of nothing… I would like to say that a Korean skincare routine is hard as hell. It works, but you’re gonna earn it."
+      "hook": "Apropos of nothing… I would like to say that a Korean skincare routine is hard as hell. It works, but you’re gonna earn it.",
+      "name": "BibatheDiva",
+      "why_hit": "Korean routines are hard work, but they work"
     }
   ],
   "patterns": [
