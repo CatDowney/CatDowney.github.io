@@ -1,8 +1,8 @@
 {
   "title": "Cat's Health and Beauty · daily X skincare digest - 2026-12-29",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "timezone": "America/Vancouver",
-  "updated": "2026-12-29T09:47:20-07:00",
+  "updated": "2026-12-30T09:47:34-07:00",
   "brand_title": "Cat's Health and Beauty · X Skincare Board",
   "brand_handle": "@CatsBeauty26",
   "virals_title": "Outsiders · last 48h",
@@ -43,36 +43,60 @@
   ],
   "outsiders": [
     {
-      "name": "GutwithGabe",
-      "handle": "@gutwithgabe",
-      "views": 14928,
-      "hook": "Rating gut supplements as a gut health coach: Probiotics: 2/10 Glycine: 6/10 Colostrum: 7/10 Digestive enzymes: 7/10 Choline: 8/10 Which one did I get wrong?",
-      "why_hit": "High bookmark-to-like ratio (81 saves vs. 79 likes) on blunt supplement ratings; strong hook for a no-fluff gut-health perspective.",
-      "url": "https://x.com/gutwithgabe/status/2137556679700951440"
+      "handle": "agingroy",
+      "views": 15460,
+      "saves": 43,
+      "url": "https://x.com/agingroy/status/2137981223972573291",
+      "posted_at": "2026-12-29T18:37:00.000Z",
+      "hook": "Ozempic mimics one hormone. Zepbound mimics two. Retatrutide mimics three.\n\nNow Celltrion says its new obesity drug goes further and copies "
     },
     {
-      "name": "Lutho Kote",
-      "handle": "@lutho_kote",
-      "views": 10896,
-      "hook": "As someone who has personally tried 5 different compounds, let me tell you how they differ in real life. Ozempic acts on a single hormone, and GLP-1 was the one whose side effects were most noticeable.",
-      "why_hit": "Real-world GLP-1 comparison and side-effect honesty draws high attention right before New Year resolutions.",
-      "url": "https://x.com/lutho_kote/status/2137448085416534076"
+      "handle": "OwenGregorian",
+      "views": 9880,
+      "saves": 7,
+      "url": "https://x.com/OwenGregorian/status/2137893478050812022",
+      "posted_at": "2026-12-29T12:48:19.000Z",
+      "hook": "Weight-loss drugs could slow ageing process, say scientists | Nicola Davis, The Guardian\n\nWeight-loss drugs have revolutionised health, from"
     },
     {
-      "name": "Hoo",
-      "handle": "@Hoostethics",
-      "views": 10794,
-      "hook": "tretinoin gets over 3.14 million prescriptions a year in the US alone. nearly 10x more than tazarotene (333,693). but unlike tretinoin, tazarotene selectively locks into RAR-beta + gamma.",
-      "why_hit": "170 bookmarks in hours on strong prescription retinoids; clean contrast opening for gentle K-beauty barrier care for 70+ sensitive winter skin.",
-      "url": "https://x.com/Hoostethics/status/2137804559972262006"
+      "handle": "KenDBerryMD",
+      "views": 12173,
+      "saves": 51,
+      "url": "https://x.com/KenDBerryMD/status/2137745673780953519",
+      "posted_at": "2026-12-29T03:01:00.000Z",
+      "hook": "Your liver manufactures fat out of the sugar and starch you eat!\n\nWhen you eat more sugar, bread, rice, and potatoes than your body needs, o"
     },
     {
-      "name": "Ebun",
-      "handle": "@kenkenlewu",
-      "views": 5776,
-      "hook": "Popular supplements women use to support youthful-looking skin, good body maintenance and overall body health: 1. Collagen peptides... 2. Vitamin C...",
-      "why_hit": "121 saves on simple skin-and-wellness supplement basics for women; aligns with Cat's inside-out wellness and collagen/skincare kill list.",
-      "url": "https://x.com/kenkenlewu/status/2137297604346065357"
+      "handle": "heyitsalexP",
+      "views": 9870,
+      "saves": 41,
+      "url": "https://x.com/heyitsalexP/status/2138078868695396401",
+      "posted_at": "2026-12-30T01:05:00.000Z",
+      "hook": "A few months ago, @Jason______A sent me a bottle of his new NAD tablets, along with 100 other folks.\n\nI just re-ordered with my own money, b"
+    },
+    {
+      "handle": "biohackerziv",
+      "views": 4955,
+      "saves": 100,
+      "url": "https://x.com/biohackerziv/status/2137931826090176916",
+      "posted_at": "2026-12-29T15:20:42.000Z",
+      "hook": "Why Sulforaphane Outperforms $500 Longevity Stacks for Cellular Cleanup, Brain Speed, and Aging\n\nPeople spend hundreds every month stacking "
+    },
+    {
+      "handle": "PreventionMag",
+      "views": 627,
+      "saves": 0,
+      "url": "https://x.com/PreventionMag/status/2137866257131094222",
+      "posted_at": "2026-12-29T11:00:09.000Z",
+      "hook": "Do ‘Natural GLP-1’ Supplements Actually Work for Weight Loss? A Dietitian Breaks It Down https://t.co/NjS3PrwaLo"
+    },
+    {
+      "handle": "BibatheDiva",
+      "views": 176,
+      "saves": 0,
+      "url": "https://x.com/BibatheDiva/status/2137749340445934043",
+      "posted_at": "2026-12-29T03:15:34.000Z",
+      "hook": "Apropos of nothing… I would like to say that a Korean skincare routine is hard as hell. It works, but you’re gonna earn it."
     }
   ],
   "patterns": [
@@ -99,8 +123,8 @@
     },
     {
       "handle": "LabMuffin",
-      "reason": "7 originals in the last 7 days (up to 48,252 views on AI slop; only 1 beauty-adjacent post on Dec 24 at 4,676 views, below 5,000)",
-      "max_views": 4676
+      "reason": "2 originals in the last 7 days; highest 48655 views (not about skincare)",
+      "max_views": 48655
     },
     {
       "handle": "GlowRecipe",
@@ -128,55 +152,55 @@
   "virals_window": "last ~48h",
   "virals_target": 4,
   "hits_count": 0,
-  "outsiders_count": 4,
+  "outsiders_count": 7,
   "watch_window": {
-    "start": "2026-12-22",
-    "end": "2026-12-29"
+    "start": "2026-12-23",
+    "end": "2026-12-30"
   },
   "watchlist_posts_7d": [
     {
       "handle": "LabMuffin",
-      "name": "Lab Muffin Beauty Science",
-      "views": 1355,
-      "url": "https://x.com/LabMuffin/status/2137707387947802698",
-      "posted_at": "2026-12-29T00:28:52.000Z",
-      "text": "Pangram-algorithmic bias/racism is really just clinical trial outcomes vs mechanisms again.\n\nBiased training sets are a mechanism that could lead to biased outcomes.\n\nBut the black box outcome is the sum of many mechanisms, which can reduce the impact of one to effectively nil. https://t.co/PZZEXkgN4i"
+      "views": 48655,
+      "url": "https://x.com/i/status/2137301665707692034",
+      "posted_at": "2026-12-27T21:36:40.000Z",
+      "text": "Modern etiquette question:\n\nHow do you tell a science communicator you respect that posting AI slop makes you trust them far less, without them getting mad at you and trying to destroy your life?",
+      "name": "Lab Muffin Beauty Science"
     },
     {
       "handle": "LabMuffin",
-      "name": "Lab Muffin Beauty Science",
-      "views": 48252,
-      "url": "https://x.com/LabMuffin/status/2137301665707692034",
-      "posted_at": "2026-12-27T21:36:40.000Z",
-      "text": "Modern etiquette question:\n\nHow do you tell a science communicator you respect that posting AI slop makes you trust them far less, without them getting mad at you and trying to destroy your life?"
+      "views": 1526,
+      "url": "https://x.com/i/status/2137707387947802698",
+      "posted_at": "2026-12-29T00:28:52.000Z",
+      "text": "Pangram-algorithmic bias/racism is really just clinical trial outcomes vs mechanisms again.\n\nBiased training sets are a mechanism that could lead to biased outcomes.\n\nBut the black box outcome is the sum of many mechanisms, which can reduce the impact of one to effectively nil. https://t.co/PZZEXkgN4i",
+      "name": "Lab Muffin Beauty Science"
     }
   ],
   "drafts_today": [
     {
       "platform": "X",
-      "title": "Calm K-beauty layering vs. harsh prescription retinoids",
-      "text": "Strong prescription retinoids are trending again, and half the comments are about peeling and irritation.\n\nAt 70+ with sensitive winter skin on the Sunshine Coast, I want calm, not redness. Gentle K-beauty layers on dry skin—Booster, Serum, Booster, Cream—plus Multi Stick Balm.",
-      "len": 278,
-      "intent": "https://x.com/intent/post?text=Strong%20prescription%20retinoids%20are%20trending%20again%2C%20and%20half%20the%20comments%20are%20about%20peeling%20and%20irritation.%0A%0AAt%2070%2B%20with%20sensitive%20winter%20skin%20on%20the%20Sunshine%20Coast%2C%20I%20want%20calm%2C%20not%20redness.%20Gentle%20K-beauty%20layers%20on%20dry%20skin%E2%80%94Booster%2C%20Serum%2C%20Booster%2C%20Cream%E2%80%94plus%20Multi%20Stick%20Balm."
+      "title": "Simple beats the New Year longevity stack",
+      "text": "Every New Year the longevity stacks get longer: NAD+, NMN, peptides, five bottles before breakfast.\n\nIn my 70s, my filter is simple. One thing at a time, checked with my doctor, and see how I actually feel.\n\nHype is expensive. Basics aren't.",
+      "len": 241,
+      "intent": "https://x.com/intent/post?text=Every%20New%20Year%20the%20longevity%20stacks%20get%20longer%3A%20NAD%2B%2C%20NMN%2C%20peptides%2C%20five%20bottles%20before%20breakfast.%0A%0AIn%20my%2070s%2C%20my%20filter%20is%20simple.%20One%20thing%20at%20a%20time%2C%20checked%20with%20my%20doctor%2C%20and%20see%20how%20I%20actually%20feel.%0A%0AHype%20is%20expensive.%20Basics%20aren%27t."
     },
     {
       "platform": "X",
-      "title": "Skipping New Year supplement & GLP-1 overload in your 70s",
-      "text": "Everyone on X is rating gut supplements and comparing GLP-1 compounds right before January.\n\nIn my 70s, I don't chase a 10-bottle stack or whatever compound is trending. Pick one gentle daily habit, check with your doctor, and see how your body actually feels.",
-      "len": 260,
-      "intent": "https://x.com/intent/post?text=Everyone%20on%20X%20is%20rating%20gut%20supplements%20and%20comparing%20GLP-1%20compounds%20right%20before%20January.%0A%0AIn%20my%2070s%2C%20I%20don't%20chase%20a%2010-bottle%20stack%20or%20whatever%20compound%20is%20trending.%20Pick%20one%20gentle%20daily%20habit%2C%20check%20with%20your%20doctor%2C%20and%20see%20how%20your%20body%20actually%20feels."
+      "title": "No new strong actives before New Year's Eve",
+      "text": "Big night tomorrow? Don't try a strong new active today.\n\nAt 70+ with sensitive winter skin, I stick to what my skin already knows: Booster, Serum, Booster, Cream on dry skin, and a Multi Stick Balm in my bag.",
+      "len": 209,
+      "intent": "https://x.com/intent/post?text=Big%20night%20tomorrow%3F%20Don%27t%20try%20a%20strong%20new%20active%20today.%0A%0AAt%2070%2B%20with%20sensitive%20winter%20skin%2C%20I%20stick%20to%20what%20my%20skin%20already%20knows%3A%20Booster%2C%20Serum%2C%20Booster%2C%20Cream%20on%20dry%20skin%2C%20and%20a%20Multi%20Stick%20Balm%20in%20my%20bag."
     },
     {
       "platform": "LinkedIn",
-      "title": "Calm barrier-first K-beauty for 70+ winter skin",
-      "text": "Prescription retinoids are all over skincare feeds this week, with people debating which strong formula pushes collagen fastest.\n\nWhen you have sensitive skin in your 70s—especially in dry winter air on the Sunshine Coast—aggressive actives usually just leave you red, flaky, and frustrated.\n\nWhat changed my skin this year wasn't a harsher ingredient. It was switching to a calmer Korean skincare routine I actually enjoy doing morning and night.\n\nI apply my RIMAN layers on dry skin, letting each step settle before the next: Booster, Serum, Booster, Cream, with a Multi Stick Balm in my bag for dry patches. Even when I host a mini-facial, there are no fancy tools—I just put a drop in each person's hand and guide them through feeling the difference themselves.\n\nYou don't have to push your skin to the brink to take good care of it.\n\nAre you team strong actives this winter, or team keep-it-calm?",
-      "len": 901
+      "title": "My Korean skincare year, without the 10-step shelf",
+      "text": "Someone on X this week said a Korean skincare routine is hard work. It works, but you earn it.\n\nI get why people feel that way. Most of what's sold as \"K-beauty\" online is a 10-step shelf.\n\nMy year looked different.\n\nI've cared for my skin since I was 40 and tried nearly every treatment and big brand out there. In May I started using RIMAN as a customer. I used it twice a day, and the hydration was unlike anything I'd had before. By July I'd signed on as a consultant.\n\nWhat I do now, in my 70s, with dry winter air here on the Sunshine Coast:\n• Layers on dry skin, letting each one settle: Booster, Serum, Booster, Cream\n• A Multi Stick Balm in my bag for dry patches\n• No new strong actives right before a big night out\n\nIt doesn't feel like hard work. It feels like something I look forward to, morning and night.\n\nIf you're setting a skin goal for 2027, start with fewer steps you'll actually keep doing.\n\nWhat's one product you're keeping in the new year, and one you're letting go?",
+      "len": 991
     },
     {
       "platform": "LinkedIn",
-      "title": "Cutting through New Year supplement & GLP-1 noise",
-      "text": "Two days before the New Year, health feeds are wall-to-wall supplement scorecards and people comparing five different GLP-1 compounds.\n\nIt's easy to see why people save those posts—everyone wants to know what actually moves the needle on gut health, metabolism, and inflammation.\n\nThe catch is that more bottles and stronger compounds aren't automatically better, especially in your 70s. A crowded shelf of half-used supplements mostly just adds confusion and expense.\n\nMy filter is simple: skip the hype, check anything new with your doctor first, and focus on steady daily habits you can actually stick with past January—whether that's gut support, hydration, or a daily walk.\n\nWhat's one simple health habit you're carrying into 2027 without overcomplicating it?",
-      "len": 765
+      "title": "Sorting GLP-1 headlines in my 70s",
+      "text": "GLP-1 headlines were everywhere on X this week.\n\nA new drug that copies four hormones instead of one. A report that weight-loss drugs could slow ageing. A dietitian asking whether \"natural GLP-1\" supplements actually work.\n\nI pay attention to this because metabolism, weight and inflammation matter a lot more in your 70s.\n\nHere's how I sort it:\n• A headline is not a result. Lots of these are early studies.\n• Anything new gets checked with my doctor first.\n• One change at a time, so I can tell what's actually helping.\n• When I talk about what I use, I share what I've seen myself, not what a label promises.\n\nJanuary will bring a flood of reset plans and miracle drinks. You don't need all of them. You need the one or two things you can stick with and honestly measure.\n\nHow do you decide which health headlines to trust?",
+      "len": 826
     }
   ],
   "trend_keywords": {
@@ -207,23 +231,29 @@
     "ideas": [
       {
         "platform": "X",
-        "title": "A walk before another supplement",
-        "text": "Before you buy another supplement this winter, go for a walk.\n\nI'm in my 70s, and I walk with a pole-walking group here on the Sunshine Coast.\n\nSupplements have their place. But nothing in a bottle replaces 30 minutes outside, moving, with people you like.",
-        "len": 256,
-        "intent": "https://x.com/intent/post?text=Before%20you%20buy%20another%20supplement%20this%20winter%2C%20go%20for%20a%20walk.%0A%0AI%27m%20in%20my%2070s%2C%20and%20I%20walk%20with%20a%20pole-walking%20group%20here%20on%20the%20Sunshine%20Coast.%0A%0ASupplements%20have%20their%20place.%20But%20nothing%20in%20a%20bottle%20replaces%2030%20minutes%20outside%2C%20moving%2C%20with%20people%20you%20like."
+        "title": "Simple beats the New Year longevity stack",
+        "text": "Every New Year the longevity stacks get longer: NAD+, NMN, peptides, five bottles before breakfast.\n\nIn my 70s, my filter is simple. One thing at a time, checked with my doctor, and see how I actually feel.\n\nHype is expensive. Basics aren't.",
+        "len": 241,
+        "intent": "https://x.com/intent/post?text=Every%20New%20Year%20the%20longevity%20stacks%20get%20longer%3A%20NAD%2B%2C%20NMN%2C%20peptides%2C%20five%20bottles%20before%20breakfast.%0A%0AIn%20my%2070s%2C%20my%20filter%20is%20simple.%20One%20thing%20at%20a%20time%2C%20checked%20with%20my%20doctor%2C%20and%20see%20how%20I%20actually%20feel.%0A%0AHype%20is%20expensive.%20Basics%20aren%27t."
       },
       {
         "platform": "X",
-        "title": "GLP-1 headlines, no hype",
-        "text": "Every week there's a new GLP-1 headline. This week it's eye health.\n\nMy rule at my age: skip the hype.\n\nAsk your doctor. Watch how your own body responds. Keep the basics: walk, eat protein, sleep.\n\nNothing replaces those.",
-        "len": 222,
-        "intent": "https://x.com/intent/post?text=Every%20week%20there%27s%20a%20new%20GLP-1%20headline.%20This%20week%20it%27s%20eye%20health.%0A%0AMy%20rule%20at%20my%20age%3A%20skip%20the%20hype.%0A%0AAsk%20your%20doctor.%20Watch%20how%20your%20own%20body%20responds.%20Keep%20the%20basics%3A%20walk%2C%20eat%20protein%2C%20sleep.%0A%0ANothing%20replaces%20those."
+        "title": "No new strong actives before New Year's Eve",
+        "text": "Big night tomorrow? Don't try a strong new active today.\n\nAt 70+ with sensitive winter skin, I stick to what my skin already knows: Booster, Serum, Booster, Cream on dry skin, and a Multi Stick Balm in my bag.",
+        "len": 209,
+        "intent": "https://x.com/intent/post?text=Big%20night%20tomorrow%3F%20Don%27t%20try%20a%20strong%20new%20active%20today.%0A%0AAt%2070%2B%20with%20sensitive%20winter%20skin%2C%20I%20stick%20to%20what%20my%20skin%20already%20knows%3A%20Booster%2C%20Serum%2C%20Booster%2C%20Cream%20on%20dry%20skin%2C%20and%20a%20Multi%20Stick%20Balm%20in%20my%20bag."
       },
       {
         "platform": "LinkedIn",
-        "title": "Movement first, supplements second",
-        "text": "A post about a simple 20–30 minute brisk walk is getting a lot of saves on X this week. The point: a walk does things for your body that most supplements can't.\n\nI believe it.\n\nI'm in my 70s. I've spent years reading labels, trying products, and asking what actually works, first as a CPA and now running a small skincare business from home here on the Sunshine Coast.\n\nHere's what I keep coming back to:\n\n• Movement first. I walk with a pole-walking group. Fresh air, poles in hand, people to talk to.\n• Supplements second. Some have their place, but I check with my doctor and try one thing at a time.\n• Skip the hype. Every week there's a new \"miracle.\" Most of what helps is boring and free.\n\nAt this stage of life, I think more about what I have than what I don't. A body that still walks is high on that list.\n\nWhat's the one simple habit that's done the most for your health?",
-        "len": 882
+        "title": "My Korean skincare year, without the 10-step shelf",
+        "text": "Someone on X this week said a Korean skincare routine is hard work. It works, but you earn it.\n\nI get why people feel that way. Most of what's sold as \"K-beauty\" online is a 10-step shelf.\n\nMy year looked different.\n\nI've cared for my skin since I was 40 and tried nearly every treatment and big brand out there. In May I started using RIMAN as a customer. I used it twice a day, and the hydration was unlike anything I'd had before. By July I'd signed on as a consultant.\n\nWhat I do now, in my 70s, with dry winter air here on the Sunshine Coast:\n• Layers on dry skin, letting each one settle: Booster, Serum, Booster, Cream\n• A Multi Stick Balm in my bag for dry patches\n• No new strong actives right before a big night out\n\nIt doesn't feel like hard work. It feels like something I look forward to, morning and night.\n\nIf you're setting a skin goal for 2027, start with fewer steps you'll actually keep doing.\n\nWhat's one product you're keeping in the new year, and one you're letting go?",
+        "len": 991
+      },
+      {
+        "platform": "LinkedIn",
+        "title": "Sorting GLP-1 headlines in my 70s",
+        "text": "GLP-1 headlines were everywhere on X this week.\n\nA new drug that copies four hormones instead of one. A report that weight-loss drugs could slow ageing. A dietitian asking whether \"natural GLP-1\" supplements actually work.\n\nI pay attention to this because metabolism, weight and inflammation matter a lot more in your 70s.\n\nHere's how I sort it:\n• A headline is not a result. Lots of these are early studies.\n• Anything new gets checked with my doctor first.\n• One change at a time, so I can tell what's actually helping.\n• When I talk about what I use, I share what I've seen myself, not what a label promises.\n\nJanuary will bring a flood of reset plans and miracle drinks. You don't need all of them. You need the one or two things you can stick with and honestly measure.\n\nHow do you decide which health headlines to trust?",
+        "len": 826
       }
     ]
   },
@@ -260,8 +290,8 @@
     {
       "handle": "LabMuffin",
       "name": "Lab Muffin Beauty Science",
-      "views": 0,
-      "total_views": 0,
+      "views": 48655,
+      "total_views": 50181,
       "hit": false
     },
     {
@@ -296,16 +326,16 @@
   "you_rank": null,
   "trend_input_only_posts": [],
   "leaderboards": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "tracking_start": "2026-10-27",
     "days_included": [
-      "2026-12-23",
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "month_days_included": [
       "2026-12-01",
@@ -323,13 +353,14 @@
       "2026-12-21",
       "2026-12-25",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "week": {
-      "label": "Rolling week · Dec 23–Dec 29",
+      "label": "Rolling week · Dec 24–Dec 30",
       "range": [
-        "2026-12-23",
-        "2026-12-29"
+        "2026-12-24",
+        "2026-12-30"
       ],
       "entries": []
     },
@@ -337,7 +368,7 @@
       "label": "December 2026 · from Dec 1",
       "range": [
         "2026-12-01",
-        "2026-12-29"
+        "2026-12-30"
       ],
       "entries": [
         {
