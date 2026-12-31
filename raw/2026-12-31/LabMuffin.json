@@ -1,0 +1,366 @@
+{
+ "data": [
+  {
+   "created_at": "2026-12-30T22:06:53.000Z",
+   "edit_history_tweet_ids": [
+    "2138396431136543007"
+   ],
+   "id": "2138396431136543007",
+   "public_metrics": {
+    "bookmark_count": 1147,
+    "impression_count": 259750,
+    "like_count": 2100,
+    "quote_count": 48,
+    "reply_count": 19,
+    "retweet_count": 124
+   },
+   "text": "A sentence I never thought I'd write: \n\nPlease, authors, read some Claude-generated fanfiction before you defend people accused of using AI to write. \n\nYou're usually defending a grifter.\n\nThis is a good starting point: https://t.co/YFFGO7DjYH",
+   "url": "https://x.com/i/status/2138396431136543007"
+  },
+  {
+   "created_at": "2026-12-29T00:28:53.000Z",
+   "edit_history_tweet_ids": [
+    "2137707392020439335"
+   ],
+   "id": "2137707392020439335",
+   "in_reply_to_user_id": "428650517",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 491,
+    "like_count": 12,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2137707390011363441",
+     "type": "replied_to"
+    }
+   ],
+   "text": "As a medicinal chemist by training, I've always found it weird and limiting that tech people frame AI as some uniquely inscrutable black box — we've been dealing with far more complex black boxes in biology for decades.\n\nMaybe there's things to be learned from other fields?",
+   "url": "https://x.com/i/status/2137707392020439335"
+  },
+  {
+   "created_at": "2026-12-29T00:28:53.000Z",
+   "edit_history_tweet_ids": [
+    "2137707390011363441"
+   ],
+   "id": "2137707390011363441",
+   "in_reply_to_user_id": "428650517",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1373,
+    "like_count": 14,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2137707387947802698",
+     "type": "replied_to"
+    }
+   ],
+   "text": "Mechanistic research is useful for hypotheses, but you can't predict the outcome unless you map all the competing mechanisms - until then, empirical input/output data is more reliable.\n\n(This is why animal testing is still needed, although mechanistic models are getting there)",
+   "url": "https://x.com/i/status/2137707390011363441"
+  },
+  {
+   "created_at": "2026-12-29T00:28:52.000Z",
+   "edit_history_tweet_ids": [
+    "2137707387947802698"
+   ],
+   "id": "2137707387947802698",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 2966,
+    "like_count": 38,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 2
+   },
+   "text": "Pangram-algorithmic bias/racism is really just clinical trial outcomes vs mechanisms again.\n\nBiased training sets are a mechanism that could lead to biased outcomes.\n\nBut the black box outcome is the sum of many mechanisms, which can reduce the impact of one to effectively nil. https://t.co/PZZEXkgN4i",
+   "url": "https://x.com/i/status/2137707387947802698"
+  },
+  {
+   "created_at": "2026-12-27T21:36:40.000Z",
+   "edit_history_tweet_ids": [
+    "2137301665707692034"
+   ],
+   "id": "2137301665707692034",
+   "public_metrics": {
+    "bookmark_count": 96,
+    "impression_count": 49343,
+    "like_count": 3349,
+    "quote_count": 13,
+    "reply_count": 41,
+    "retweet_count": 116
+   },
+   "text": "Modern etiquette question:\n\nHow do you tell a science communicator you respect that posting AI slop makes you trust them far less, without them getting mad at you and trying to destroy your life?",
+   "url": "https://x.com/i/status/2137301665707692034"
+  },
+  {
+   "created_at": "2026-12-27T08:43:37.000Z",
+   "edit_history_tweet_ids": [
+    "2137107117584875814"
+   ],
+   "id": "2137107117584875814",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 2785,
+    "like_count": 104,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 9
+   },
+   "referenced_tweets": [
+    {
+     "id": "2137007565896618200",
+     "type": "quoted"
+    }
+   ],
+   "text": "This genre of AI-generated threads about how no one can spot AI needs a name.\n\nSlopception? Gasl-ai-ghting?\n\n(I am bad with names) https://t.co/iNEksqowsc",
+   "url": "https://x.com/i/status/2137107117584875814"
+  },
+  {
+   "created_at": "2026-12-26T23:51:40.000Z",
+   "edit_history_tweet_ids": [
+    "2136973250727215518"
+   ],
+   "id": "2136973250727215518",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 1993,
+    "like_count": 48,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2136854347480801352",
+     "type": "quoted"
+    }
+   ],
+   "text": "Genuinely impressed by the lying from the pro-slopper crowd. \n\nIf nothing else, at least Pangram forced some creativity out of them... https://t.co/8regLOX2RL",
+   "url": "https://x.com/i/status/2136973250727215518"
+  },
+  {
+   "created_at": "2026-12-26T01:23:38.000Z",
+   "edit_history_tweet_ids": [
+    "2136634005449736410"
+   ],
+   "id": "2136634005449736410",
+   "in_reply_to_user_id": "428650517",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1651,
+    "like_count": 33,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2136631308550029712",
+     "type": "replied_to"
+    }
+   ],
+   "text": "When I was head of chemistry at a big tutoring college, we'd get outlier negative student evals - first we'd check class grades and admin notes.\n\n95% of the time it was retaliation from a student who'd been appropriately disciplined. I would guess it's the same for Pangram.",
+   "url": "https://x.com/i/status/2136634005449736410"
+  },
+  {
+   "created_at": "2026-12-26T01:12:55.000Z",
+   "edit_history_tweet_ids": [
+    "2136631308550029712"
+   ],
+   "id": "2136631308550029712",
+   "public_metrics": {
+    "bookmark_count": 15,
+    "impression_count": 9154,
+    "like_count": 86,
+    "quote_count": 0,
+    "reply_count": 3,
+    "retweet_count": 1
+   },
+   "referenced_tweets": [
+    {
+     "id": "2136512720904351835",
+     "type": "quoted"
+    }
+   ],
+   "text": "It's wild to me that someone who's been a TA, and has presumably dealt with student evals is:\n\n1. Advocating against getting more details about unclear feedback\n\n2. Advocating for accepting all feedback as valid https://t.co/aQl5HXZrnm",
+   "url": "https://x.com/i/status/2136631308550029712"
+  },
+  {
+   "created_at": "2026-12-25T11:05:24.000Z",
+   "edit_history_tweet_ids": [
+    "2136418023468683574"
+   ],
+   "id": "2136418023468683574",
+   "in_reply_to_user_id": "428650517",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 552,
+    "like_count": 6,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2136050518401421404",
+     "type": "replied_to"
+    }
+   ],
+   "text": "(But most people expressing concern about this clutch their pearls at eyelid surgery, but skin cancer and tanning peptides are accepted norms)",
+   "url": "https://x.com/i/status/2136418023468683574"
+  }
+ ],
+ "includes": {
+  "tweets": [
+   {
+    "created_at": "2026-12-29T00:28:53.000Z",
+    "edit_history_tweet_ids": [
+     "2137707390011363441"
+    ],
+    "id": "2137707390011363441",
+    "in_reply_to_user_id": "428650517",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 1373,
+     "like_count": 14,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2137707387947802698",
+      "type": "replied_to"
+     }
+    ],
+    "text": "Mechanistic research is useful for hypotheses, but you can't predict the outcome unless you map all the competing mechanisms - until then, empirical input/output data is more reliable.\n\n(This is why animal testing is still needed, although mechanistic models are getting there)"
+   },
+   {
+    "created_at": "2026-12-29T00:28:52.000Z",
+    "edit_history_tweet_ids": [
+     "2137707387947802698"
+    ],
+    "id": "2137707387947802698",
+    "public_metrics": {
+     "bookmark_count": 5,
+     "impression_count": 2966,
+     "like_count": 38,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 2
+    },
+    "text": "Pangram-algorithmic bias/racism is really just clinical trial outcomes vs mechanisms again.\n\nBiased training sets are a mechanism that could lead to biased outcomes.\n\nBut the black box outcome is the sum of many mechanisms, which can reduce the impact of one to effectively nil. https://t.co/PZZEXkgN4i"
+   },
+   {
+    "created_at": "2026-12-27T02:08:02.000Z",
+    "edit_history_tweet_ids": [
+     "2137007565896618200"
+    ],
+    "id": "2137007565896618200",
+    "public_metrics": {
+     "bookmark_count": 357,
+     "impression_count": 99971,
+     "like_count": 455,
+     "quote_count": 30,
+     "reply_count": 24,
+     "retweet_count": 142
+    },
+    "text": "Pangram says its AI detector wrongly flags human writing about once in every 10,000 texts. People use its scores to accuse writers in public, and some of those accusations have collapsed. Here are the documented misses, with sources. (1/12) https://t.co/v1rnSigDUT"
+   },
+   {
+    "created_at": "2026-12-26T15:59:11.000Z",
+    "edit_history_tweet_ids": [
+     "2136854347480801352"
+    ],
+    "id": "2136854347480801352",
+    "public_metrics": {
+     "bookmark_count": 222,
+     "impression_count": 138340,
+     "like_count": 1317,
+     "quote_count": 17,
+     "reply_count": 34,
+     "retweet_count": 96
+    },
+    "referenced_tweets": [
+     {
+      "id": "2136638463680426206",
+      "type": "quoted"
+     }
+    ],
+    "text": "Interesting new tactic I’ve seen a couple of times, aimed at spreading FUD about Pangram and other AI detectors: take some AI-written text, make minor edits until Pangram does not flag it as AI-written, and then suggest that this happened on the *opposite order*, i.e. that https://t.co/sWuc03iPiW https://t.co/nNeSxmXUDv"
+   },
+   {
+    "created_at": "2026-12-26T01:12:55.000Z",
+    "edit_history_tweet_ids": [
+     "2136631308550029712"
+    ],
+    "id": "2136631308550029712",
+    "public_metrics": {
+     "bookmark_count": 15,
+     "impression_count": 9154,
+     "like_count": 86,
+     "quote_count": 0,
+     "reply_count": 3,
+     "retweet_count": 1
+    },
+    "referenced_tweets": [
+     {
+      "id": "2136512720904351835",
+      "type": "quoted"
+     }
+    ],
+    "text": "It's wild to me that someone who's been a TA, and has presumably dealt with student evals is:\n\n1. Advocating against getting more details about unclear feedback\n\n2. Advocating for accepting all feedback as valid https://t.co/aQl5HXZrnm"
+   },
+   {
+    "created_at": "2026-12-25T17:21:41.000Z",
+    "edit_history_tweet_ids": [
+     "2136512720904351835"
+    ],
+    "id": "2136512720904351835",
+    "public_metrics": {
+     "bookmark_count": 156,
+     "impression_count": 137223,
+     "like_count": 2614,
+     "quote_count": 8,
+     "reply_count": 59,
+     "retweet_count": 46
+    },
+    "text": "I used to regularly reply when people had questions about Pangram results. Now any interaction becomes a magnet for bad faith quote tweets implying that this is a show of weakness https://t.co/7cEWrXNu9r"
+   },
+   {
+    "created_at": "2026-12-24T10:45:04.000Z",
+    "edit_history_tweet_ids": [
+     "2136050518401421404"
+    ],
+    "id": "2136050518401421404",
+    "public_metrics": {
+     "bookmark_count": 9,
+     "impression_count": 4818,
+     "like_count": 46,
+     "quote_count": 0,
+     "reply_count": 2,
+     "retweet_count": 2
+    },
+    "referenced_tweets": [
+     {
+      "id": "2135785258830184677",
+      "type": "quoted"
+     }
+    ],
+    "text": "This is true for most beauty standards tbh.\n\n1 in 4 Australian women under 24 report suntanning - skin cancer rate is 2 in 3... https://t.co/2HElfKaA4q"
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "2138396431136543007",
+  "oldest_id": "2136418023468683574",
+  "result_count": 10
+ }
+}
